@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Database (rebuild from db/init_db.py)
+db/*.db
+
+# Node / web
+web/node_modules/
+web/dist/
+web/.vite/
+
+# Env / secrets
+.env.local
+*.local
+
+# OS
+.DS_Store

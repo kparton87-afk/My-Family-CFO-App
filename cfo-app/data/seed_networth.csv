@@ -1,0 +1,157 @@
+id,entity_id,snapshot_date,account_name,account_type,balance
+1,4,2025-06-28,RBC Chequing,asset,9432.07
+2,4,2025-06-28,RBC Savings,asset,42137.77
+3,4,2025-06-28,Investments (RRSP/TFSA),asset,166754.71
+4,4,2025-06-28,Home (market est.),asset,719733.02
+5,4,2025-06-28,RBC Visa,liability,3318.35
+6,4,2025-06-28,Mortgage,liability,415000.0
+7,1,2025-06-28,Liminal Operating,asset,19449.31
+8,1,2025-06-28,Liminal Visa,liability,1892.49
+9,2,2025-06-28,Mindful Operating,asset,26866.71
+10,2,2025-06-28,Mindful Visa,liability,1502.93
+11,3,2025-06-28,Vela Operating,asset,53153.33
+12,3,2025-06-28,Vela Investments,asset,96303.25
+13,3,2025-06-28,Vela LOC,liability,11929.89
+14,4,2025-07-28,RBC Chequing,asset,9721.33
+15,4,2025-07-28,RBC Savings,asset,43062.8
+16,4,2025-07-28,Investments (RRSP/TFSA),asset,172908.99
+17,4,2025-07-28,Home (market est.),asset,720711.68
+18,4,2025-07-28,RBC Visa,liability,2811.69
+19,4,2025-07-28,Mortgage,liability,413700.0
+20,1,2025-07-28,Liminal Operating,asset,18889.6
+21,1,2025-07-28,Liminal Visa,liability,2201.81
+22,2,2025-07-28,Mindful Operating,asset,28228.34
+23,2,2025-07-28,Mindful Visa,liability,1603.6
+24,3,2025-07-28,Vela Operating,asset,53940.75
+25,3,2025-07-28,Vela Investments,asset,96562.1
+26,3,2025-07-28,Vela LOC,liability,11358.37
+27,4,2025-08-28,RBC Chequing,asset,10044.17
+28,4,2025-08-28,RBC Savings,asset,44176.21
+29,4,2025-08-28,Investments (RRSP/TFSA),asset,171640.43
+30,4,2025-08-28,Home (market est.),asset,723893.26
+31,4,2025-08-28,RBC Visa,liability,3094.53
+32,4,2025-08-28,Mortgage,liability,412400.0
+33,1,2025-08-28,Liminal Operating,asset,20163.47
+34,1,2025-08-28,Liminal Visa,liability,2229.52
+35,2,2025-08-28,Mindful Operating,asset,27881.54
+36,2,2025-08-28,Mindful Visa,liability,1600.48
+37,3,2025-08-28,Vela Operating,asset,54630.72
+38,3,2025-08-28,Vela Investments,asset,97843.28
+39,3,2025-08-28,Vela LOC,liability,11008.04
+40,4,2025-09-28,RBC Chequing,asset,9961.49
+41,4,2025-09-28,RBC Savings,asset,44150.29
+42,4,2025-09-28,Investments (RRSP/TFSA),asset,177880.18
+43,4,2025-09-28,Home (market est.),asset,724549.23
+44,4,2025-09-28,RBC Visa,liability,3432.17
+45,4,2025-09-28,Mortgage,liability,411100.0
+46,1,2025-09-28,Liminal Operating,asset,20106.63
+47,1,2025-09-28,Liminal Visa,liability,2191.58
+48,2,2025-09-28,Mindful Operating,asset,29309.22
+49,2,2025-09-28,Mindful Visa,liability,1427.79
+50,3,2025-09-28,Vela Operating,asset,57723.37
+51,3,2025-09-28,Vela Investments,asset,102548.47
+52,3,2025-09-28,Vela LOC,liability,10842.43
+53,4,2025-10-28,RBC Chequing,asset,10139.5
+54,4,2025-10-28,RBC Savings,asset,45441.62
+55,4,2025-10-28,Investments (RRSP/TFSA),asset,180269.54
+56,4,2025-10-28,Home (market est.),asset,726778.58
+57,4,2025-10-28,RBC Visa,liability,3324.14
+58,4,2025-10-28,Mortgage,liability,409800.0
+59,1,2025-10-28,Liminal Operating,asset,22247.45
+60,1,2025-10-28,Liminal Visa,liability,2058.18
+61,2,2025-10-28,Mindful Operating,asset,31193.66
+62,2,2025-10-28,Mindful Visa,liability,1649.72
+63,3,2025-10-28,Vela Operating,asset,58477.1
+64,3,2025-10-28,Vela Investments,asset,103686.43
+65,3,2025-10-28,Vela LOC,liability,10745.33
+66,4,2025-11-28,RBC Chequing,asset,10345.77
+67,4,2025-11-28,RBC Savings,asset,46622.94
+68,4,2025-11-28,Investments (RRSP/TFSA),asset,182547.24
+69,4,2025-11-28,Home (market est.),asset,727645.52
+70,4,2025-11-28,RBC Visa,liability,2871.27
+71,4,2025-11-28,Mortgage,liability,408500.0
+72,1,2025-11-28,Liminal Operating,asset,22321.84
+73,1,2025-11-28,Liminal Visa,liability,1957.12
+74,2,2025-11-28,Mindful Operating,asset,32562.71
+75,2,2025-11-28,Mindful Visa,liability,1445.45
+76,3,2025-11-28,Vela Operating,asset,60959.06
+77,3,2025-11-28,Vela Investments,asset,102668.66
+78,3,2025-11-28,Vela LOC,liability,9957.11
+79,4,2025-12-28,RBC Chequing,asset,11355.24
+80,4,2025-12-28,RBC Savings,asset,47223.07
+81,4,2025-12-28,Investments (RRSP/TFSA),asset,185991.12
+82,4,2025-12-28,Home (market est.),asset,728278.58
+83,4,2025-12-28,RBC Visa,liability,3305.62
+84,4,2025-12-28,Mortgage,liability,407200.0
+85,1,2025-12-28,Liminal Operating,asset,21850.08
+86,1,2025-12-28,Liminal Visa,liability,2106.01
+87,2,2025-12-28,Mindful Operating,asset,33050.08
+88,2,2025-12-28,Mindful Visa,liability,1590.44
+89,3,2025-12-28,Vela Operating,asset,62717.64
+90,3,2025-12-28,Vela Investments,asset,107535.62
+91,3,2025-12-28,Vela LOC,liability,9671.38
+92,4,2026-01-28,RBC Chequing,asset,11353.27
+93,4,2026-01-28,RBC Savings,asset,48637.57
+94,4,2026-01-28,Investments (RRSP/TFSA),asset,183967.04
+95,4,2026-01-28,Home (market est.),asset,729115.15
+96,4,2026-01-28,RBC Visa,liability,3120.53
+97,4,2026-01-28,Mortgage,liability,405900.0
+98,1,2026-01-28,Liminal Operating,asset,23165.71
+99,1,2026-01-28,Liminal Visa,liability,2062.28
+100,2,2026-01-28,Mindful Operating,asset,34769.04
+101,2,2026-01-28,Mindful Visa,liability,1536.62
+102,3,2026-01-28,Vela Operating,asset,65595.29
+103,3,2026-01-28,Vela Investments,asset,105783.27
+104,3,2026-01-28,Vela LOC,liability,9718.37
+105,4,2026-02-28,RBC Chequing,asset,11570.96
+106,4,2026-02-28,RBC Savings,asset,49235.35
+107,4,2026-02-28,Investments (RRSP/TFSA),asset,188310.56
+108,4,2026-02-28,Home (market est.),asset,732478.59
+109,4,2026-02-28,RBC Visa,liability,2699.72
+110,4,2026-02-28,Mortgage,liability,404600.0
+111,1,2026-02-28,Liminal Operating,asset,24571.35
+112,1,2026-02-28,Liminal Visa,liability,2019.54
+113,2,2026-02-28,Mindful Operating,asset,35310.69
+114,2,2026-02-28,Mindful Visa,liability,1484.67
+115,3,2026-02-28,Vela Operating,asset,64647.11
+116,3,2026-02-28,Vela Investments,asset,106657.62
+117,3,2026-02-28,Vela LOC,liability,9165.61
+118,4,2026-03-28,RBC Chequing,asset,12226.51
+119,4,2026-03-28,RBC Savings,asset,49842.69
+120,4,2026-03-28,Investments (RRSP/TFSA),asset,193399.1
+121,4,2026-03-28,Home (market est.),asset,733471.84
+122,4,2026-03-28,RBC Visa,liability,2568.3
+123,4,2026-03-28,Mortgage,liability,403300.0
+124,1,2026-03-28,Liminal Operating,asset,24704.09
+125,1,2026-03-28,Liminal Visa,liability,2201.37
+126,2,2026-03-28,Mindful Operating,asset,36559.48
+127,2,2026-03-28,Mindful Visa,liability,1290.12
+128,3,2026-03-28,Vela Operating,asset,68127.72
+129,3,2026-03-28,Vela Investments,asset,111434.92
+130,3,2026-03-28,Vela LOC,liability,8734.54
+131,4,2026-04-28,RBC Chequing,asset,11853.53
+132,4,2026-04-28,RBC Savings,asset,50477.93
+133,4,2026-04-28,Investments (RRSP/TFSA),asset,194202.42
+134,4,2026-04-28,Home (market est.),asset,736252.26
+135,4,2026-04-28,RBC Visa,liability,3052.98
+136,4,2026-04-28,Mortgage,liability,402000.0
+137,1,2026-04-28,Liminal Operating,asset,26354.65
+138,1,2026-04-28,Liminal Visa,liability,2066.1
+139,2,2026-04-28,Mindful Operating,asset,38551.86
+140,2,2026-04-28,Mindful Visa,liability,1453.5
+141,3,2026-04-28,Vela Operating,asset,67685.45
+142,3,2026-04-28,Vela Investments,asset,109325.49
+143,3,2026-04-28,Vela LOC,liability,8268.88
+144,4,2026-05-28,RBC Chequing,asset,12528.76
+145,4,2026-05-28,RBC Savings,asset,51331.54
+146,4,2026-05-28,Investments (RRSP/TFSA),asset,196859.3
+147,4,2026-05-28,Home (market est.),asset,736080.52
+148,4,2026-05-28,RBC Visa,liability,2978.64
+149,4,2026-05-28,Mortgage,liability,400700.0
+150,1,2026-05-28,Liminal Operating,asset,26423.9
+151,1,2026-05-28,Liminal Visa,liability,1791.38
+152,2,2026-05-28,Mindful Operating,asset,38411.78
+153,2,2026-05-28,Mindful Visa,liability,1644.84
+154,3,2026-05-28,Vela Operating,asset,71875.48
+155,3,2026-05-28,Vela Investments,asset,112643.9
+156,3,2026-05-28,Vela LOC,liability,8322.27

@@ -1,0 +1,405 @@
+id,entity_id,txn_date,description,merchant,category,amount,account,source,flagged
+1,4,2025-06-15,PAYROLL DEPOSIT,Employer Payroll,Income,3047.6,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+2,4,2025-06-30,PAYROLL DEPOSIT,Employer Payroll,Income,2617.51,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+3,4,2025-06-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+4,4,2025-06-25,FARM BOY #2424,Farm Boy,Groceries,-113.57,RBC Visa,RBC_Visa_2025_06.pdf,0
+5,4,2025-06-03,SOBEYS #4811,Sobeys,Groceries,-96.85,RBC Visa,RBC_Visa_2025_06.pdf,0
+6,4,2025-06-02,THE KEG #9928,The Keg,Dining,-89.54,RBC Visa,RBC_Visa_2025_06.pdf,0
+7,4,2025-06-16,STARBUCKS #3615,Starbucks,Coffee,-15.43,RBC Visa,RBC_Visa_2025_06.pdf,0
+8,4,2025-06-12,PETRO-CANADA #6514,Petro-Canada,Fuel,-58.89,RBC Visa,RBC_Visa_2025_06.pdf,0
+9,4,2025-06-14,HYDRO #5333,Hydro One,Utilities,-95.47,RBC Chequing,RBC_Visa_2025_06.pdf,0
+10,4,2025-06-25,ROGERS #7201,Rogers,Phone/Internet,-123.24,RBC Visa,RBC_Visa_2025_06.pdf,0
+11,4,2025-06-11,DISNEY PLUS #6925,Disney+,Subscriptions,-30.74,RBC Visa,RBC_Visa_2025_06.pdf,0
+12,4,2025-06-24,SHOPPERS DRUG #5741,Shoppers Drug Mart,Health/Wellness,-35.78,RBC Visa,RBC_Visa_2025_06.pdf,0
+13,4,2025-06-14,AMAZON #3664,Amazon,Shopping,-86.71,RBC Visa,RBC_Visa_2025_06.pdf,0
+14,4,2025-06-13,LCBO #2169,LCBO,Entertainment,-34.67,RBC Visa,RBC_Visa_2025_06.pdf,0
+15,4,2025-06-22,STARBUCKS #3677,Starbucks,Coffee,-8.74,RBC Visa,RBC_Visa_2025_06.pdf,0
+16,2,2025-06-15,DEPOSIT,Square Payout,Client Revenue,3711.71,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+17,2,2025-06-25,DEPOSIT,Square Payout,Client Revenue,5318.92,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+18,2,2025-06-26,GOOGLE WORKSPACE #1525,Google Workspace,Software/SaaS,-76.41,RBC Visa,RBC_Visa_2025_06.pdf,0
+19,2,2025-06-04,CANVA #6155,Canva,Software/SaaS,-29.51,RBC Visa,RBC_Visa_2025_06.pdf,0
+20,2,2025-06-17,STAPLES #3340,Staples,Office Supplies,-56.54,RBC Visa,RBC_Visa_2025_06.pdf,0
+21,2,2025-06-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.65,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+22,2,2025-06-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-1391.91,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+23,1,2025-06-20,DEPOSIT,Square Payout,Client Revenue,4829.0,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+24,1,2025-06-16,DEPOSIT,Client e-Transfer,Client Revenue,8766.5,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+25,1,2025-06-14,DEPOSIT,Stripe Payout,Client Revenue,4559.79,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+26,1,2025-06-04,STAPLES #3504,Staples,Office Supplies,-94.36,RBC Visa,RBC_Visa_2025_06.pdf,0
+27,1,2025-06-27,CANVA #2040,Canva,Software/SaaS,-68.48,RBC Visa,RBC_Visa_2025_06.pdf,0
+28,1,2025-06-21,YMCA #1188,YMCA,Health/Wellness,-179.4,RBC Visa,RBC_Visa_2025_06.pdf,0
+29,1,2025-06-05,GOOGLE ADS #5371,Google Ads,Marketing,-428.12,RBC Visa,RBC_Visa_2025_06.pdf,0
+30,1,2025-06-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-13.69,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+31,1,2025-06-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-1616.42,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+32,3,2025-06-16,DEPOSIT,Stripe Payout,Client Revenue,6444.84,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+33,3,2025-06-26,DEPOSIT,Client e-Transfer,Client Revenue,13908.87,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+34,3,2025-06-18,NOTION LABS #9317,Notion,Software/SaaS,-87.75,RBC Visa,RBC_Visa_2025_06.pdf,0
+35,3,2025-06-06,STAPLES #9837,Staples,Office Supplies,-54.26,RBC Visa,RBC_Visa_2025_06.pdf,0
+36,3,2025-06-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-15.53,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+37,3,2025-06-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-3013.84,RBC Chequing,RBC_Chequing_2025_06.pdf,0
+38,4,2025-07-15,PAYROLL DEPOSIT,Employer Payroll,Income,3242.95,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+39,4,2025-07-30,PAYROLL DEPOSIT,Employer Payroll,Income,3019.26,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+40,4,2025-07-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+41,4,2025-07-13,COSTCO WHOLESALE #4923,Costco,Groceries,-292.11,RBC Visa,RBC_Visa_2025_07.pdf,0
+42,4,2025-07-20,LOBLAWS #8962,Loblaws,Groceries,-307.8,RBC Visa,RBC_Visa_2025_07.pdf,0
+43,4,2025-07-26,UBER EATS #3103,Uber Eats,Dining,-86.26,RBC Visa,RBC_Visa_2025_07.pdf,0
+44,4,2025-07-19,TIM HORTONS #4470,Tim Hortons,Coffee,-8.64,RBC Visa,RBC_Visa_2025_07.pdf,0
+45,4,2025-07-24,HYDRO #7537,Hydro One,Utilities,-112.18,RBC Chequing,RBC_Visa_2025_07.pdf,0
+46,4,2025-07-16,SPOTIFY #2982,Spotify,Subscriptions,-32.49,RBC Visa,RBC_Visa_2025_07.pdf,0
+47,4,2025-07-04,SHOPPERS DRUG #4608,Shoppers Drug Mart,Health/Wellness,-77.4,RBC Visa,RBC_Visa_2025_07.pdf,0
+48,4,2025-07-24,DAYCARE #2104,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2025_07.pdf,0
+49,4,2025-07-04,LCBO #8953,LCBO,Entertainment,-55.99,RBC Visa,RBC_Visa_2025_07.pdf,0
+50,4,2025-07-19,THE KEG #8744,The Keg,Dining,-40.22,RBC Visa,RBC_Visa_2025_07.pdf,0
+51,2,2025-07-18,DEPOSIT,Stripe Payout,Client Revenue,6721.98,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+52,2,2025-07-23,ZOOM.US #7735,Zoom,Software/SaaS,-47.78,RBC Visa,RBC_Visa_2025_07.pdf,0
+53,2,2025-07-25,GOOGLE ADS #2612,Google Ads,Marketing,-89.25,RBC Visa,RBC_Visa_2025_07.pdf,0
+54,2,2025-07-25,ADOBE #5073,Adobe,Software/SaaS,-40.16,RBC Visa,RBC_Visa_2025_07.pdf,0
+55,2,2025-07-19,STAPLES #4006,Staples,Office Supplies,-62.1,RBC Visa,RBC_Visa_2025_07.pdf,0
+56,2,2025-07-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.79,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+57,1,2025-07-05,DEPOSIT,Square Payout,Client Revenue,5947.41,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+58,1,2025-07-22,STAPLES #2528,Staples,Office Supplies,-119.92,RBC Visa,RBC_Visa_2025_07.pdf,0
+59,1,2025-07-17,META PLATFORMS #1960,Meta Ads,Marketing,-319.93,RBC Visa,RBC_Visa_2025_07.pdf,0
+60,1,2025-07-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.65,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+61,3,2025-07-15,DEPOSIT,Client e-Transfer,Client Revenue,7558.11,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+62,3,2025-07-24,WEWORK #3536,WeWork,Rent/Lease,-192.32,RBC Visa,RBC_Visa_2025_07.pdf,0
+63,3,2025-07-08,CANVA #9883,Canva,Software/SaaS,-92.4,RBC Visa,RBC_Visa_2025_07.pdf,0
+64,3,2025-07-12,STAPLES #9238,Staples,Office Supplies,-21.0,RBC Visa,RBC_Visa_2025_07.pdf,0
+65,3,2025-07-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-15.19,RBC Chequing,RBC_Chequing_2025_07.pdf,0
+66,4,2025-08-15,PAYROLL DEPOSIT,Employer Payroll,Income,2971.79,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+67,4,2025-08-30,PAYROLL DEPOSIT,Employer Payroll,Income,2639.82,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+68,4,2025-08-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+69,4,2025-08-04,SOBEYS #7615,Sobeys,Groceries,-245.3,RBC Visa,RBC_Visa_2025_08.pdf,0
+70,4,2025-08-20,THE KEG #1651,The Keg,Dining,-53.31,RBC Visa,RBC_Visa_2025_08.pdf,0
+71,4,2025-08-15,TIM HORTONS #5272,Tim Hortons,Coffee,-16.52,RBC Visa,RBC_Visa_2025_08.pdf,0
+72,4,2025-08-24,SHELL #7484,Shell,Fuel,-60.71,RBC Visa,RBC_Visa_2025_08.pdf,0
+73,4,2025-08-22,HYDRO #2188,Hydro One,Utilities,-128.0,RBC Chequing,RBC_Visa_2025_08.pdf,0
+74,4,2025-08-21,ROGERS #2200,Rogers,Phone/Internet,-179.84,RBC Visa,RBC_Visa_2025_08.pdf,1
+75,4,2025-08-18,SPOTIFY #2127,Spotify,Subscriptions,-16.63,RBC Visa,RBC_Visa_2025_08.pdf,0
+76,4,2025-08-07,DAYCARE #9666,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2025_08.pdf,0
+77,4,2025-08-11,STARBUCKS #3200,Starbucks,Coffee,-20.91,RBC Visa,RBC_Visa_2025_08.pdf,0
+78,4,2025-08-05,LCBO #5462,LCBO,Entertainment,-82.28,RBC Visa,RBC_Visa_2025_08.pdf,0
+79,2,2025-08-22,DEPOSIT,Client e-Transfer,Client Revenue,3379.53,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+80,2,2025-08-09,DEPOSIT,Client e-Transfer,Client Revenue,6049.98,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+81,2,2025-08-10,ADOBE #2512,Adobe,Software/SaaS,-87.14,RBC Visa,RBC_Visa_2025_08.pdf,0
+82,2,2025-08-10,META PLATFORMS #3143,Meta Ads,Marketing,-83.81,RBC Visa,RBC_Visa_2025_08.pdf,0
+83,2,2025-08-10,ZOOM.US #8007,Zoom,Software/SaaS,-25.41,RBC Visa,RBC_Visa_2025_08.pdf,0
+84,2,2025-08-05,STAPLES #9938,Staples,Office Supplies,-22.9,RBC Visa,RBC_Visa_2025_08.pdf,0
+85,2,2025-08-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-6.36,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+86,1,2025-08-21,DEPOSIT,Client e-Transfer,Client Revenue,6625.66,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+87,1,2025-08-07,DEPOSIT,Client e-Transfer,Client Revenue,3459.34,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+88,1,2025-08-03,GOOGLE WORKSPACE #5088,Google Workspace,Software/SaaS,-86.61,RBC Visa,RBC_Visa_2025_08.pdf,0
+89,1,2025-08-13,YMCA #3532,YMCA,Health/Wellness,-145.92,RBC Visa,RBC_Visa_2025_08.pdf,0
+90,1,2025-08-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.37,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+91,3,2025-08-08,DEPOSIT,Stripe Payout,Client Revenue,13966.73,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+92,3,2025-08-12,WEWORK #5065,WeWork,Rent/Lease,-160.83,RBC Visa,RBC_Visa_2025_08.pdf,0
+93,3,2025-08-27,ZOOM.US #1634,Zoom,Software/SaaS,-70.21,RBC Visa,RBC_Visa_2025_08.pdf,0
+94,3,2025-08-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.22,RBC Chequing,RBC_Chequing_2025_08.pdf,0
+95,4,2025-09-15,PAYROLL DEPOSIT,Employer Payroll,Income,3171.61,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+96,4,2025-09-30,PAYROLL DEPOSIT,Employer Payroll,Income,2922.21,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+97,4,2025-09-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+98,4,2025-09-09,SOBEYS #7528,Sobeys,Groceries,-141.27,RBC Visa,RBC_Visa_2025_09.pdf,0
+99,4,2025-09-04,COSTCO WHOLESALE #6753,Costco,Groceries,-312.38,RBC Visa,RBC_Visa_2025_09.pdf,0
+100,4,2025-09-14,THE KEG #6425,The Keg,Dining,-103.14,RBC Visa,RBC_Visa_2025_09.pdf,0
+101,4,2025-09-10,SHELL #1626,Shell,Fuel,-53.93,RBC Visa,RBC_Visa_2025_09.pdf,0
+102,4,2025-09-15,HYDRO #8149,Hydro One,Utilities,-135.31,RBC Chequing,RBC_Visa_2025_09.pdf,0
+103,4,2025-09-18,TELUS #4114,Telus,Phone/Internet,-87.14,RBC Visa,RBC_Visa_2025_09.pdf,0
+104,4,2025-09-24,DISNEY PLUS #9821,Disney+,Subscriptions,-20.9,RBC Visa,RBC_Visa_2025_09.pdf,0
+105,4,2025-09-25,SHOPPERS DRUG #6967,Shoppers Drug Mart,Health/Wellness,-139.24,RBC Visa,RBC_Visa_2025_09.pdf,0
+106,4,2025-09-23,DAYCARE #3041,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2025_09.pdf,0
+107,4,2025-09-11,TIM HORTONS #7592,Tim Hortons,Coffee,-16.67,RBC Visa,RBC_Visa_2025_09.pdf,0
+108,4,2025-09-19,LCBO #7211,LCBO,Entertainment,-28.91,RBC Visa,RBC_Visa_2025_09.pdf,0
+109,4,2025-09-21,DOORDASH #9977,DoorDash,Dining,-90.45,RBC Visa,RBC_Visa_2025_09.pdf,0
+110,4,2025-09-11,AMAZON #6279,Amazon,Shopping,-88.86,RBC Visa,RBC_Visa_2025_09.pdf,0
+111,2,2025-09-17,DEPOSIT,Stripe Payout,Client Revenue,4676.09,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+112,2,2025-09-19,DEPOSIT,Square Payout,Client Revenue,4849.84,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+113,2,2025-09-04,CANVA #6491,Canva,Software/SaaS,-35.55,RBC Visa,RBC_Visa_2025_09.pdf,0
+114,2,2025-09-26,META PLATFORMS #4680,Meta Ads,Marketing,-186.83,RBC Visa,RBC_Visa_2025_09.pdf,0
+115,2,2025-09-03,STAPLES #2193,Staples,Office Supplies,-40.71,RBC Visa,RBC_Visa_2025_09.pdf,0
+116,2,2025-09-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-10.55,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+117,2,2025-09-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2926.73,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+118,1,2025-09-09,DEPOSIT,Client e-Transfer,Client Revenue,7653.74,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+119,1,2025-09-18,DEPOSIT,Stripe Payout,Client Revenue,5677.85,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+120,1,2025-09-23,DEPOSIT,Stripe Payout,Client Revenue,7463.26,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+121,1,2025-09-09,STAPLES #1822,Staples,Office Supplies,-33.47,RBC Visa,RBC_Visa_2025_09.pdf,0
+122,1,2025-09-05,ZOOM.US #9702,Zoom,Software/SaaS,-49.89,RBC Visa,RBC_Visa_2025_09.pdf,0
+123,1,2025-09-26,GOOGLE ADS #9270,Google Ads,Marketing,-541.37,RBC Visa,RBC_Visa_2025_09.pdf,0
+124,1,2025-09-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-10.27,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+125,1,2025-09-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2976.45,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+126,3,2025-09-08,DEPOSIT,Client e-Transfer,Client Revenue,12534.02,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+127,3,2025-09-17,DEPOSIT,Stripe Payout,Client Revenue,7495.59,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+128,3,2025-09-26,GOOGLE WORKSPACE #5499,Google Workspace,Software/SaaS,-55.27,RBC Visa,RBC_Visa_2025_09.pdf,0
+129,3,2025-09-24,STAPLES #6502,Staples,Office Supplies,-45.0,RBC Visa,RBC_Visa_2025_09.pdf,0
+130,3,2025-09-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-9.2,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+131,3,2025-09-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2096.37,RBC Chequing,RBC_Chequing_2025_09.pdf,0
+132,4,2025-10-15,PAYROLL DEPOSIT,Employer Payroll,Income,2696.86,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+133,4,2025-10-30,PAYROLL DEPOSIT,Employer Payroll,Income,2761.88,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+134,4,2025-10-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+135,4,2025-10-04,COSTCO WHOLESALE #9890,Costco,Groceries,-185.42,RBC Visa,RBC_Visa_2025_10.pdf,0
+136,4,2025-10-03,WHOLE FOODS #7381,Whole Foods,Groceries,-137.57,RBC Visa,RBC_Visa_2025_10.pdf,0
+137,4,2025-10-24,TIM HORTONS #8814,Tim Hortons,Coffee,-6.31,RBC Visa,RBC_Visa_2025_10.pdf,0
+138,4,2025-10-13,SHELL #7865,Shell,Fuel,-59.93,RBC Visa,RBC_Visa_2025_10.pdf,0
+139,4,2025-10-25,ENBRIDGE #8999,Enbridge Gas,Utilities,-167.38,RBC Chequing,RBC_Visa_2025_10.pdf,0
+140,4,2025-10-15,BELL CANADA #6507,Bell,Phone/Internet,-125.99,RBC Visa,RBC_Visa_2025_10.pdf,0
+141,4,2025-10-27,NETFLIX #8657,Netflix,Subscriptions,-20.11,RBC Visa,RBC_Visa_2025_10.pdf,0
+142,4,2025-10-20,CANADIAN TIRE #2375,Canadian Tire,Home Maintenance,-238.83,RBC Visa,RBC_Visa_2025_10.pdf,0
+143,4,2025-10-06,CANADIAN TIRE #1823,Canadian Tire,Home Maintenance,-350.74,RBC Visa,RBC_Visa_2025_10.pdf,0
+144,2,2025-10-15,DEPOSIT,Client e-Transfer,Client Revenue,4033.17,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+145,2,2025-10-13,DEPOSIT,Client e-Transfer,Client Revenue,4090.0,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+146,2,2025-10-15,ADOBE #8705,Adobe,Software/SaaS,-32.94,RBC Visa,RBC_Visa_2025_10.pdf,0
+147,2,2025-10-19,META PLATFORMS #4673,Meta Ads,Marketing,-88.13,RBC Visa,RBC_Visa_2025_10.pdf,0
+148,2,2025-10-26,ADOBE #1508,Adobe,Software/SaaS,-91.45,RBC Visa,RBC_Visa_2025_10.pdf,0
+149,2,2025-10-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.99,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+150,1,2025-10-22,DEPOSIT,Stripe Payout,Client Revenue,4144.77,RBC Chequing,RBC_Chequing_2025_10.pdf,1
+151,1,2025-10-05,STAPLES #8619,Staples,Office Supplies,-74.22,RBC Visa,RBC_Visa_2025_10.pdf,0
+152,1,2025-10-26,CANVA #2876,Canva,Software/SaaS,-42.62,RBC Visa,RBC_Visa_2025_10.pdf,0
+153,1,2025-10-07,SHOPPERS DRUG #1420,Shoppers Drug Mart,Health/Wellness,-174.53,RBC Visa,RBC_Visa_2025_10.pdf,0
+154,1,2025-10-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-11.76,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+155,3,2025-10-15,DEPOSIT,Stripe Payout,Client Revenue,14591.29,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+156,3,2025-10-05,DEPOSIT,Square Payout,Client Revenue,10957.82,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+157,3,2025-10-24,WEWORK #1672,WeWork,Rent/Lease,-159.05,RBC Visa,RBC_Visa_2025_10.pdf,0
+158,3,2025-10-15,ADOBE #9289,Adobe,Software/SaaS,-66.91,RBC Visa,RBC_Visa_2025_10.pdf,0
+159,3,2025-10-02,STAPLES #2729,Staples,Office Supplies,-104.21,RBC Visa,RBC_Visa_2025_10.pdf,0
+160,3,2025-10-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-10.34,RBC Chequing,RBC_Chequing_2025_10.pdf,0
+161,4,2025-11-15,PAYROLL DEPOSIT,Employer Payroll,Income,2853.53,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+162,4,2025-11-30,PAYROLL DEPOSIT,Employer Payroll,Income,3224.1,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+163,4,2025-11-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+164,4,2025-11-07,COSTCO WHOLESALE #9817,Costco,Groceries,-258.77,RBC Visa,RBC_Visa_2025_11.pdf,0
+165,4,2025-11-16,FARM BOY #5397,Farm Boy,Groceries,-190.18,RBC Visa,RBC_Visa_2025_11.pdf,0
+166,4,2025-11-09,UBER EATS #5569,Uber Eats,Dining,-120.53,RBC Visa,RBC_Visa_2025_11.pdf,0
+167,4,2025-11-16,ESSO #7209,Esso,Fuel,-73.49,RBC Visa,RBC_Visa_2025_11.pdf,0
+168,4,2025-11-17,ENBRIDGE #8988,Enbridge Gas,Utilities,-216.15,RBC Chequing,RBC_Visa_2025_11.pdf,0
+169,4,2025-11-27,BELL CANADA #5526,Bell,Phone/Internet,-102.13,RBC Visa,RBC_Visa_2025_11.pdf,0
+170,4,2025-11-18,NETFLIX #4954,Netflix,Subscriptions,-33.7,RBC Visa,RBC_Visa_2025_11.pdf,0
+171,4,2025-11-17,SHOPPERS DRUG #8800,Shoppers Drug Mart,Health/Wellness,-111.05,RBC Visa,RBC_Visa_2025_11.pdf,0
+172,4,2025-11-17,DAYCARE #2524,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2025_11.pdf,0
+173,4,2025-11-14,DOORDASH #7046,DoorDash,Dining,-104.56,RBC Visa,RBC_Visa_2025_11.pdf,0
+174,4,2025-11-19,HOME DEPOT #6419,Home Depot,Home Maintenance,-226.44,RBC Visa,RBC_Visa_2025_11.pdf,0
+175,4,2025-11-24,LCBO #5118,LCBO,Entertainment,-51.76,RBC Visa,RBC_Visa_2025_11.pdf,0
+176,4,2025-11-05,DOORDASH #2958,DoorDash,Dining,-107.95,RBC Visa,RBC_Visa_2025_11.pdf,0
+177,2,2025-11-20,DEPOSIT,Square Payout,Client Revenue,7524.91,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+178,2,2025-11-08,DEPOSIT,Square Payout,Client Revenue,3272.63,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+179,2,2025-11-18,DEPOSIT,Square Payout,Client Revenue,3748.4,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+180,2,2025-11-11,MAILCHIMP #5853,Mailchimp,Marketing,-589.48,RBC Visa,RBC_Visa_2025_11.pdf,0
+181,2,2025-11-07,CANVA #3073,Canva,Software/SaaS,-37.09,RBC Visa,RBC_Visa_2025_11.pdf,0
+182,2,2025-11-03,STAPLES #9042,Staples,Office Supplies,-73.1,RBC Visa,RBC_Visa_2025_11.pdf,0
+183,2,2025-11-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.03,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+184,1,2025-11-21,DEPOSIT,Client e-Transfer,Client Revenue,4962.9,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+185,1,2025-11-07,STAPLES #8827,Staples,Office Supplies,-116.38,RBC Visa,RBC_Visa_2025_11.pdf,0
+186,1,2025-11-04,ADOBE #1878,Adobe,Software/SaaS,-45.26,RBC Visa,RBC_Visa_2025_11.pdf,0
+187,1,2025-11-27,YMCA #2395,YMCA,Health/Wellness,-112.24,RBC Visa,RBC_Visa_2025_11.pdf,0
+188,1,2025-11-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.18,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+189,3,2025-11-22,DEPOSIT,Square Payout,Client Revenue,10999.72,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+190,3,2025-11-10,DEPOSIT,Client e-Transfer,Client Revenue,12867.21,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+191,3,2025-11-16,WEWORK #6003,WeWork,Rent/Lease,-73.52,RBC Visa,RBC_Visa_2025_11.pdf,0
+192,3,2025-11-03,ADOBE #4404,Adobe,Software/SaaS,-62.6,RBC Visa,RBC_Visa_2025_11.pdf,0
+193,3,2025-11-10,STAPLES #4929,Staples,Office Supplies,-84.34,RBC Visa,RBC_Visa_2025_11.pdf,0
+194,3,2025-11-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.74,RBC Chequing,RBC_Chequing_2025_11.pdf,0
+195,4,2025-12-15,PAYROLL DEPOSIT,Employer Payroll,Income,2652.55,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+196,4,2025-12-30,PAYROLL DEPOSIT,Employer Payroll,Income,2601.87,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+197,4,2025-12-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+198,4,2025-12-11,COSTCO WHOLESALE #5632,Costco,Groceries,-97.51,RBC Visa,RBC_Visa_2025_12.pdf,0
+199,4,2025-12-16,SOBEYS #5334,Sobeys,Groceries,-106.37,RBC Visa,RBC_Visa_2025_12.pdf,0
+200,4,2025-12-22,UBER EATS #7965,Uber Eats,Dining,-92.83,RBC Visa,RBC_Visa_2025_12.pdf,0
+201,4,2025-12-09,TIM HORTONS #3330,Tim Hortons,Coffee,-16.36,RBC Visa,RBC_Visa_2025_12.pdf,0
+202,4,2025-12-07,ESSO #5728,Esso,Fuel,-84.63,RBC Visa,RBC_Visa_2025_12.pdf,0
+203,4,2025-12-16,HYDRO #5460,Hydro One,Utilities,-190.19,RBC Chequing,RBC_Visa_2025_12.pdf,0
+204,4,2025-12-17,TELUS #1653,Telus,Phone/Internet,-120.96,RBC Visa,RBC_Visa_2025_12.pdf,0
+205,4,2025-12-21,SHOPPERS DRUG #4750,Shoppers Drug Mart,Health/Wellness,-63.81,RBC Visa,RBC_Visa_2025_12.pdf,0
+206,4,2025-12-20,LCBO #8708,LCBO,Entertainment,-22.82,RBC Visa,RBC_Visa_2025_12.pdf,0
+207,4,2025-12-22,TIM HORTONS #3973,Tim Hortons,Coffee,-13.08,RBC Visa,RBC_Visa_2025_12.pdf,0
+208,2,2025-12-16,DEPOSIT,Client e-Transfer,Client Revenue,5754.79,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+209,2,2025-12-05,DEPOSIT,Client e-Transfer,Client Revenue,4832.06,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+210,2,2025-12-13,DEPOSIT,Stripe Payout,Client Revenue,3997.93,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+211,2,2025-12-24,GOOGLE ADS #7561,Google Ads,Marketing,-327.55,RBC Visa,RBC_Visa_2025_12.pdf,0
+212,2,2025-12-16,STAPLES #6296,Staples,Office Supplies,-24.25,RBC Visa,RBC_Visa_2025_12.pdf,0
+213,2,2025-12-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.16,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+214,2,2025-12-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2654.12,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+215,1,2025-12-03,DEPOSIT,Square Payout,Client Revenue,7277.49,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+216,1,2025-12-17,DEPOSIT,Stripe Payout,Client Revenue,5762.13,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+217,1,2025-12-19,DEPOSIT,Client e-Transfer,Client Revenue,5443.03,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+218,1,2025-12-26,STAPLES #9998,Staples,Office Supplies,-20.42,RBC Visa,RBC_Visa_2025_12.pdf,0
+219,1,2025-12-11,ZOOM.US #2989,Zoom,Software/SaaS,-48.36,RBC Visa,RBC_Visa_2025_12.pdf,0
+220,1,2025-12-22,SHOPPERS DRUG #3594,Shoppers Drug Mart,Health/Wellness,-119.38,RBC Visa,RBC_Visa_2025_12.pdf,0
+221,1,2025-12-02,MAILCHIMP #4681,Mailchimp,Marketing,-358.22,RBC Visa,RBC_Visa_2025_12.pdf,0
+222,1,2025-12-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-15.92,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+223,1,2025-12-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2991.03,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+224,3,2025-12-06,DEPOSIT,Stripe Payout,Client Revenue,11536.18,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+225,3,2025-12-18,DEPOSIT,Client e-Transfer,Client Revenue,14499.59,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+226,3,2025-12-10,WEWORK #8736,WeWork,Rent/Lease,-94.79,RBC Visa,RBC_Visa_2025_12.pdf,0
+227,3,2025-12-19,GOOGLE WORKSPACE #9327,Google Workspace,Software/SaaS,-24.01,RBC Visa,RBC_Visa_2025_12.pdf,0
+228,3,2025-12-06,STAPLES #7798,Staples,Office Supplies,-105.72,RBC Visa,RBC_Visa_2025_12.pdf,0
+229,3,2025-12-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-9.4,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+230,3,2025-12-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2690.52,RBC Chequing,RBC_Chequing_2025_12.pdf,0
+231,4,2026-01-15,PAYROLL DEPOSIT,Employer Payroll,Income,2787.02,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+232,4,2026-01-30,PAYROLL DEPOSIT,Employer Payroll,Income,2601.8,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+233,4,2026-01-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+234,4,2026-01-20,WHOLE FOODS #3434,Whole Foods,Groceries,-319.75,RBC Visa,RBC_Visa_2026_01.pdf,0
+235,4,2026-01-17,FARM BOY #9903,Farm Boy,Groceries,-169.38,RBC Visa,RBC_Visa_2026_01.pdf,0
+236,4,2026-01-12,THE KEG #4912,The Keg,Dining,-125.0,RBC Visa,RBC_Visa_2026_01.pdf,0
+237,4,2026-01-09,TIM HORTONS #1715,Tim Hortons,Coffee,-19.7,RBC Visa,RBC_Visa_2026_01.pdf,0
+238,4,2026-01-17,SHELL #7325,Shell,Fuel,-80.26,RBC Visa,RBC_Visa_2026_01.pdf,0
+239,4,2026-01-22,BELL CANADA #1606,Bell,Phone/Internet,-177.99,RBC Visa,RBC_Visa_2026_01.pdf,0
+240,4,2026-01-20,NETFLIX #8213,Netflix,Subscriptions,-18.3,RBC Visa,RBC_Visa_2026_01.pdf,0
+241,4,2026-01-16,SHOPPERS DRUG #7717,Shoppers Drug Mart,Health/Wellness,-27.38,RBC Visa,RBC_Visa_2026_01.pdf,0
+242,4,2026-01-17,AMAZON #6546,Amazon,Shopping,-207.57,RBC Visa,RBC_Visa_2026_01.pdf,0
+243,4,2026-01-24,STARBUCKS #6383,Starbucks,Coffee,-12.36,RBC Visa,RBC_Visa_2026_01.pdf,0
+244,4,2026-01-14,TIM HORTONS #9864,Tim Hortons,Coffee,-21.27,RBC Visa,RBC_Visa_2026_01.pdf,0
+245,2,2026-01-22,DEPOSIT,Square Payout,Client Revenue,2583.16,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+246,2,2026-01-11,ADOBE #8110,Adobe,Software/SaaS,-94.79,RBC Visa,RBC_Visa_2026_01.pdf,0
+247,2,2026-01-24,ZOOM.US #3725,Zoom,Software/SaaS,-84.42,RBC Visa,RBC_Visa_2026_01.pdf,0
+248,2,2026-01-02,STAPLES #5806,Staples,Office Supplies,-19.83,RBC Visa,RBC_Visa_2026_01.pdf,0
+249,2,2026-01-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-9.58,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+250,1,2026-01-07,DEPOSIT,Client e-Transfer,Client Revenue,4714.02,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+251,1,2026-01-21,DEPOSIT,Stripe Payout,Client Revenue,7427.16,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+252,1,2026-01-04,STAPLES #4945,Staples,Office Supplies,-79.0,RBC Visa,RBC_Visa_2026_01.pdf,0
+253,1,2026-01-20,ZOOM.US #5161,Zoom,Software/SaaS,-23.88,RBC Visa,RBC_Visa_2026_01.pdf,0
+254,1,2026-01-23,YMCA #5712,YMCA,Health/Wellness,-26.46,RBC Visa,RBC_Visa_2026_01.pdf,0
+255,1,2026-01-07,META PLATFORMS #5901,Meta Ads,Marketing,-99.89,RBC Visa,RBC_Visa_2026_01.pdf,0
+256,1,2026-01-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-12.39,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+257,3,2026-01-25,DEPOSIT,Client e-Transfer,Client Revenue,7401.02,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+258,3,2026-01-09,DEPOSIT,Client e-Transfer,Client Revenue,15193.49,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+259,3,2026-01-14,WEWORK #5837,WeWork,Rent/Lease,-122.95,RBC Visa,RBC_Visa_2026_01.pdf,0
+260,3,2026-01-23,ADOBE #1803,Adobe,Software/SaaS,-44.85,RBC Visa,RBC_Visa_2026_01.pdf,0
+261,3,2026-01-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-13.45,RBC Chequing,RBC_Chequing_2026_01.pdf,0
+262,4,2026-02-15,PAYROLL DEPOSIT,Employer Payroll,Income,3182.99,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+263,4,2026-02-28,PAYROLL DEPOSIT,Employer Payroll,Income,3232.05,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+264,4,2026-02-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+265,4,2026-02-27,SOBEYS #5106,Sobeys,Groceries,-171.03,RBC Visa,RBC_Visa_2026_02.pdf,0
+266,4,2026-02-25,SOBEYS #2591,Sobeys,Groceries,-266.52,RBC Visa,RBC_Visa_2026_02.pdf,0
+267,4,2026-02-11,STARBUCKS #6977,Starbucks,Coffee,-18.62,RBC Visa,RBC_Visa_2026_02.pdf,0
+268,4,2026-02-04,SHELL #7807,Shell,Fuel,-90.48,RBC Visa,RBC_Visa_2026_02.pdf,0
+269,4,2026-02-06,HYDRO #9697,Hydro One,Utilities,-205.84,RBC Chequing,RBC_Visa_2026_02.pdf,0
+270,4,2026-02-10,BELL CANADA #8894,Bell,Phone/Internet,-162.2,RBC Visa,RBC_Visa_2026_02.pdf,0
+271,4,2026-02-12,YMCA #2233,YMCA,Health/Wellness,-149.66,RBC Visa,RBC_Visa_2026_02.pdf,0
+272,4,2026-02-09,DAYCARE #6992,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2026_02.pdf,0
+273,4,2026-02-02,CANADIAN TIRE #8451,Canadian Tire,Home Maintenance,-127.85,RBC Visa,RBC_Visa_2026_02.pdf,0
+274,4,2026-02-23,LCBO #7242,LCBO,Entertainment,-72.43,RBC Visa,RBC_Visa_2026_02.pdf,0
+275,2,2026-02-14,DEPOSIT,Stripe Payout,Client Revenue,2806.74,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+276,2,2026-02-18,DEPOSIT,Square Payout,Client Revenue,2340.14,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+277,2,2026-02-13,DEPOSIT,Stripe Payout,Client Revenue,7325.43,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+278,2,2026-02-22,NOTION LABS #7689,Notion,Software/SaaS,-80.38,RBC Visa,RBC_Visa_2026_02.pdf,0
+279,2,2026-02-03,META PLATFORMS #9071,Meta Ads,Marketing,-570.98,RBC Visa,RBC_Visa_2026_02.pdf,0
+280,2,2026-02-09,GOOGLE WORKSPACE #7367,Google Workspace,Software/SaaS,-85.64,RBC Visa,RBC_Visa_2026_02.pdf,0
+281,2,2026-02-23,STAPLES #3531,Staples,Office Supplies,-114.68,RBC Visa,RBC_Visa_2026_02.pdf,0
+282,2,2026-02-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-14.85,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+283,1,2026-02-06,DEPOSIT,Square Payout,Client Revenue,8368.9,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+284,1,2026-02-16,DEPOSIT,Client e-Transfer,Client Revenue,9022.13,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+285,1,2026-02-04,DEPOSIT,Stripe Payout,Client Revenue,7479.74,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+286,1,2026-02-09,STAPLES #7018,Staples,Office Supplies,-104.82,RBC Visa,RBC_Visa_2026_02.pdf,0
+287,1,2026-02-22,ZOOM.US #5520,Zoom,Software/SaaS,-41.77,RBC Visa,RBC_Visa_2026_02.pdf,0
+288,1,2026-02-05,YMCA #2501,YMCA,Health/Wellness,-172.1,RBC Visa,RBC_Visa_2026_02.pdf,0
+289,1,2026-02-22,MAILCHIMP #1828,Mailchimp,Marketing,-405.33,RBC Visa,RBC_Visa_2026_02.pdf,0
+290,1,2026-02-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-13.87,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+291,3,2026-02-07,DEPOSIT,Stripe Payout,Client Revenue,12984.57,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+292,3,2026-02-26,WEWORK #4817,WeWork,Rent/Lease,-119.76,RBC Visa,RBC_Visa_2026_02.pdf,0
+293,3,2026-02-06,CANVA #1046,Canva,Software/SaaS,-77.46,RBC Visa,RBC_Visa_2026_02.pdf,0
+294,3,2026-02-06,STAPLES #3858,Staples,Office Supplies,-118.69,RBC Visa,RBC_Visa_2026_02.pdf,0
+295,3,2026-02-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.1,RBC Chequing,RBC_Chequing_2026_02.pdf,0
+296,4,2026-03-15,PAYROLL DEPOSIT,Employer Payroll,Income,3206.51,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+297,4,2026-03-30,PAYROLL DEPOSIT,Employer Payroll,Income,2692.26,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+298,4,2026-03-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+299,4,2026-03-20,SOBEYS #5347,Sobeys,Groceries,-164.47,RBC Visa,RBC_Visa_2026_03.pdf,0
+300,4,2026-03-25,LOBLAWS #2041,Loblaws,Groceries,-186.82,RBC Visa,RBC_Visa_2026_03.pdf,0
+301,4,2026-03-26,THE KEG #2786,The Keg,Dining,-66.63,RBC Visa,RBC_Visa_2026_03.pdf,0
+302,4,2026-03-09,STARBUCKS #9543,Starbucks,Coffee,-21.13,RBC Visa,RBC_Visa_2026_03.pdf,0
+303,4,2026-03-22,PETRO-CANADA #8847,Petro-Canada,Fuel,-93.2,RBC Visa,RBC_Visa_2026_03.pdf,0
+304,4,2026-03-15,HYDRO #8267,Hydro One,Utilities,-189.78,RBC Chequing,RBC_Visa_2026_03.pdf,0
+305,4,2026-03-04,ROGERS #2076,Rogers,Phone/Internet,-108.82,RBC Visa,RBC_Visa_2026_03.pdf,0
+306,4,2026-03-21,DISNEY PLUS #6327,Disney+,Subscriptions,-25.83,RBC Visa,RBC_Visa_2026_03.pdf,0
+307,4,2026-03-21,YMCA #9282,YMCA,Health/Wellness,-107.24,RBC Visa,RBC_Visa_2026_03.pdf,0
+308,4,2026-03-05,DAYCARE #4522,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2026_03.pdf,0
+309,4,2026-03-09,HOME DEPOT #7532,Home Depot,Home Maintenance,-183.11,RBC Visa,RBC_Visa_2026_03.pdf,0
+310,4,2026-03-25,HOME DEPOT #6120,Home Depot,Home Maintenance,-65.18,RBC Visa,RBC_Visa_2026_03.pdf,0
+311,4,2026-03-13,LCBO #2099,LCBO,Entertainment,-86.75,RBC Visa,RBC_Visa_2026_03.pdf,0
+312,4,2026-03-04,AMAZON #7105,Amazon,Shopping,-42.38,RBC Visa,RBC_Visa_2026_03.pdf,0
+313,4,2026-03-19,THE KEG #6400,The Keg,Dining,-31.9,RBC Visa,RBC_Visa_2026_03.pdf,0
+314,2,2026-03-06,DEPOSIT,Square Payout,Client Revenue,4500.53,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+315,2,2026-03-16,DEPOSIT,Square Payout,Client Revenue,7061.32,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+316,2,2026-03-04,DEPOSIT,Square Payout,Client Revenue,7623.03,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+317,2,2026-03-05,GOOGLE WORKSPACE #3535,Google Workspace,Software/SaaS,-59.97,RBC Visa,RBC_Visa_2026_03.pdf,0
+318,2,2026-03-09,META PLATFORMS #7022,Meta Ads,Marketing,-517.53,RBC Visa,RBC_Visa_2026_03.pdf,0
+319,2,2026-03-10,ZOOM.US #1430,Zoom,Software/SaaS,-59.65,RBC Visa,RBC_Visa_2026_03.pdf,0
+320,2,2026-03-23,STAPLES #1474,Staples,Office Supplies,-102.09,RBC Visa,RBC_Visa_2026_03.pdf,0
+321,2,2026-03-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.8,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+322,2,2026-03-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2486.48,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+323,1,2026-03-13,DEPOSIT,Stripe Payout,Client Revenue,5376.35,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+324,1,2026-03-07,DEPOSIT,Client e-Transfer,Client Revenue,6711.19,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+325,1,2026-03-25,STAPLES #2503,Staples,Office Supplies,-81.48,RBC Visa,RBC_Visa_2026_03.pdf,0
+326,1,2026-03-08,ZOOM.US #6585,Zoom,Software/SaaS,-43.22,RBC Visa,RBC_Visa_2026_03.pdf,0
+327,1,2026-03-11,SHOPPERS DRUG #1861,Shoppers Drug Mart,Health/Wellness,-136.85,RBC Visa,RBC_Visa_2026_03.pdf,0
+328,1,2026-03-26,GOOGLE ADS #2336,Google Ads,Marketing,-393.63,RBC Visa,RBC_Visa_2026_03.pdf,0
+329,1,2026-03-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.72,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+330,1,2026-03-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2388.65,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+331,3,2026-03-22,DEPOSIT,Client e-Transfer,Client Revenue,9397.26,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+332,3,2026-03-09,DEPOSIT,Stripe Payout,Client Revenue,12651.41,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+333,3,2026-03-05,WEWORK #9633,WeWork,Rent/Lease,-70.98,RBC Visa,RBC_Visa_2026_03.pdf,0
+334,3,2026-03-03,CANVA #1897,Canva,Software/SaaS,-30.3,RBC Visa,RBC_Visa_2026_03.pdf,0
+335,3,2026-03-11,STAPLES #5186,Staples,Office Supplies,-114.26,RBC Visa,RBC_Visa_2026_03.pdf,0
+336,3,2026-03-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.89,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+337,3,2026-03-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-1087.96,RBC Chequing,RBC_Chequing_2026_03.pdf,0
+338,4,2026-04-15,PAYROLL DEPOSIT,Employer Payroll,Income,2948.17,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+339,4,2026-04-30,PAYROLL DEPOSIT,Employer Payroll,Income,2901.46,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+340,4,2026-04-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+341,4,2026-04-09,COSTCO WHOLESALE #2180,Costco,Groceries,-205.06,RBC Visa,RBC_Visa_2026_04.pdf,0
+342,4,2026-04-25,LOBLAWS #8532,Loblaws,Groceries,-99.73,RBC Visa,RBC_Visa_2026_04.pdf,0
+343,4,2026-04-20,ESSO #7843,Esso,Fuel,-65.22,RBC Visa,RBC_Visa_2026_04.pdf,0
+344,4,2026-04-14,HYDRO #3815,Hydro One,Utilities,-83.34,RBC Chequing,RBC_Visa_2026_04.pdf,0
+345,4,2026-04-21,TELUS #6928,Telus,Phone/Internet,-123.31,RBC Visa,RBC_Visa_2026_04.pdf,0
+346,4,2026-04-05,DISNEY PLUS #7560,Disney+,Subscriptions,-16.08,RBC Visa,RBC_Visa_2026_04.pdf,0
+347,4,2026-04-14,YMCA #4630,YMCA,Health/Wellness,-159.93,RBC Visa,RBC_Visa_2026_04.pdf,0
+348,4,2026-04-07,DAYCARE #9693,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2026_04.pdf,0
+349,4,2026-04-13,LCBO #4871,LCBO,Entertainment,-70.92,RBC Visa,RBC_Visa_2026_04.pdf,0
+350,4,2026-04-06,AMAZON #3504,Amazon,Shopping,-81.43,RBC Visa,RBC_Visa_2026_04.pdf,0
+351,4,2026-04-07,AMAZON #8601,Amazon,Shopping,-248.31,RBC Visa,RBC_Visa_2026_04.pdf,0
+352,2,2026-04-21,DEPOSIT,Square Payout,Client Revenue,4713.87,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+353,2,2026-04-23,DEPOSIT,Square Payout,Client Revenue,5757.67,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+354,2,2026-04-13,DEPOSIT,Square Payout,Client Revenue,7039.78,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+355,2,2026-04-16,ZOOM.US #5961,Zoom,Software/SaaS,-17.67,RBC Visa,RBC_Visa_2026_04.pdf,0
+356,2,2026-04-20,GOOGLE ADS #2215,Google Ads,Marketing,-90.33,RBC Visa,RBC_Visa_2026_04.pdf,0
+357,2,2026-04-16,NOTION LABS #5703,Notion,Software/SaaS,-15.12,RBC Visa,RBC_Visa_2026_04.pdf,0
+358,2,2026-04-04,STAPLES #8581,Staples,Office Supplies,-79.58,RBC Visa,RBC_Visa_2026_04.pdf,0
+359,2,2026-04-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-11.8,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+360,1,2026-04-04,DEPOSIT,Square Payout,Client Revenue,5988.35,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+361,1,2026-04-23,DEPOSIT,Square Payout,Client Revenue,4367.08,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+362,1,2026-04-18,DEPOSIT,Stripe Payout,Client Revenue,6308.48,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+363,1,2026-04-27,STAPLES #2381,Staples,Office Supplies,-109.41,RBC Visa,RBC_Visa_2026_04.pdf,0
+364,1,2026-04-07,ZOOM.US #8199,Zoom,Software/SaaS,-15.25,RBC Visa,RBC_Visa_2026_04.pdf,0
+365,1,2026-04-21,YMCA #5634,YMCA,Health/Wellness,-49.61,RBC Visa,RBC_Visa_2026_04.pdf,0
+366,1,2026-04-26,GOOGLE ADS #1857,Google Ads,Marketing,-242.72,RBC Visa,RBC_Visa_2026_04.pdf,0
+367,1,2026-04-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-13.89,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+368,3,2026-04-13,DEPOSIT,Stripe Payout,Client Revenue,5485.48,RBC Chequing,RBC_Chequing_2026_04.pdf,1
+369,3,2026-04-20,DEPOSIT,Client e-Transfer,Client Revenue,11855.15,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+370,3,2026-04-11,DEPOSIT,Square Payout,Client Revenue,12326.83,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+371,3,2026-04-06,CANVA #3317,Canva,Software/SaaS,-39.67,RBC Visa,RBC_Visa_2026_04.pdf,0
+372,3,2026-04-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-9.1,RBC Chequing,RBC_Chequing_2026_04.pdf,0
+373,4,2026-05-15,PAYROLL DEPOSIT,Employer Payroll,Income,3059.24,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+374,4,2026-05-30,PAYROLL DEPOSIT,Employer Payroll,Income,3063.49,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+375,4,2026-05-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+376,4,2026-05-04,WHOLE FOODS #6381,Whole Foods,Groceries,-161.2,RBC Visa,RBC_Visa_2026_05.pdf,0
+377,4,2026-05-23,FARM BOY #2531,Farm Boy,Groceries,-251.65,RBC Visa,RBC_Visa_2026_05.pdf,0
+378,4,2026-05-15,UBER EATS #6940,Uber Eats,Dining,-83.48,RBC Visa,RBC_Visa_2026_05.pdf,0
+379,4,2026-05-08,TIM HORTONS #4145,Tim Hortons,Coffee,-11.47,RBC Visa,RBC_Visa_2026_05.pdf,0
+380,4,2026-05-06,SHELL #2657,Shell,Fuel,-52.75,RBC Visa,RBC_Visa_2026_05.pdf,0
+381,4,2026-05-19,ENBRIDGE #6517,Enbridge Gas,Utilities,-213.62,RBC Chequing,RBC_Visa_2026_05.pdf,0
+382,4,2026-05-21,NETFLIX #3962,Netflix,Subscriptions,-19.42,RBC Visa,RBC_Visa_2026_05.pdf,0
+383,4,2026-05-26,SHOPPERS DRUG #8170,Shoppers Drug Mart,Health/Wellness,-121.83,RBC Visa,RBC_Visa_2026_05.pdf,0
+384,4,2026-05-13,DAYCARE #8277,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2026_05.pdf,0
+385,4,2026-05-09,HOME DEPOT #8684,Home Depot,Home Maintenance,-227.58,RBC Visa,RBC_Visa_2026_05.pdf,0
+386,4,2026-05-13,THE KEG #8218,The Keg,Dining,-103.01,RBC Visa,RBC_Visa_2026_05.pdf,0
+387,4,2026-05-26,HOME DEPOT #9239,Home Depot,Home Maintenance,-134.26,RBC Visa,RBC_Visa_2026_05.pdf,0
+388,4,2026-05-15,STARBUCKS #3267,Starbucks,Coffee,-21.46,RBC Visa,RBC_Visa_2026_05.pdf,0
+389,2,2026-05-04,DEPOSIT,Client e-Transfer,Client Revenue,5790.6,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+390,2,2026-05-20,DEPOSIT,Square Payout,Client Revenue,7432.04,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+391,2,2026-05-26,ZOOM.US #9410,Zoom,Software/SaaS,-25.31,RBC Visa,RBC_Visa_2026_05.pdf,0
+392,2,2026-05-15,STAPLES #8391,Staples,Office Supplies,-24.63,RBC Visa,RBC_Visa_2026_05.pdf,0
+393,2,2026-05-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-14.85,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+394,1,2026-05-16,DEPOSIT,Square Payout,Client Revenue,3530.19,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+395,1,2026-05-14,STAPLES #4678,Staples,Office Supplies,-119.43,RBC Visa,RBC_Visa_2026_05.pdf,0
+396,1,2026-05-05,NOTION LABS #3392,Notion,Software/SaaS,-81.65,RBC Visa,RBC_Visa_2026_05.pdf,0
+397,1,2026-05-11,YMCA #3273,YMCA,Health/Wellness,-167.2,RBC Visa,RBC_Visa_2026_05.pdf,0
+398,1,2026-05-17,MAILCHIMP #2298,Mailchimp,Marketing,-302.24,RBC Visa,RBC_Visa_2026_05.pdf,0
+399,1,2026-05-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-6.19,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+400,3,2026-05-07,DEPOSIT,Square Payout,Client Revenue,10507.56,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+401,3,2026-05-15,WEWORK #4893,WeWork,Rent/Lease,-40.01,RBC Visa,RBC_Visa_2026_05.pdf,0
+402,3,2026-05-03,CANVA #8489,Canva,Software/SaaS,-31.79,RBC Visa,RBC_Visa_2026_05.pdf,0
+403,3,2026-05-17,STAPLES #9443,Staples,Office Supplies,-77.66,RBC Visa,RBC_Visa_2026_05.pdf,0
+404,3,2026-05-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-11.75,RBC Chequing,RBC_Chequing_2026_05.pdf,0

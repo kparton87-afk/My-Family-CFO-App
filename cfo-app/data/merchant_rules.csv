@@ -1,0 +1,52 @@
+id,pattern,merchant,category,entity_hint
+1,LOBLAWS,Loblaws,Groceries,Household
+2,SOBEYS,Sobeys,Groceries,Household
+3,COSTCO WHOLESALE,Costco,Groceries,Household
+4,WHOLE FOODS,Whole Foods,Groceries,Household
+5,FARM BOY,Farm Boy,Groceries,Household
+6,STARBUCKS,Starbucks,Coffee,Household
+7,TIM HORTONS,Tim Hortons,Coffee,Household
+8,UBER EATS,Uber Eats,Dining,Household
+9,DOORDASH,DoorDash,Dining,Household
+10,THE KEG,The Keg,Dining,Household
+11,PETRO-CANADA,Petro-Canada,Fuel,Household
+12,SHELL,Shell,Fuel,Household
+13,ESSO,Esso,Fuel,Household
+14,PRESTO,Presto Transit,Transport,Household
+15,UBER TRIP,Uber,Transport,Household
+16,ENBRIDGE,Enbridge Gas,Utilities,Household
+17,HYDRO,Hydro One,Utilities,Household
+18,ROGERS,Rogers,Phone/Internet,Household
+19,BELL CANADA,Bell,Phone/Internet,Household
+20,TELUS,Telus,Phone/Internet,Household
+21,NETFLIX,Netflix,Subscriptions,Household
+22,SPOTIFY,Spotify,Subscriptions,Household
+23,DISNEY PLUS,Disney+,Subscriptions,Household
+24,AMAZON,Amazon,Shopping,Household
+25,SHOPPERS DRUG,Shoppers Drug Mart,Health/Wellness,Household
+26,CANADIAN TIRE,Canadian Tire,Home Maintenance,Household
+27,HOME DEPOT,Home Depot,Home Maintenance,Household
+28,RBC MORTGAGE,RBC Mortgage,Mortgage,Household
+29,INTACT INSURANCE,Intact Insurance,Insurance,Household
+30,SUN LIFE,Sun Life,Insurance,Household
+31,YMCA,YMCA,Health/Wellness,Household
+32,INDIGO,Indigo,Education,Household
+33,DAYCARE,Bright Path Daycare,Childcare,Household
+34,STRIPE,Stripe Payout,Client Revenue,
+35,SQUARE INC,Square Payout,Client Revenue,
+36,E-TRANSFER,Client e-Transfer,Client Revenue,
+37,ADOBE,Adobe,Software/SaaS,Mindful Entrepreneur
+38,GOOGLE WORKSPACE,Google Workspace,Software/SaaS,
+39,NOTION LABS,Notion,Software/SaaS,Mindful Entrepreneur
+40,ZOOM.US,Zoom,Software/SaaS,
+41,CANVA,Canva,Software/SaaS,Mindful Entrepreneur
+42,MAILCHIMP,Mailchimp,Marketing,Mindful Entrepreneur
+43,META PLATFORMS,Meta Ads,Marketing,Mindful Entrepreneur
+44,GOOGLE ADS,Google Ads,Marketing,Mindful Entrepreneur
+45,STAPLES,Staples,Office Supplies,
+46,WEWORK,WeWork,Rent/Lease,Vela Wealth
+47,LCBO,LCBO,Entertainment,Household
+48,CRA,Canada Revenue Agency,Taxes,
+49,WAVE PAYROLL,Wave Payroll,Payroll,
+50,RBC MONTHLY FEE,RBC,Bank Fees,
+51,INTEREST CHARGE,RBC,Bank Fees,

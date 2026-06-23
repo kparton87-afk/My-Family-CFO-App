@@ -1,0 +1,108 @@
+:root {
+  --bg: #0f1419;
+  --panel: #1a212b;
+  --panel-2: #222b38;
+  --border: #2c3848;
+  --text: #e6edf3;
+  --muted: #8b98a8;
+  --accent: #4f9da6;
+  --accent-2: #6fb3bd;
+  --green: #4caf7d;
+  --red: #e06b6b;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+}
+
+.app { max-width: 1200px; margin: 0 auto; padding: 24px 20px 64px; }
+
+header.top {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin-bottom: 8px; flex-wrap: wrap; gap: 8px;
+}
+header.top h1 { font-size: 22px; margin: 0; letter-spacing: 0.3px; }
+header.top .sub { color: var(--muted); font-size: 13px; }
+
+.banner {
+  background: #2a2410; border: 1px solid #5c4a16; color: #e8d28a;
+  padding: 8px 12px; border-radius: 8px; font-size: 12.5px; margin: 12px 0 20px;
+}
+
+.section { margin-bottom: 28px; }
+.section h2 {
+  font-size: 14px; text-transform: uppercase; letter-spacing: 1px;
+  color: var(--muted); margin: 0 0 12px; font-weight: 600;
+}
+
+.panel {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: 12px; padding: 18px; box-shadow: var(--shadow);
+}
+
+/* Net worth header row */
+.nw-head { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 8px; }
+.nw-big { font-size: 30px; font-weight: 700; }
+.nw-change { font-size: 13px; padding: 3px 8px; border-radius: 6px; }
+.nw-change.up { background: rgba(76,175,125,0.15); color: var(--green); }
+.nw-change.down { background: rgba(224,107,107,0.15); color: var(--red); }
+
+/* Filters */
+.filters { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+select, input[type=text] {
+  background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+  border-radius: 8px; padding: 7px 10px; font-size: 13px; outline: none;
+}
+input[type=text]:focus, select:focus { border-color: var(--accent); }
+button {
+  background: var(--accent); color: #04201f; border: none; border-radius: 8px;
+  padding: 8px 14px; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+button:hover { background: var(--accent-2); }
+button.ghost { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+button.ghost.active { border-color: var(--accent); color: var(--accent-2); }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; cursor: pointer; transition: border-color .15s; }
+.card:hover { border-color: var(--accent); }
+.card.active { border-color: var(--accent); }
+.card .name { font-weight: 600; font-size: 15px; margin-bottom: 2px; }
+.card .kind { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+.card .row { display: flex; justify-content: space-between; margin-top: 10px; font-size: 13px; }
+.card .row .lbl { color: var(--muted); }
+.pos { color: var(--green); } .neg { color: var(--red); }
+.card .nw { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); }
+
+/* Two-column for category + transactions area sharing controls */
+.grid-2 { display: grid; grid-template-columns: 360px 1fr; gap: 20px; }
+@media (max-width: 860px) { .grid-2 { grid-template-columns: 1fr; } }
+
+/* Table */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: .5px; cursor: pointer; user-select: none; }
+td.amt, th.amt { text-align: right; font-variant-numeric: tabular-nums; }
+tr.flagged td { background: rgba(224,107,107,0.07); }
+.badge { font-size: 10px; background: var(--red); color: #fff; padding: 1px 6px; border-radius: 10px; margin-left: 6px; }
+.chip { font-size: 11px; background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 1px 8px; color: var(--muted); }
+.table-wrap { max-height: 460px; overflow: auto; }
+
+/* Ask box */
+.ask-row { display: flex; gap: 8px; }
+.ask-row input { flex: 1; }
+.ask-answer { margin-top: 14px; background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px; white-space: pre-wrap; line-height: 1.5; }
+.ask-mode { font-size: 11px; color: var(--muted); margin-top: 8px; }
+.ask-examples { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+.ask-examples span { font-size: 12px; color: var(--accent-2); cursor: pointer; border: 1px dashed var(--border); padding: 3px 8px; border-radius: 8px; }
+
+.muted { color: var(--muted); }
+.loading { color: var(--muted); padding: 20px; }
+.error { color: var(--red); padding: 12px; }
