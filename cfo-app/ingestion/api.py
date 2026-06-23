@@ -8,7 +8,6 @@ Run:  uvicorn ingestion.api:app --reload --port 8000
 from __future__ import annotations
 
 import os
-import re
 import sqlite3
 from pathlib import Path
 from typing import Any, Optional
@@ -20,7 +19,7 @@ from pydantic import BaseModel
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = Path(os.environ.get("CFO_DB", ROOT / "db" / "cfo.db"))
 
-app = FastAPI(title="Family CFO API", version="1.0")
+app = FastAPI(title="Family CFO API", version="2.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],  # local-first; tighten when hosted
@@ -41,16 +40,16 @@ def rows(cur) -> list[dict[str, Any]]:
     return [dict(r) for r in cur.fetchall()]
 
 
-def resolve_entity(conn, entity: Optional[str]) -> Optional[int]:
-    """Accept an entity id or 'all'/None. Returns int id or None for all."""
+def resolve_entity(conn, entity: Optional[str]) -> Optional[str]:
+    """Accept an entity_code or display name or 'all'/None. Returns code or None."""
     if entity in (None, "", "all"):
         return None
-    if str(entity).isdigit():
-        return int(entity)
-    row = conn.execute("SELECT id FROM entities WHERE name = ?", (entity,)).fetchone()
+    row = conn.execute(
+        "SELECT entity_code FROM entities WHERE entity_code = ? OR display_name = ?",
+        (entity, entity)).fetchone()
     if not row:
         raise HTTPException(404, f"Unknown entity: {entity}")
-    return row["id"]
+    return row["entity_code"]
 
 
 # ── Meta ──────────────────────────────────────────────────────────────────────
@@ -65,7 +64,8 @@ def health():
 def entities():
     conn = db()
     try:
-        return rows(conn.execute("SELECT id, name, kind, description, currency FROM entities ORDER BY id"))
+        return rows(conn.execute(
+            "SELECT entity_code, display_name, kind FROM entities ORDER BY entity_code"))
     finally:
         conn.close()
 
@@ -74,55 +74,65 @@ def entities():
 
 @app.get("/api/summary")
 def summary():
-    """Per-book income / expenses / net + current net worth."""
+    """Per-book income / expenses / net, plus family net worth + date range."""
     conn = db()
     try:
-        summ = rows(conn.execute("SELECT * FROM v_entity_summary ORDER BY entity_id"))
-        nw = {r["entity_id"]: r for r in conn.execute(
-            """SELECT entity_id, net_worth FROM v_networth_timeline
-               WHERE snapshot_date = (SELECT MAX(snapshot_date) FROM networth)"""
-        )}
-        for s in summ:
-            s["net_worth"] = round(nw.get(s["entity_id"], {"net_worth": 0})["net_worth"], 2) \
-                if s["entity_id"] in nw else 0.0
+        books = rows(conn.execute(
+            "SELECT * FROM v_entity_summary ORDER BY entity_code"))
+        # alignment mix per book (outflows)
+        align = {}
+        for r in conn.execute(
+            """SELECT entity, COALESCE(NULLIF(values_tag,''),'Untagged') tag,
+                      ROUND(SUM(-amount),2) total FROM transactions
+               WHERE direction='outflow' GROUP BY entity, tag"""):
+            align.setdefault(r["entity"], {})[r["tag"]] = r["total"]
+        for b in books:
+            b["alignment"] = align.get(b["entity_code"], {})
+
+        nw = conn.execute(
+            """SELECT net_worth, assets, liabilities FROM v_networth_timeline
+               WHERE snapshot_date=(SELECT MAX(snapshot_date) FROM networth)""").fetchone()
+        rng = conn.execute(
+            "SELECT MIN(txn_date) a, MAX(txn_date) b FROM transactions").fetchone()
         totals = {
-            "income": round(sum(s["income"] for s in summ), 2),
-            "expenses": round(sum(s["expenses"] for s in summ), 2),
-            "net": round(sum(s["net"] for s in summ), 2),
-            "net_worth": round(sum(s["net_worth"] for s in summ), 2),
+            "income": round(sum(b["income"] for b in books), 2),
+            "expenses": round(sum(b["expenses"] for b in books), 2),
+            "net": round(sum(b["net"] for b in books), 2),
+            "net_worth": round(nw["net_worth"], 2) if nw else 0.0,
+            "assets": round(nw["assets"], 2) if nw else 0.0,
+            "liabilities": round(nw["liabilities"], 2) if nw else 0.0,
+            "period_start": rng["a"], "period_end": rng["b"],
         }
-        return {"books": summ, "totals": totals}
+        return {"books": books, "totals": totals}
     finally:
         conn.close()
 
 
-# ── Section 1: net worth timeline ─────────────────────────────────────────────
+# ── Section 1: net worth timeline (family-level, Corporate vs Personal) ────────
 
 @app.get("/api/networth")
-def networth(entity: Optional[str] = Query(None)):
+def networth(view: str = Query("all")):
     conn = db()
     try:
-        eid = resolve_entity(conn, entity)
-        if eid is None:
-            series = rows(conn.execute(
-                """SELECT snapshot_date,
-                          ROUND(SUM(assets),2)      AS assets,
-                          ROUND(SUM(liabilities),2) AS liabilities,
-                          ROUND(SUM(net_worth),2)   AS net_worth
-                   FROM v_networth_timeline GROUP BY snapshot_date ORDER BY snapshot_date"""))
-        else:
-            series = rows(conn.execute(
-                """SELECT snapshot_date, assets, liabilities, net_worth
-                   FROM v_networth_timeline WHERE entity_id = ? ORDER BY snapshot_date""", (eid,)))
+        series = rows(conn.execute(
+            """SELECT snapshot_date, assets, liabilities, net_worth,
+                      personal_nw, corporate_nw
+               FROM v_networth_timeline ORDER BY snapshot_date"""))
+        key = {"personal": "personal_nw", "corporate": "corporate_nw"}.get(view, "net_worth")
+        for s in series:
+            s["value"] = s[key]
         change = None
         if len(series) >= 2:
-            first, last = series[0]["net_worth"], series[-1]["net_worth"]
-            change = {
-                "first": first, "latest": last,
-                "abs": round(last - first, 2),
-                "pct": round((last - first) / first * 100, 2) if first else None,
-            }
-        return {"series": series, "change": change}
+            first, last = series[0]["value"], series[-1]["value"]
+            change = {"first": first, "latest": last, "abs": round(last - first, 2),
+                      "pct": round((last - first) / first * 100, 2) if first else None}
+        # latest holdings breakdown
+        latest = conn.execute("SELECT MAX(snapshot_date) m FROM networth").fetchone()["m"]
+        holdings = rows(conn.execute(
+            """SELECT line_type, owner, item, item_kind, value FROM networth
+               WHERE snapshot_date=? ORDER BY line_type DESC, value DESC""", (latest,)))
+        return {"series": series, "change": change, "view": view,
+                "latest_date": latest, "holdings": holdings}
     finally:
         conn.close()
 
@@ -130,20 +140,14 @@ def networth(entity: Optional[str] = Query(None)):
 # ── Section 3: spending by category ───────────────────────────────────────────
 
 @app.get("/api/categories")
-def categories(entity: Optional[str] = Query(None),
-               start: Optional[str] = Query(None),
-               end: Optional[str] = Query(None)):
+def categories(entity: Optional[str] = Query(None)):
     conn = db()
     try:
-        eid = resolve_entity(conn, entity)
-        where = ["amount < 0"]
+        code = resolve_entity(conn, entity)
+        where = ["direction='outflow'"]
         params: list[Any] = []
-        if eid is not None:
-            where.append("entity_id = ?"); params.append(eid)
-        if start:
-            where.append("txn_date >= ?"); params.append(start)
-        if end:
-            where.append("txn_date <= ?"); params.append(end)
+        if code:
+            where.append("entity = ?"); params.append(code)
         clause = " AND ".join(where)
         return rows(conn.execute(
             f"""SELECT category, ROUND(SUM(-amount),2) AS total, COUNT(*) AS count
@@ -153,44 +157,76 @@ def categories(entity: Optional[str] = Query(None),
         conn.close()
 
 
+# ── Values alignment + Need/Want ──────────────────────────────────────────────
+
+@app.get("/api/alignment")
+def alignment(entity: Optional[str] = Query(None)):
+    conn = db()
+    try:
+        code = resolve_entity(conn, entity)
+        base = "FROM transactions WHERE direction='outflow'"
+        params: list[Any] = []
+        if code:
+            base += " AND entity = ?"; params.append(code)
+        values = rows(conn.execute(
+            f"""SELECT COALESCE(NULLIF(values_tag,''),'Untagged') AS values_tag,
+                       ROUND(SUM(-amount),2) total, COUNT(*) count
+                {base} GROUP BY values_tag ORDER BY total DESC""", params))
+        needwant = rows(conn.execute(
+            f"""SELECT COALESCE(NULLIF(essential,''),'n/a') AS essential,
+                       ROUND(SUM(-amount),2) total, COUNT(*) count
+                {base} GROUP BY essential ORDER BY total DESC""", params))
+        # the misaligned / review items themselves (actionable list)
+        flagged = rows(conn.execute(
+            f"""SELECT txn_id, txn_date, entity, merchant, category, subcategory,
+                       ROUND(-amount,2) amount, values_tag, notes
+                {base} AND values_tag IN ('Misaligned','Review')
+                ORDER BY -amount DESC LIMIT 25""", params))
+        return {"by_values": values, "by_need_want": needwant, "flagged": flagged}
+    finally:
+        conn.close()
+
+
 # ── Section 4: transactions ───────────────────────────────────────────────────
 
 @app.get("/api/transactions")
 def transactions(entity: Optional[str] = Query(None),
                  category: Optional[str] = Query(None),
+                 values_tag: Optional[str] = Query(None),
+                 essential: Optional[str] = Query(None),
                  q: Optional[str] = Query(None),
                  flagged: Optional[bool] = Query(None),
-                 start: Optional[str] = Query(None),
-                 end: Optional[str] = Query(None),
-                 limit: int = Query(500, le=5000),
+                 limit: int = Query(1000, le=5000),
                  offset: int = Query(0)):
     conn = db()
     try:
-        eid = resolve_entity(conn, entity)
+        code = resolve_entity(conn, entity)
         where: list[str] = []
         params: list[Any] = []
-        if eid is not None:
-            where.append("t.entity_id = ?"); params.append(eid)
+        if code:
+            where.append("t.entity = ?"); params.append(code)
         if category:
             where.append("t.category = ?"); params.append(category)
+        if values_tag:
+            where.append("t.values_tag = ?"); params.append(values_tag)
+        if essential:
+            where.append("t.essential = ?"); params.append(essential)
         if q:
-            where.append("(t.description LIKE ? OR t.merchant LIKE ?)")
+            where.append("(t.description_raw LIKE ? OR t.merchant LIKE ?)")
             params += [f"%{q}%", f"%{q}%"]
         if flagged is not None:
             where.append("t.flagged = ?"); params.append(1 if flagged else 0)
-        if start:
-            where.append("t.txn_date >= ?"); params.append(start)
-        if end:
-            where.append("t.txn_date <= ?"); params.append(end)
         clause = ("WHERE " + " AND ".join(where)) if where else ""
         total = conn.execute(
             f"SELECT COUNT(*) FROM transactions t {clause}", params).fetchone()[0]
         data = rows(conn.execute(
-            f"""SELECT t.id, t.txn_date, e.name AS entity, t.entity_id, t.description,
-                       t.merchant, t.category, t.amount, t.account, t.source, t.flagged
-                FROM transactions t JOIN entities e ON e.id = t.entity_id
+            f"""SELECT t.txn_id, t.txn_date, e.display_name AS entity_name, t.entity,
+                       t.account, t.description_raw, t.merchant, t.category, t.subcategory,
+                       t.amount, t.direction, t.values_tag, t.essential, t.recurring,
+                       t.tax_relevant, t.notes, t.flagged, t.source_file
+                FROM transactions t JOIN entities e ON e.entity_code = t.entity
                 {clause}
-                ORDER BY t.txn_date DESC, t.id DESC
+                ORDER BY t.txn_date DESC, t.txn_id DESC
                 LIMIT ? OFFSET ?""", params + [limit, offset]))
         return {"total": total, "limit": limit, "offset": offset, "transactions": data}
     finally:
@@ -204,40 +240,69 @@ class AskRequest(BaseModel):
 
 
 def collect_context(conn) -> dict:
-    """Compact aggregates the answerer can reason over."""
     return {
-        "books": rows(conn.execute("SELECT * FROM v_entity_summary ORDER BY entity_id")),
-        "net_worth_latest": rows(conn.execute(
-            """SELECT entity_name, net_worth FROM v_networth_timeline
-               WHERE snapshot_date=(SELECT MAX(snapshot_date) FROM networth)""")),
+        "period": dict(conn.execute(
+            "SELECT MIN(txn_date) start, MAX(txn_date) end FROM transactions").fetchone()),
+        "books": rows(conn.execute("SELECT * FROM v_entity_summary ORDER BY entity_code")),
+        "net_worth_timeline": rows(conn.execute(
+            "SELECT snapshot_date, assets, liabilities, net_worth FROM v_networth_timeline ORDER BY snapshot_date")),
+        "values_alignment": rows(conn.execute(
+            """SELECT COALESCE(NULLIF(values_tag,''),'Untagged') values_tag,
+                      ROUND(SUM(-amount),2) total, COUNT(*) count FROM transactions
+               WHERE direction='outflow' GROUP BY values_tag ORDER BY total DESC""")),
+        "need_want": rows(conn.execute(
+            """SELECT COALESCE(NULLIF(essential,''),'n/a') essential,
+                      ROUND(SUM(-amount),2) total FROM transactions
+               WHERE direction='outflow' GROUP BY essential""")),
         "top_categories": rows(conn.execute(
             """SELECT category, ROUND(SUM(-amount),2) total FROM transactions
-               WHERE amount<0 GROUP BY category ORDER BY total DESC LIMIT 15""")),
+               WHERE direction='outflow' GROUP BY category ORDER BY total DESC LIMIT 15""")),
         "by_book_category": rows(conn.execute(
-            """SELECT e.name entity, category, ROUND(SUM(-amount),2) total
-               FROM transactions t JOIN entities e ON e.id=t.entity_id
-               WHERE amount<0 GROUP BY e.name, category ORDER BY total DESC LIMIT 40""")),
+            """SELECT e.display_name entity, category, ROUND(SUM(-amount),2) total
+               FROM transactions t JOIN entities e ON e.entity_code=t.entity
+               WHERE direction='outflow' GROUP BY e.display_name, category
+               ORDER BY total DESC LIMIT 50""")),
+        "misaligned": rows(conn.execute(
+            """SELECT merchant, category, ROUND(-amount,2) amount, notes FROM transactions
+               WHERE values_tag='Misaligned' ORDER BY -amount DESC""")),
     }
 
 
 def rule_based_answer(question: str, ctx: dict) -> dict:
-    """Deterministic fallback when no ANTHROPIC_API_KEY is set."""
     qll = question.lower()
 
     def fmt(n): return f"${n:,.2f}"
 
-    # net worth
     if "net worth" in qll or "networth" in qll:
-        total = sum(r["net_worth"] for r in ctx["net_worth_latest"])
-        lines = [f"- {r['entity_name']}: {fmt(r['net_worth'])}" for r in ctx["net_worth_latest"]]
-        return {"answer": f"Consolidated net worth is {fmt(total)}.\n" + "\n".join(lines),
-                "table": ctx["net_worth_latest"]}
+        last = ctx["net_worth_timeline"][-1]
+        first = ctx["net_worth_timeline"][0]
+        delta = round(last["net_worth"] - first["net_worth"], 2)
+        return {"answer": f"Family net worth is {fmt(last['net_worth'])} as of "
+                          f"{last['snapshot_date']} (assets {fmt(last['assets'])} − liabilities "
+                          f"{fmt(last['liabilities'])}). That's {fmt(delta)} since {first['snapshot_date']}.",
+                "table": ctx["net_worth_timeline"]}
 
-    # category spend, optionally per book
+    if "misalign" in qll or "waste" in qll or "avoid" in qll:
+        tot = sum(m["amount"] for m in ctx["misaligned"])
+        return {"answer": f"Misaligned spending totals {fmt(tot)} across "
+                          f"{len(ctx['misaligned'])} items — e.g. "
+                          + ", ".join(f"{m['merchant']} ({fmt(m['amount'])})" for m in ctx["misaligned"][:5]),
+                "table": ctx["misaligned"]}
+
+    if "align" in qll or "values" in qll:
+        return {"answer": "Spending by values alignment: " +
+                ", ".join(f"{v['values_tag']} {fmt(v['total'])}" for v in ctx["values_alignment"]),
+                "table": ctx["values_alignment"]}
+
+    if "need" in qll or "want" in qll or "essential" in qll:
+        return {"answer": "Need vs Want (outflows): " +
+                ", ".join(f"{n['essential']} {fmt(n['total'])}" for n in ctx["need_want"]),
+                "table": ctx["need_want"]}
+
     book = next((b["entity_name"] for b in ctx["books"]
                  if b["entity_name"].lower().split()[0] in qll), None)
     cat = next((c["category"] for c in ctx["top_categories"]
-                if c["category"].lower().split("/")[0] in qll), None)
+                if c["category"].lower().split("/")[0].split("&")[0].strip() in qll), None)
     if cat:
         if book:
             match = [r for r in ctx["by_book_category"]
@@ -248,24 +313,22 @@ def rule_based_answer(question: str, ctx: dict) -> dict:
         return {"answer": f"Total {cat} spending across all books is {fmt(tot)}.",
                 "table": [r for r in ctx["by_book_category"] if r["category"] == cat]}
 
-    # income / expenses for a book
-    if book and ("income" in qll or "revenue" in qll or "expense" in qll or "spend" in qll or "net" in qll):
+    if book:
         b = next(x for x in ctx["books"] if x["entity_name"] == book)
         return {"answer": f"{book}: income {fmt(b['income'])}, expenses {fmt(b['expenses'])}, "
-                          f"net {fmt(b['net'])}.", "table": [b]}
+                          f"net {fmt(b['net'])} over {ctx['period']['start']}–{ctx['period']['end']}.",
+                "table": [b]}
 
-    # biggest category
     if "biggest" in qll or "most" in qll or "top" in qll:
         top = ctx["top_categories"][:5]
         return {"answer": "Top spending categories: " +
-                ", ".join(f"{c['category']} ({fmt(c['total'])})" for c in top),
-                "table": top}
+                ", ".join(f"{c['category']} ({fmt(c['total'])})" for c in top), "table": top}
 
-    # default overview
     total_net = sum(b["net"] for b in ctx["books"])
-    return {"answer": "I can answer questions about net worth, income/expenses per book, "
-                      "and category spending. Overview: net across all books is "
-                      f"{fmt(total_net)}.", "table": ctx["books"]}
+    return {"answer": "Ask me about net worth, spending by book/category, values alignment "
+                      "(Aligned/Review/Misaligned), or Need vs Want. Quick read: combined net "
+                      f"across books is {fmt(total_net)} for {ctx['period']['start']}–{ctx['period']['end']}.",
+            "table": ctx["books"]}
 
 
 @app.post("/api/ask")
@@ -283,25 +346,26 @@ def ask(req: AskRequest):
         return out
 
     try:
-        import anthropic
         import json
+        import anthropic
         client = anthropic.Anthropic(api_key=api_key)
         msg = client.messages.create(
             model="claude-opus-4-8",
-            max_tokens=700,
+            max_tokens=800,
             system=(
-                "You are the analyst for a family-office finance dashboard. Answer the user's "
-                "question using ONLY the JSON aggregates provided. Amounts are CAD. Be concise, "
-                "lead with the number, and never invent figures not present in the data."
+                "You are the analyst for a family-office finance dashboard tracking three books "
+                "(Liminal Health & Wellness, Mindful Entrepreneur / Vela, Household). Answer using "
+                "ONLY the JSON aggregates provided. Amounts are CAD. The data is tagged with a values "
+                "alignment (Aligned/Review/Misaligned) and Need/Want — use these when the user asks "
+                "about values, alignment, or behaviour change. Be concise, lead with the number, and "
+                "never invent figures not present in the data."
             ),
-            messages=[{
-                "role": "user",
-                "content": f"Data:\n{json.dumps(ctx, indent=2)}\n\nQuestion: {req.question}",
-            }],
+            messages=[{"role": "user",
+                       "content": f"Data:\n{json.dumps(ctx, indent=2, default=str)}\n\nQuestion: {req.question}"}],
         )
         text = "".join(b.text for b in msg.content if getattr(b, "type", None) == "text")
         return {"answer": text.strip(), "table": None, "mode": "claude"}
-    except Exception as e:  # graceful fallback on any API error
+    except Exception as e:
         out = rule_based_answer(req.question, ctx)
         out["mode"] = f"rule-based (claude unavailable: {type(e).__name__})"
         return out

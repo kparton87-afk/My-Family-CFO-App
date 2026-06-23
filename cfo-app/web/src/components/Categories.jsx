@@ -26,7 +26,7 @@ export default function Categories({ entity, activeCat, onPickCat }) {
         <ResponsiveContainer width="100%" height={Math.max(220, data.length * 26)}>
           <BarChart data={data} layout="vertical" margin={{ left: 8, right: 16 }}>
             <XAxis type="number" tickFormatter={moneyShort} stroke="#8b98a8" fontSize={11} />
-            <YAxis type="category" dataKey="category" width={120} stroke="#8b98a8" fontSize={12} />
+            <YAxis type="category" dataKey="category" width={150} stroke="#8b98a8" fontSize={11.5} />
             <Tooltip
               cursor={{ fill: 'rgba(255,255,255,0.04)' }}
               contentStyle={{ background: '#1a212b', border: '1px solid #2c3848', borderRadius: 8, color: '#e6edf3' }}

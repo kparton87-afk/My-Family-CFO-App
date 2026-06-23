@@ -4,8 +4,10 @@ App and Dashboard to help track household and business spending, using AI to che
 ## The app lives in [`cfo-app/`](./cfo-app)
 
 A local-first, full-stack build: SQLite + FastAPI backend, React + Vite dashboard,
-RBC PDF-statement ingestion, and an AI "ask" box over your finances. It runs out
-of the box on synthetic sample data.
+RBC PDF-statement ingestion, and an AI "ask" box over your finances. It tracks
+three books (Liminal Health & Wellness, Mindful Entrepreneur / Vela, Household),
+net worth over time, and whether spending is **aligned with your values**
+(Aligned / Review / Misaligned, Need / Want) — loaded from your real exported data.
 
 ```bash
 cd cfo-app

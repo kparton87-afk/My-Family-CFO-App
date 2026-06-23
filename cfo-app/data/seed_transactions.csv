@@ -1,405 +1,325 @@
-id,entity_id,txn_date,description,merchant,category,amount,account,source,flagged
-1,4,2025-06-15,PAYROLL DEPOSIT,Employer Payroll,Income,3047.6,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-2,4,2025-06-30,PAYROLL DEPOSIT,Employer Payroll,Income,2617.51,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-3,4,2025-06-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-4,4,2025-06-25,FARM BOY #2424,Farm Boy,Groceries,-113.57,RBC Visa,RBC_Visa_2025_06.pdf,0
-5,4,2025-06-03,SOBEYS #4811,Sobeys,Groceries,-96.85,RBC Visa,RBC_Visa_2025_06.pdf,0
-6,4,2025-06-02,THE KEG #9928,The Keg,Dining,-89.54,RBC Visa,RBC_Visa_2025_06.pdf,0
-7,4,2025-06-16,STARBUCKS #3615,Starbucks,Coffee,-15.43,RBC Visa,RBC_Visa_2025_06.pdf,0
-8,4,2025-06-12,PETRO-CANADA #6514,Petro-Canada,Fuel,-58.89,RBC Visa,RBC_Visa_2025_06.pdf,0
-9,4,2025-06-14,HYDRO #5333,Hydro One,Utilities,-95.47,RBC Chequing,RBC_Visa_2025_06.pdf,0
-10,4,2025-06-25,ROGERS #7201,Rogers,Phone/Internet,-123.24,RBC Visa,RBC_Visa_2025_06.pdf,0
-11,4,2025-06-11,DISNEY PLUS #6925,Disney+,Subscriptions,-30.74,RBC Visa,RBC_Visa_2025_06.pdf,0
-12,4,2025-06-24,SHOPPERS DRUG #5741,Shoppers Drug Mart,Health/Wellness,-35.78,RBC Visa,RBC_Visa_2025_06.pdf,0
-13,4,2025-06-14,AMAZON #3664,Amazon,Shopping,-86.71,RBC Visa,RBC_Visa_2025_06.pdf,0
-14,4,2025-06-13,LCBO #2169,LCBO,Entertainment,-34.67,RBC Visa,RBC_Visa_2025_06.pdf,0
-15,4,2025-06-22,STARBUCKS #3677,Starbucks,Coffee,-8.74,RBC Visa,RBC_Visa_2025_06.pdf,0
-16,2,2025-06-15,DEPOSIT,Square Payout,Client Revenue,3711.71,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-17,2,2025-06-25,DEPOSIT,Square Payout,Client Revenue,5318.92,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-18,2,2025-06-26,GOOGLE WORKSPACE #1525,Google Workspace,Software/SaaS,-76.41,RBC Visa,RBC_Visa_2025_06.pdf,0
-19,2,2025-06-04,CANVA #6155,Canva,Software/SaaS,-29.51,RBC Visa,RBC_Visa_2025_06.pdf,0
-20,2,2025-06-17,STAPLES #3340,Staples,Office Supplies,-56.54,RBC Visa,RBC_Visa_2025_06.pdf,0
-21,2,2025-06-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.65,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-22,2,2025-06-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-1391.91,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-23,1,2025-06-20,DEPOSIT,Square Payout,Client Revenue,4829.0,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-24,1,2025-06-16,DEPOSIT,Client e-Transfer,Client Revenue,8766.5,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-25,1,2025-06-14,DEPOSIT,Stripe Payout,Client Revenue,4559.79,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-26,1,2025-06-04,STAPLES #3504,Staples,Office Supplies,-94.36,RBC Visa,RBC_Visa_2025_06.pdf,0
-27,1,2025-06-27,CANVA #2040,Canva,Software/SaaS,-68.48,RBC Visa,RBC_Visa_2025_06.pdf,0
-28,1,2025-06-21,YMCA #1188,YMCA,Health/Wellness,-179.4,RBC Visa,RBC_Visa_2025_06.pdf,0
-29,1,2025-06-05,GOOGLE ADS #5371,Google Ads,Marketing,-428.12,RBC Visa,RBC_Visa_2025_06.pdf,0
-30,1,2025-06-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-13.69,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-31,1,2025-06-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-1616.42,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-32,3,2025-06-16,DEPOSIT,Stripe Payout,Client Revenue,6444.84,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-33,3,2025-06-26,DEPOSIT,Client e-Transfer,Client Revenue,13908.87,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-34,3,2025-06-18,NOTION LABS #9317,Notion,Software/SaaS,-87.75,RBC Visa,RBC_Visa_2025_06.pdf,0
-35,3,2025-06-06,STAPLES #9837,Staples,Office Supplies,-54.26,RBC Visa,RBC_Visa_2025_06.pdf,0
-36,3,2025-06-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-15.53,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-37,3,2025-06-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-3013.84,RBC Chequing,RBC_Chequing_2025_06.pdf,0
-38,4,2025-07-15,PAYROLL DEPOSIT,Employer Payroll,Income,3242.95,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-39,4,2025-07-30,PAYROLL DEPOSIT,Employer Payroll,Income,3019.26,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-40,4,2025-07-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-41,4,2025-07-13,COSTCO WHOLESALE #4923,Costco,Groceries,-292.11,RBC Visa,RBC_Visa_2025_07.pdf,0
-42,4,2025-07-20,LOBLAWS #8962,Loblaws,Groceries,-307.8,RBC Visa,RBC_Visa_2025_07.pdf,0
-43,4,2025-07-26,UBER EATS #3103,Uber Eats,Dining,-86.26,RBC Visa,RBC_Visa_2025_07.pdf,0
-44,4,2025-07-19,TIM HORTONS #4470,Tim Hortons,Coffee,-8.64,RBC Visa,RBC_Visa_2025_07.pdf,0
-45,4,2025-07-24,HYDRO #7537,Hydro One,Utilities,-112.18,RBC Chequing,RBC_Visa_2025_07.pdf,0
-46,4,2025-07-16,SPOTIFY #2982,Spotify,Subscriptions,-32.49,RBC Visa,RBC_Visa_2025_07.pdf,0
-47,4,2025-07-04,SHOPPERS DRUG #4608,Shoppers Drug Mart,Health/Wellness,-77.4,RBC Visa,RBC_Visa_2025_07.pdf,0
-48,4,2025-07-24,DAYCARE #2104,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2025_07.pdf,0
-49,4,2025-07-04,LCBO #8953,LCBO,Entertainment,-55.99,RBC Visa,RBC_Visa_2025_07.pdf,0
-50,4,2025-07-19,THE KEG #8744,The Keg,Dining,-40.22,RBC Visa,RBC_Visa_2025_07.pdf,0
-51,2,2025-07-18,DEPOSIT,Stripe Payout,Client Revenue,6721.98,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-52,2,2025-07-23,ZOOM.US #7735,Zoom,Software/SaaS,-47.78,RBC Visa,RBC_Visa_2025_07.pdf,0
-53,2,2025-07-25,GOOGLE ADS #2612,Google Ads,Marketing,-89.25,RBC Visa,RBC_Visa_2025_07.pdf,0
-54,2,2025-07-25,ADOBE #5073,Adobe,Software/SaaS,-40.16,RBC Visa,RBC_Visa_2025_07.pdf,0
-55,2,2025-07-19,STAPLES #4006,Staples,Office Supplies,-62.1,RBC Visa,RBC_Visa_2025_07.pdf,0
-56,2,2025-07-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.79,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-57,1,2025-07-05,DEPOSIT,Square Payout,Client Revenue,5947.41,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-58,1,2025-07-22,STAPLES #2528,Staples,Office Supplies,-119.92,RBC Visa,RBC_Visa_2025_07.pdf,0
-59,1,2025-07-17,META PLATFORMS #1960,Meta Ads,Marketing,-319.93,RBC Visa,RBC_Visa_2025_07.pdf,0
-60,1,2025-07-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.65,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-61,3,2025-07-15,DEPOSIT,Client e-Transfer,Client Revenue,7558.11,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-62,3,2025-07-24,WEWORK #3536,WeWork,Rent/Lease,-192.32,RBC Visa,RBC_Visa_2025_07.pdf,0
-63,3,2025-07-08,CANVA #9883,Canva,Software/SaaS,-92.4,RBC Visa,RBC_Visa_2025_07.pdf,0
-64,3,2025-07-12,STAPLES #9238,Staples,Office Supplies,-21.0,RBC Visa,RBC_Visa_2025_07.pdf,0
-65,3,2025-07-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-15.19,RBC Chequing,RBC_Chequing_2025_07.pdf,0
-66,4,2025-08-15,PAYROLL DEPOSIT,Employer Payroll,Income,2971.79,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-67,4,2025-08-30,PAYROLL DEPOSIT,Employer Payroll,Income,2639.82,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-68,4,2025-08-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-69,4,2025-08-04,SOBEYS #7615,Sobeys,Groceries,-245.3,RBC Visa,RBC_Visa_2025_08.pdf,0
-70,4,2025-08-20,THE KEG #1651,The Keg,Dining,-53.31,RBC Visa,RBC_Visa_2025_08.pdf,0
-71,4,2025-08-15,TIM HORTONS #5272,Tim Hortons,Coffee,-16.52,RBC Visa,RBC_Visa_2025_08.pdf,0
-72,4,2025-08-24,SHELL #7484,Shell,Fuel,-60.71,RBC Visa,RBC_Visa_2025_08.pdf,0
-73,4,2025-08-22,HYDRO #2188,Hydro One,Utilities,-128.0,RBC Chequing,RBC_Visa_2025_08.pdf,0
-74,4,2025-08-21,ROGERS #2200,Rogers,Phone/Internet,-179.84,RBC Visa,RBC_Visa_2025_08.pdf,1
-75,4,2025-08-18,SPOTIFY #2127,Spotify,Subscriptions,-16.63,RBC Visa,RBC_Visa_2025_08.pdf,0
-76,4,2025-08-07,DAYCARE #9666,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2025_08.pdf,0
-77,4,2025-08-11,STARBUCKS #3200,Starbucks,Coffee,-20.91,RBC Visa,RBC_Visa_2025_08.pdf,0
-78,4,2025-08-05,LCBO #5462,LCBO,Entertainment,-82.28,RBC Visa,RBC_Visa_2025_08.pdf,0
-79,2,2025-08-22,DEPOSIT,Client e-Transfer,Client Revenue,3379.53,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-80,2,2025-08-09,DEPOSIT,Client e-Transfer,Client Revenue,6049.98,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-81,2,2025-08-10,ADOBE #2512,Adobe,Software/SaaS,-87.14,RBC Visa,RBC_Visa_2025_08.pdf,0
-82,2,2025-08-10,META PLATFORMS #3143,Meta Ads,Marketing,-83.81,RBC Visa,RBC_Visa_2025_08.pdf,0
-83,2,2025-08-10,ZOOM.US #8007,Zoom,Software/SaaS,-25.41,RBC Visa,RBC_Visa_2025_08.pdf,0
-84,2,2025-08-05,STAPLES #9938,Staples,Office Supplies,-22.9,RBC Visa,RBC_Visa_2025_08.pdf,0
-85,2,2025-08-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-6.36,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-86,1,2025-08-21,DEPOSIT,Client e-Transfer,Client Revenue,6625.66,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-87,1,2025-08-07,DEPOSIT,Client e-Transfer,Client Revenue,3459.34,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-88,1,2025-08-03,GOOGLE WORKSPACE #5088,Google Workspace,Software/SaaS,-86.61,RBC Visa,RBC_Visa_2025_08.pdf,0
-89,1,2025-08-13,YMCA #3532,YMCA,Health/Wellness,-145.92,RBC Visa,RBC_Visa_2025_08.pdf,0
-90,1,2025-08-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.37,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-91,3,2025-08-08,DEPOSIT,Stripe Payout,Client Revenue,13966.73,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-92,3,2025-08-12,WEWORK #5065,WeWork,Rent/Lease,-160.83,RBC Visa,RBC_Visa_2025_08.pdf,0
-93,3,2025-08-27,ZOOM.US #1634,Zoom,Software/SaaS,-70.21,RBC Visa,RBC_Visa_2025_08.pdf,0
-94,3,2025-08-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.22,RBC Chequing,RBC_Chequing_2025_08.pdf,0
-95,4,2025-09-15,PAYROLL DEPOSIT,Employer Payroll,Income,3171.61,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-96,4,2025-09-30,PAYROLL DEPOSIT,Employer Payroll,Income,2922.21,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-97,4,2025-09-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-98,4,2025-09-09,SOBEYS #7528,Sobeys,Groceries,-141.27,RBC Visa,RBC_Visa_2025_09.pdf,0
-99,4,2025-09-04,COSTCO WHOLESALE #6753,Costco,Groceries,-312.38,RBC Visa,RBC_Visa_2025_09.pdf,0
-100,4,2025-09-14,THE KEG #6425,The Keg,Dining,-103.14,RBC Visa,RBC_Visa_2025_09.pdf,0
-101,4,2025-09-10,SHELL #1626,Shell,Fuel,-53.93,RBC Visa,RBC_Visa_2025_09.pdf,0
-102,4,2025-09-15,HYDRO #8149,Hydro One,Utilities,-135.31,RBC Chequing,RBC_Visa_2025_09.pdf,0
-103,4,2025-09-18,TELUS #4114,Telus,Phone/Internet,-87.14,RBC Visa,RBC_Visa_2025_09.pdf,0
-104,4,2025-09-24,DISNEY PLUS #9821,Disney+,Subscriptions,-20.9,RBC Visa,RBC_Visa_2025_09.pdf,0
-105,4,2025-09-25,SHOPPERS DRUG #6967,Shoppers Drug Mart,Health/Wellness,-139.24,RBC Visa,RBC_Visa_2025_09.pdf,0
-106,4,2025-09-23,DAYCARE #3041,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2025_09.pdf,0
-107,4,2025-09-11,TIM HORTONS #7592,Tim Hortons,Coffee,-16.67,RBC Visa,RBC_Visa_2025_09.pdf,0
-108,4,2025-09-19,LCBO #7211,LCBO,Entertainment,-28.91,RBC Visa,RBC_Visa_2025_09.pdf,0
-109,4,2025-09-21,DOORDASH #9977,DoorDash,Dining,-90.45,RBC Visa,RBC_Visa_2025_09.pdf,0
-110,4,2025-09-11,AMAZON #6279,Amazon,Shopping,-88.86,RBC Visa,RBC_Visa_2025_09.pdf,0
-111,2,2025-09-17,DEPOSIT,Stripe Payout,Client Revenue,4676.09,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-112,2,2025-09-19,DEPOSIT,Square Payout,Client Revenue,4849.84,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-113,2,2025-09-04,CANVA #6491,Canva,Software/SaaS,-35.55,RBC Visa,RBC_Visa_2025_09.pdf,0
-114,2,2025-09-26,META PLATFORMS #4680,Meta Ads,Marketing,-186.83,RBC Visa,RBC_Visa_2025_09.pdf,0
-115,2,2025-09-03,STAPLES #2193,Staples,Office Supplies,-40.71,RBC Visa,RBC_Visa_2025_09.pdf,0
-116,2,2025-09-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-10.55,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-117,2,2025-09-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2926.73,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-118,1,2025-09-09,DEPOSIT,Client e-Transfer,Client Revenue,7653.74,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-119,1,2025-09-18,DEPOSIT,Stripe Payout,Client Revenue,5677.85,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-120,1,2025-09-23,DEPOSIT,Stripe Payout,Client Revenue,7463.26,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-121,1,2025-09-09,STAPLES #1822,Staples,Office Supplies,-33.47,RBC Visa,RBC_Visa_2025_09.pdf,0
-122,1,2025-09-05,ZOOM.US #9702,Zoom,Software/SaaS,-49.89,RBC Visa,RBC_Visa_2025_09.pdf,0
-123,1,2025-09-26,GOOGLE ADS #9270,Google Ads,Marketing,-541.37,RBC Visa,RBC_Visa_2025_09.pdf,0
-124,1,2025-09-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-10.27,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-125,1,2025-09-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2976.45,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-126,3,2025-09-08,DEPOSIT,Client e-Transfer,Client Revenue,12534.02,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-127,3,2025-09-17,DEPOSIT,Stripe Payout,Client Revenue,7495.59,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-128,3,2025-09-26,GOOGLE WORKSPACE #5499,Google Workspace,Software/SaaS,-55.27,RBC Visa,RBC_Visa_2025_09.pdf,0
-129,3,2025-09-24,STAPLES #6502,Staples,Office Supplies,-45.0,RBC Visa,RBC_Visa_2025_09.pdf,0
-130,3,2025-09-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-9.2,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-131,3,2025-09-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2096.37,RBC Chequing,RBC_Chequing_2025_09.pdf,0
-132,4,2025-10-15,PAYROLL DEPOSIT,Employer Payroll,Income,2696.86,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-133,4,2025-10-30,PAYROLL DEPOSIT,Employer Payroll,Income,2761.88,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-134,4,2025-10-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-135,4,2025-10-04,COSTCO WHOLESALE #9890,Costco,Groceries,-185.42,RBC Visa,RBC_Visa_2025_10.pdf,0
-136,4,2025-10-03,WHOLE FOODS #7381,Whole Foods,Groceries,-137.57,RBC Visa,RBC_Visa_2025_10.pdf,0
-137,4,2025-10-24,TIM HORTONS #8814,Tim Hortons,Coffee,-6.31,RBC Visa,RBC_Visa_2025_10.pdf,0
-138,4,2025-10-13,SHELL #7865,Shell,Fuel,-59.93,RBC Visa,RBC_Visa_2025_10.pdf,0
-139,4,2025-10-25,ENBRIDGE #8999,Enbridge Gas,Utilities,-167.38,RBC Chequing,RBC_Visa_2025_10.pdf,0
-140,4,2025-10-15,BELL CANADA #6507,Bell,Phone/Internet,-125.99,RBC Visa,RBC_Visa_2025_10.pdf,0
-141,4,2025-10-27,NETFLIX #8657,Netflix,Subscriptions,-20.11,RBC Visa,RBC_Visa_2025_10.pdf,0
-142,4,2025-10-20,CANADIAN TIRE #2375,Canadian Tire,Home Maintenance,-238.83,RBC Visa,RBC_Visa_2025_10.pdf,0
-143,4,2025-10-06,CANADIAN TIRE #1823,Canadian Tire,Home Maintenance,-350.74,RBC Visa,RBC_Visa_2025_10.pdf,0
-144,2,2025-10-15,DEPOSIT,Client e-Transfer,Client Revenue,4033.17,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-145,2,2025-10-13,DEPOSIT,Client e-Transfer,Client Revenue,4090.0,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-146,2,2025-10-15,ADOBE #8705,Adobe,Software/SaaS,-32.94,RBC Visa,RBC_Visa_2025_10.pdf,0
-147,2,2025-10-19,META PLATFORMS #4673,Meta Ads,Marketing,-88.13,RBC Visa,RBC_Visa_2025_10.pdf,0
-148,2,2025-10-26,ADOBE #1508,Adobe,Software/SaaS,-91.45,RBC Visa,RBC_Visa_2025_10.pdf,0
-149,2,2025-10-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.99,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-150,1,2025-10-22,DEPOSIT,Stripe Payout,Client Revenue,4144.77,RBC Chequing,RBC_Chequing_2025_10.pdf,1
-151,1,2025-10-05,STAPLES #8619,Staples,Office Supplies,-74.22,RBC Visa,RBC_Visa_2025_10.pdf,0
-152,1,2025-10-26,CANVA #2876,Canva,Software/SaaS,-42.62,RBC Visa,RBC_Visa_2025_10.pdf,0
-153,1,2025-10-07,SHOPPERS DRUG #1420,Shoppers Drug Mart,Health/Wellness,-174.53,RBC Visa,RBC_Visa_2025_10.pdf,0
-154,1,2025-10-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-11.76,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-155,3,2025-10-15,DEPOSIT,Stripe Payout,Client Revenue,14591.29,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-156,3,2025-10-05,DEPOSIT,Square Payout,Client Revenue,10957.82,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-157,3,2025-10-24,WEWORK #1672,WeWork,Rent/Lease,-159.05,RBC Visa,RBC_Visa_2025_10.pdf,0
-158,3,2025-10-15,ADOBE #9289,Adobe,Software/SaaS,-66.91,RBC Visa,RBC_Visa_2025_10.pdf,0
-159,3,2025-10-02,STAPLES #2729,Staples,Office Supplies,-104.21,RBC Visa,RBC_Visa_2025_10.pdf,0
-160,3,2025-10-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-10.34,RBC Chequing,RBC_Chequing_2025_10.pdf,0
-161,4,2025-11-15,PAYROLL DEPOSIT,Employer Payroll,Income,2853.53,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-162,4,2025-11-30,PAYROLL DEPOSIT,Employer Payroll,Income,3224.1,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-163,4,2025-11-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-164,4,2025-11-07,COSTCO WHOLESALE #9817,Costco,Groceries,-258.77,RBC Visa,RBC_Visa_2025_11.pdf,0
-165,4,2025-11-16,FARM BOY #5397,Farm Boy,Groceries,-190.18,RBC Visa,RBC_Visa_2025_11.pdf,0
-166,4,2025-11-09,UBER EATS #5569,Uber Eats,Dining,-120.53,RBC Visa,RBC_Visa_2025_11.pdf,0
-167,4,2025-11-16,ESSO #7209,Esso,Fuel,-73.49,RBC Visa,RBC_Visa_2025_11.pdf,0
-168,4,2025-11-17,ENBRIDGE #8988,Enbridge Gas,Utilities,-216.15,RBC Chequing,RBC_Visa_2025_11.pdf,0
-169,4,2025-11-27,BELL CANADA #5526,Bell,Phone/Internet,-102.13,RBC Visa,RBC_Visa_2025_11.pdf,0
-170,4,2025-11-18,NETFLIX #4954,Netflix,Subscriptions,-33.7,RBC Visa,RBC_Visa_2025_11.pdf,0
-171,4,2025-11-17,SHOPPERS DRUG #8800,Shoppers Drug Mart,Health/Wellness,-111.05,RBC Visa,RBC_Visa_2025_11.pdf,0
-172,4,2025-11-17,DAYCARE #2524,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2025_11.pdf,0
-173,4,2025-11-14,DOORDASH #7046,DoorDash,Dining,-104.56,RBC Visa,RBC_Visa_2025_11.pdf,0
-174,4,2025-11-19,HOME DEPOT #6419,Home Depot,Home Maintenance,-226.44,RBC Visa,RBC_Visa_2025_11.pdf,0
-175,4,2025-11-24,LCBO #5118,LCBO,Entertainment,-51.76,RBC Visa,RBC_Visa_2025_11.pdf,0
-176,4,2025-11-05,DOORDASH #2958,DoorDash,Dining,-107.95,RBC Visa,RBC_Visa_2025_11.pdf,0
-177,2,2025-11-20,DEPOSIT,Square Payout,Client Revenue,7524.91,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-178,2,2025-11-08,DEPOSIT,Square Payout,Client Revenue,3272.63,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-179,2,2025-11-18,DEPOSIT,Square Payout,Client Revenue,3748.4,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-180,2,2025-11-11,MAILCHIMP #5853,Mailchimp,Marketing,-589.48,RBC Visa,RBC_Visa_2025_11.pdf,0
-181,2,2025-11-07,CANVA #3073,Canva,Software/SaaS,-37.09,RBC Visa,RBC_Visa_2025_11.pdf,0
-182,2,2025-11-03,STAPLES #9042,Staples,Office Supplies,-73.1,RBC Visa,RBC_Visa_2025_11.pdf,0
-183,2,2025-11-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.03,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-184,1,2025-11-21,DEPOSIT,Client e-Transfer,Client Revenue,4962.9,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-185,1,2025-11-07,STAPLES #8827,Staples,Office Supplies,-116.38,RBC Visa,RBC_Visa_2025_11.pdf,0
-186,1,2025-11-04,ADOBE #1878,Adobe,Software/SaaS,-45.26,RBC Visa,RBC_Visa_2025_11.pdf,0
-187,1,2025-11-27,YMCA #2395,YMCA,Health/Wellness,-112.24,RBC Visa,RBC_Visa_2025_11.pdf,0
-188,1,2025-11-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.18,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-189,3,2025-11-22,DEPOSIT,Square Payout,Client Revenue,10999.72,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-190,3,2025-11-10,DEPOSIT,Client e-Transfer,Client Revenue,12867.21,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-191,3,2025-11-16,WEWORK #6003,WeWork,Rent/Lease,-73.52,RBC Visa,RBC_Visa_2025_11.pdf,0
-192,3,2025-11-03,ADOBE #4404,Adobe,Software/SaaS,-62.6,RBC Visa,RBC_Visa_2025_11.pdf,0
-193,3,2025-11-10,STAPLES #4929,Staples,Office Supplies,-84.34,RBC Visa,RBC_Visa_2025_11.pdf,0
-194,3,2025-11-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.74,RBC Chequing,RBC_Chequing_2025_11.pdf,0
-195,4,2025-12-15,PAYROLL DEPOSIT,Employer Payroll,Income,2652.55,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-196,4,2025-12-30,PAYROLL DEPOSIT,Employer Payroll,Income,2601.87,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-197,4,2025-12-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-198,4,2025-12-11,COSTCO WHOLESALE #5632,Costco,Groceries,-97.51,RBC Visa,RBC_Visa_2025_12.pdf,0
-199,4,2025-12-16,SOBEYS #5334,Sobeys,Groceries,-106.37,RBC Visa,RBC_Visa_2025_12.pdf,0
-200,4,2025-12-22,UBER EATS #7965,Uber Eats,Dining,-92.83,RBC Visa,RBC_Visa_2025_12.pdf,0
-201,4,2025-12-09,TIM HORTONS #3330,Tim Hortons,Coffee,-16.36,RBC Visa,RBC_Visa_2025_12.pdf,0
-202,4,2025-12-07,ESSO #5728,Esso,Fuel,-84.63,RBC Visa,RBC_Visa_2025_12.pdf,0
-203,4,2025-12-16,HYDRO #5460,Hydro One,Utilities,-190.19,RBC Chequing,RBC_Visa_2025_12.pdf,0
-204,4,2025-12-17,TELUS #1653,Telus,Phone/Internet,-120.96,RBC Visa,RBC_Visa_2025_12.pdf,0
-205,4,2025-12-21,SHOPPERS DRUG #4750,Shoppers Drug Mart,Health/Wellness,-63.81,RBC Visa,RBC_Visa_2025_12.pdf,0
-206,4,2025-12-20,LCBO #8708,LCBO,Entertainment,-22.82,RBC Visa,RBC_Visa_2025_12.pdf,0
-207,4,2025-12-22,TIM HORTONS #3973,Tim Hortons,Coffee,-13.08,RBC Visa,RBC_Visa_2025_12.pdf,0
-208,2,2025-12-16,DEPOSIT,Client e-Transfer,Client Revenue,5754.79,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-209,2,2025-12-05,DEPOSIT,Client e-Transfer,Client Revenue,4832.06,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-210,2,2025-12-13,DEPOSIT,Stripe Payout,Client Revenue,3997.93,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-211,2,2025-12-24,GOOGLE ADS #7561,Google Ads,Marketing,-327.55,RBC Visa,RBC_Visa_2025_12.pdf,0
-212,2,2025-12-16,STAPLES #6296,Staples,Office Supplies,-24.25,RBC Visa,RBC_Visa_2025_12.pdf,0
-213,2,2025-12-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.16,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-214,2,2025-12-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2654.12,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-215,1,2025-12-03,DEPOSIT,Square Payout,Client Revenue,7277.49,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-216,1,2025-12-17,DEPOSIT,Stripe Payout,Client Revenue,5762.13,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-217,1,2025-12-19,DEPOSIT,Client e-Transfer,Client Revenue,5443.03,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-218,1,2025-12-26,STAPLES #9998,Staples,Office Supplies,-20.42,RBC Visa,RBC_Visa_2025_12.pdf,0
-219,1,2025-12-11,ZOOM.US #2989,Zoom,Software/SaaS,-48.36,RBC Visa,RBC_Visa_2025_12.pdf,0
-220,1,2025-12-22,SHOPPERS DRUG #3594,Shoppers Drug Mart,Health/Wellness,-119.38,RBC Visa,RBC_Visa_2025_12.pdf,0
-221,1,2025-12-02,MAILCHIMP #4681,Mailchimp,Marketing,-358.22,RBC Visa,RBC_Visa_2025_12.pdf,0
-222,1,2025-12-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-15.92,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-223,1,2025-12-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2991.03,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-224,3,2025-12-06,DEPOSIT,Stripe Payout,Client Revenue,11536.18,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-225,3,2025-12-18,DEPOSIT,Client e-Transfer,Client Revenue,14499.59,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-226,3,2025-12-10,WEWORK #8736,WeWork,Rent/Lease,-94.79,RBC Visa,RBC_Visa_2025_12.pdf,0
-227,3,2025-12-19,GOOGLE WORKSPACE #9327,Google Workspace,Software/SaaS,-24.01,RBC Visa,RBC_Visa_2025_12.pdf,0
-228,3,2025-12-06,STAPLES #7798,Staples,Office Supplies,-105.72,RBC Visa,RBC_Visa_2025_12.pdf,0
-229,3,2025-12-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-9.4,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-230,3,2025-12-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2690.52,RBC Chequing,RBC_Chequing_2025_12.pdf,0
-231,4,2026-01-15,PAYROLL DEPOSIT,Employer Payroll,Income,2787.02,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-232,4,2026-01-30,PAYROLL DEPOSIT,Employer Payroll,Income,2601.8,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-233,4,2026-01-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-234,4,2026-01-20,WHOLE FOODS #3434,Whole Foods,Groceries,-319.75,RBC Visa,RBC_Visa_2026_01.pdf,0
-235,4,2026-01-17,FARM BOY #9903,Farm Boy,Groceries,-169.38,RBC Visa,RBC_Visa_2026_01.pdf,0
-236,4,2026-01-12,THE KEG #4912,The Keg,Dining,-125.0,RBC Visa,RBC_Visa_2026_01.pdf,0
-237,4,2026-01-09,TIM HORTONS #1715,Tim Hortons,Coffee,-19.7,RBC Visa,RBC_Visa_2026_01.pdf,0
-238,4,2026-01-17,SHELL #7325,Shell,Fuel,-80.26,RBC Visa,RBC_Visa_2026_01.pdf,0
-239,4,2026-01-22,BELL CANADA #1606,Bell,Phone/Internet,-177.99,RBC Visa,RBC_Visa_2026_01.pdf,0
-240,4,2026-01-20,NETFLIX #8213,Netflix,Subscriptions,-18.3,RBC Visa,RBC_Visa_2026_01.pdf,0
-241,4,2026-01-16,SHOPPERS DRUG #7717,Shoppers Drug Mart,Health/Wellness,-27.38,RBC Visa,RBC_Visa_2026_01.pdf,0
-242,4,2026-01-17,AMAZON #6546,Amazon,Shopping,-207.57,RBC Visa,RBC_Visa_2026_01.pdf,0
-243,4,2026-01-24,STARBUCKS #6383,Starbucks,Coffee,-12.36,RBC Visa,RBC_Visa_2026_01.pdf,0
-244,4,2026-01-14,TIM HORTONS #9864,Tim Hortons,Coffee,-21.27,RBC Visa,RBC_Visa_2026_01.pdf,0
-245,2,2026-01-22,DEPOSIT,Square Payout,Client Revenue,2583.16,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-246,2,2026-01-11,ADOBE #8110,Adobe,Software/SaaS,-94.79,RBC Visa,RBC_Visa_2026_01.pdf,0
-247,2,2026-01-24,ZOOM.US #3725,Zoom,Software/SaaS,-84.42,RBC Visa,RBC_Visa_2026_01.pdf,0
-248,2,2026-01-02,STAPLES #5806,Staples,Office Supplies,-19.83,RBC Visa,RBC_Visa_2026_01.pdf,0
-249,2,2026-01-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-9.58,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-250,1,2026-01-07,DEPOSIT,Client e-Transfer,Client Revenue,4714.02,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-251,1,2026-01-21,DEPOSIT,Stripe Payout,Client Revenue,7427.16,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-252,1,2026-01-04,STAPLES #4945,Staples,Office Supplies,-79.0,RBC Visa,RBC_Visa_2026_01.pdf,0
-253,1,2026-01-20,ZOOM.US #5161,Zoom,Software/SaaS,-23.88,RBC Visa,RBC_Visa_2026_01.pdf,0
-254,1,2026-01-23,YMCA #5712,YMCA,Health/Wellness,-26.46,RBC Visa,RBC_Visa_2026_01.pdf,0
-255,1,2026-01-07,META PLATFORMS #5901,Meta Ads,Marketing,-99.89,RBC Visa,RBC_Visa_2026_01.pdf,0
-256,1,2026-01-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-12.39,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-257,3,2026-01-25,DEPOSIT,Client e-Transfer,Client Revenue,7401.02,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-258,3,2026-01-09,DEPOSIT,Client e-Transfer,Client Revenue,15193.49,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-259,3,2026-01-14,WEWORK #5837,WeWork,Rent/Lease,-122.95,RBC Visa,RBC_Visa_2026_01.pdf,0
-260,3,2026-01-23,ADOBE #1803,Adobe,Software/SaaS,-44.85,RBC Visa,RBC_Visa_2026_01.pdf,0
-261,3,2026-01-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-13.45,RBC Chequing,RBC_Chequing_2026_01.pdf,0
-262,4,2026-02-15,PAYROLL DEPOSIT,Employer Payroll,Income,3182.99,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-263,4,2026-02-28,PAYROLL DEPOSIT,Employer Payroll,Income,3232.05,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-264,4,2026-02-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-265,4,2026-02-27,SOBEYS #5106,Sobeys,Groceries,-171.03,RBC Visa,RBC_Visa_2026_02.pdf,0
-266,4,2026-02-25,SOBEYS #2591,Sobeys,Groceries,-266.52,RBC Visa,RBC_Visa_2026_02.pdf,0
-267,4,2026-02-11,STARBUCKS #6977,Starbucks,Coffee,-18.62,RBC Visa,RBC_Visa_2026_02.pdf,0
-268,4,2026-02-04,SHELL #7807,Shell,Fuel,-90.48,RBC Visa,RBC_Visa_2026_02.pdf,0
-269,4,2026-02-06,HYDRO #9697,Hydro One,Utilities,-205.84,RBC Chequing,RBC_Visa_2026_02.pdf,0
-270,4,2026-02-10,BELL CANADA #8894,Bell,Phone/Internet,-162.2,RBC Visa,RBC_Visa_2026_02.pdf,0
-271,4,2026-02-12,YMCA #2233,YMCA,Health/Wellness,-149.66,RBC Visa,RBC_Visa_2026_02.pdf,0
-272,4,2026-02-09,DAYCARE #6992,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2026_02.pdf,0
-273,4,2026-02-02,CANADIAN TIRE #8451,Canadian Tire,Home Maintenance,-127.85,RBC Visa,RBC_Visa_2026_02.pdf,0
-274,4,2026-02-23,LCBO #7242,LCBO,Entertainment,-72.43,RBC Visa,RBC_Visa_2026_02.pdf,0
-275,2,2026-02-14,DEPOSIT,Stripe Payout,Client Revenue,2806.74,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-276,2,2026-02-18,DEPOSIT,Square Payout,Client Revenue,2340.14,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-277,2,2026-02-13,DEPOSIT,Stripe Payout,Client Revenue,7325.43,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-278,2,2026-02-22,NOTION LABS #7689,Notion,Software/SaaS,-80.38,RBC Visa,RBC_Visa_2026_02.pdf,0
-279,2,2026-02-03,META PLATFORMS #9071,Meta Ads,Marketing,-570.98,RBC Visa,RBC_Visa_2026_02.pdf,0
-280,2,2026-02-09,GOOGLE WORKSPACE #7367,Google Workspace,Software/SaaS,-85.64,RBC Visa,RBC_Visa_2026_02.pdf,0
-281,2,2026-02-23,STAPLES #3531,Staples,Office Supplies,-114.68,RBC Visa,RBC_Visa_2026_02.pdf,0
-282,2,2026-02-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-14.85,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-283,1,2026-02-06,DEPOSIT,Square Payout,Client Revenue,8368.9,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-284,1,2026-02-16,DEPOSIT,Client e-Transfer,Client Revenue,9022.13,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-285,1,2026-02-04,DEPOSIT,Stripe Payout,Client Revenue,7479.74,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-286,1,2026-02-09,STAPLES #7018,Staples,Office Supplies,-104.82,RBC Visa,RBC_Visa_2026_02.pdf,0
-287,1,2026-02-22,ZOOM.US #5520,Zoom,Software/SaaS,-41.77,RBC Visa,RBC_Visa_2026_02.pdf,0
-288,1,2026-02-05,YMCA #2501,YMCA,Health/Wellness,-172.1,RBC Visa,RBC_Visa_2026_02.pdf,0
-289,1,2026-02-22,MAILCHIMP #1828,Mailchimp,Marketing,-405.33,RBC Visa,RBC_Visa_2026_02.pdf,0
-290,1,2026-02-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-13.87,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-291,3,2026-02-07,DEPOSIT,Stripe Payout,Client Revenue,12984.57,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-292,3,2026-02-26,WEWORK #4817,WeWork,Rent/Lease,-119.76,RBC Visa,RBC_Visa_2026_02.pdf,0
-293,3,2026-02-06,CANVA #1046,Canva,Software/SaaS,-77.46,RBC Visa,RBC_Visa_2026_02.pdf,0
-294,3,2026-02-06,STAPLES #3858,Staples,Office Supplies,-118.69,RBC Visa,RBC_Visa_2026_02.pdf,0
-295,3,2026-02-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.1,RBC Chequing,RBC_Chequing_2026_02.pdf,0
-296,4,2026-03-15,PAYROLL DEPOSIT,Employer Payroll,Income,3206.51,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-297,4,2026-03-30,PAYROLL DEPOSIT,Employer Payroll,Income,2692.26,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-298,4,2026-03-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-299,4,2026-03-20,SOBEYS #5347,Sobeys,Groceries,-164.47,RBC Visa,RBC_Visa_2026_03.pdf,0
-300,4,2026-03-25,LOBLAWS #2041,Loblaws,Groceries,-186.82,RBC Visa,RBC_Visa_2026_03.pdf,0
-301,4,2026-03-26,THE KEG #2786,The Keg,Dining,-66.63,RBC Visa,RBC_Visa_2026_03.pdf,0
-302,4,2026-03-09,STARBUCKS #9543,Starbucks,Coffee,-21.13,RBC Visa,RBC_Visa_2026_03.pdf,0
-303,4,2026-03-22,PETRO-CANADA #8847,Petro-Canada,Fuel,-93.2,RBC Visa,RBC_Visa_2026_03.pdf,0
-304,4,2026-03-15,HYDRO #8267,Hydro One,Utilities,-189.78,RBC Chequing,RBC_Visa_2026_03.pdf,0
-305,4,2026-03-04,ROGERS #2076,Rogers,Phone/Internet,-108.82,RBC Visa,RBC_Visa_2026_03.pdf,0
-306,4,2026-03-21,DISNEY PLUS #6327,Disney+,Subscriptions,-25.83,RBC Visa,RBC_Visa_2026_03.pdf,0
-307,4,2026-03-21,YMCA #9282,YMCA,Health/Wellness,-107.24,RBC Visa,RBC_Visa_2026_03.pdf,0
-308,4,2026-03-05,DAYCARE #4522,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2026_03.pdf,0
-309,4,2026-03-09,HOME DEPOT #7532,Home Depot,Home Maintenance,-183.11,RBC Visa,RBC_Visa_2026_03.pdf,0
-310,4,2026-03-25,HOME DEPOT #6120,Home Depot,Home Maintenance,-65.18,RBC Visa,RBC_Visa_2026_03.pdf,0
-311,4,2026-03-13,LCBO #2099,LCBO,Entertainment,-86.75,RBC Visa,RBC_Visa_2026_03.pdf,0
-312,4,2026-03-04,AMAZON #7105,Amazon,Shopping,-42.38,RBC Visa,RBC_Visa_2026_03.pdf,0
-313,4,2026-03-19,THE KEG #6400,The Keg,Dining,-31.9,RBC Visa,RBC_Visa_2026_03.pdf,0
-314,2,2026-03-06,DEPOSIT,Square Payout,Client Revenue,4500.53,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-315,2,2026-03-16,DEPOSIT,Square Payout,Client Revenue,7061.32,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-316,2,2026-03-04,DEPOSIT,Square Payout,Client Revenue,7623.03,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-317,2,2026-03-05,GOOGLE WORKSPACE #3535,Google Workspace,Software/SaaS,-59.97,RBC Visa,RBC_Visa_2026_03.pdf,0
-318,2,2026-03-09,META PLATFORMS #7022,Meta Ads,Marketing,-517.53,RBC Visa,RBC_Visa_2026_03.pdf,0
-319,2,2026-03-10,ZOOM.US #1430,Zoom,Software/SaaS,-59.65,RBC Visa,RBC_Visa_2026_03.pdf,0
-320,2,2026-03-23,STAPLES #1474,Staples,Office Supplies,-102.09,RBC Visa,RBC_Visa_2026_03.pdf,0
-321,2,2026-03-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-7.8,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-322,2,2026-03-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2486.48,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-323,1,2026-03-13,DEPOSIT,Stripe Payout,Client Revenue,5376.35,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-324,1,2026-03-07,DEPOSIT,Client e-Transfer,Client Revenue,6711.19,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-325,1,2026-03-25,STAPLES #2503,Staples,Office Supplies,-81.48,RBC Visa,RBC_Visa_2026_03.pdf,0
-326,1,2026-03-08,ZOOM.US #6585,Zoom,Software/SaaS,-43.22,RBC Visa,RBC_Visa_2026_03.pdf,0
-327,1,2026-03-11,SHOPPERS DRUG #1861,Shoppers Drug Mart,Health/Wellness,-136.85,RBC Visa,RBC_Visa_2026_03.pdf,0
-328,1,2026-03-26,GOOGLE ADS #2336,Google Ads,Marketing,-393.63,RBC Visa,RBC_Visa_2026_03.pdf,0
-329,1,2026-03-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.72,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-330,1,2026-03-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-2388.65,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-331,3,2026-03-22,DEPOSIT,Client e-Transfer,Client Revenue,9397.26,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-332,3,2026-03-09,DEPOSIT,Stripe Payout,Client Revenue,12651.41,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-333,3,2026-03-05,WEWORK #9633,WeWork,Rent/Lease,-70.98,RBC Visa,RBC_Visa_2026_03.pdf,0
-334,3,2026-03-03,CANVA #1897,Canva,Software/SaaS,-30.3,RBC Visa,RBC_Visa_2026_03.pdf,0
-335,3,2026-03-11,STAPLES #5186,Staples,Office Supplies,-114.26,RBC Visa,RBC_Visa_2026_03.pdf,0
-336,3,2026-03-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-8.89,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-337,3,2026-03-20,CRA TAX INSTALMENT,Canada Revenue Agency,Taxes,-1087.96,RBC Chequing,RBC_Chequing_2026_03.pdf,0
-338,4,2026-04-15,PAYROLL DEPOSIT,Employer Payroll,Income,2948.17,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-339,4,2026-04-30,PAYROLL DEPOSIT,Employer Payroll,Income,2901.46,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-340,4,2026-04-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-341,4,2026-04-09,COSTCO WHOLESALE #2180,Costco,Groceries,-205.06,RBC Visa,RBC_Visa_2026_04.pdf,0
-342,4,2026-04-25,LOBLAWS #8532,Loblaws,Groceries,-99.73,RBC Visa,RBC_Visa_2026_04.pdf,0
-343,4,2026-04-20,ESSO #7843,Esso,Fuel,-65.22,RBC Visa,RBC_Visa_2026_04.pdf,0
-344,4,2026-04-14,HYDRO #3815,Hydro One,Utilities,-83.34,RBC Chequing,RBC_Visa_2026_04.pdf,0
-345,4,2026-04-21,TELUS #6928,Telus,Phone/Internet,-123.31,RBC Visa,RBC_Visa_2026_04.pdf,0
-346,4,2026-04-05,DISNEY PLUS #7560,Disney+,Subscriptions,-16.08,RBC Visa,RBC_Visa_2026_04.pdf,0
-347,4,2026-04-14,YMCA #4630,YMCA,Health/Wellness,-159.93,RBC Visa,RBC_Visa_2026_04.pdf,0
-348,4,2026-04-07,DAYCARE #9693,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2026_04.pdf,0
-349,4,2026-04-13,LCBO #4871,LCBO,Entertainment,-70.92,RBC Visa,RBC_Visa_2026_04.pdf,0
-350,4,2026-04-06,AMAZON #3504,Amazon,Shopping,-81.43,RBC Visa,RBC_Visa_2026_04.pdf,0
-351,4,2026-04-07,AMAZON #8601,Amazon,Shopping,-248.31,RBC Visa,RBC_Visa_2026_04.pdf,0
-352,2,2026-04-21,DEPOSIT,Square Payout,Client Revenue,4713.87,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-353,2,2026-04-23,DEPOSIT,Square Payout,Client Revenue,5757.67,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-354,2,2026-04-13,DEPOSIT,Square Payout,Client Revenue,7039.78,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-355,2,2026-04-16,ZOOM.US #5961,Zoom,Software/SaaS,-17.67,RBC Visa,RBC_Visa_2026_04.pdf,0
-356,2,2026-04-20,GOOGLE ADS #2215,Google Ads,Marketing,-90.33,RBC Visa,RBC_Visa_2026_04.pdf,0
-357,2,2026-04-16,NOTION LABS #5703,Notion,Software/SaaS,-15.12,RBC Visa,RBC_Visa_2026_04.pdf,0
-358,2,2026-04-04,STAPLES #8581,Staples,Office Supplies,-79.58,RBC Visa,RBC_Visa_2026_04.pdf,0
-359,2,2026-04-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-11.8,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-360,1,2026-04-04,DEPOSIT,Square Payout,Client Revenue,5988.35,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-361,1,2026-04-23,DEPOSIT,Square Payout,Client Revenue,4367.08,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-362,1,2026-04-18,DEPOSIT,Stripe Payout,Client Revenue,6308.48,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-363,1,2026-04-27,STAPLES #2381,Staples,Office Supplies,-109.41,RBC Visa,RBC_Visa_2026_04.pdf,0
-364,1,2026-04-07,ZOOM.US #8199,Zoom,Software/SaaS,-15.25,RBC Visa,RBC_Visa_2026_04.pdf,0
-365,1,2026-04-21,YMCA #5634,YMCA,Health/Wellness,-49.61,RBC Visa,RBC_Visa_2026_04.pdf,0
-366,1,2026-04-26,GOOGLE ADS #1857,Google Ads,Marketing,-242.72,RBC Visa,RBC_Visa_2026_04.pdf,0
-367,1,2026-04-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-13.89,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-368,3,2026-04-13,DEPOSIT,Stripe Payout,Client Revenue,5485.48,RBC Chequing,RBC_Chequing_2026_04.pdf,1
-369,3,2026-04-20,DEPOSIT,Client e-Transfer,Client Revenue,11855.15,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-370,3,2026-04-11,DEPOSIT,Square Payout,Client Revenue,12326.83,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-371,3,2026-04-06,CANVA #3317,Canva,Software/SaaS,-39.67,RBC Visa,RBC_Visa_2026_04.pdf,0
-372,3,2026-04-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-9.1,RBC Chequing,RBC_Chequing_2026_04.pdf,0
-373,4,2026-05-15,PAYROLL DEPOSIT,Employer Payroll,Income,3059.24,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-374,4,2026-05-30,PAYROLL DEPOSIT,Employer Payroll,Income,3063.49,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-375,4,2026-05-01,RBC MORTGAGE PYMT,RBC Mortgage,Mortgage,-2150.0,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-376,4,2026-05-04,WHOLE FOODS #6381,Whole Foods,Groceries,-161.2,RBC Visa,RBC_Visa_2026_05.pdf,0
-377,4,2026-05-23,FARM BOY #2531,Farm Boy,Groceries,-251.65,RBC Visa,RBC_Visa_2026_05.pdf,0
-378,4,2026-05-15,UBER EATS #6940,Uber Eats,Dining,-83.48,RBC Visa,RBC_Visa_2026_05.pdf,0
-379,4,2026-05-08,TIM HORTONS #4145,Tim Hortons,Coffee,-11.47,RBC Visa,RBC_Visa_2026_05.pdf,0
-380,4,2026-05-06,SHELL #2657,Shell,Fuel,-52.75,RBC Visa,RBC_Visa_2026_05.pdf,0
-381,4,2026-05-19,ENBRIDGE #6517,Enbridge Gas,Utilities,-213.62,RBC Chequing,RBC_Visa_2026_05.pdf,0
-382,4,2026-05-21,NETFLIX #3962,Netflix,Subscriptions,-19.42,RBC Visa,RBC_Visa_2026_05.pdf,0
-383,4,2026-05-26,SHOPPERS DRUG #8170,Shoppers Drug Mart,Health/Wellness,-121.83,RBC Visa,RBC_Visa_2026_05.pdf,0
-384,4,2026-05-13,DAYCARE #8277,Bright Path Daycare,Childcare,-600.0,RBC Chequing,RBC_Visa_2026_05.pdf,0
-385,4,2026-05-09,HOME DEPOT #8684,Home Depot,Home Maintenance,-227.58,RBC Visa,RBC_Visa_2026_05.pdf,0
-386,4,2026-05-13,THE KEG #8218,The Keg,Dining,-103.01,RBC Visa,RBC_Visa_2026_05.pdf,0
-387,4,2026-05-26,HOME DEPOT #9239,Home Depot,Home Maintenance,-134.26,RBC Visa,RBC_Visa_2026_05.pdf,0
-388,4,2026-05-15,STARBUCKS #3267,Starbucks,Coffee,-21.46,RBC Visa,RBC_Visa_2026_05.pdf,0
-389,2,2026-05-04,DEPOSIT,Client e-Transfer,Client Revenue,5790.6,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-390,2,2026-05-20,DEPOSIT,Square Payout,Client Revenue,7432.04,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-391,2,2026-05-26,ZOOM.US #9410,Zoom,Software/SaaS,-25.31,RBC Visa,RBC_Visa_2026_05.pdf,0
-392,2,2026-05-15,STAPLES #8391,Staples,Office Supplies,-24.63,RBC Visa,RBC_Visa_2026_05.pdf,0
-393,2,2026-05-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-14.85,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-394,1,2026-05-16,DEPOSIT,Square Payout,Client Revenue,3530.19,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-395,1,2026-05-14,STAPLES #4678,Staples,Office Supplies,-119.43,RBC Visa,RBC_Visa_2026_05.pdf,0
-396,1,2026-05-05,NOTION LABS #3392,Notion,Software/SaaS,-81.65,RBC Visa,RBC_Visa_2026_05.pdf,0
-397,1,2026-05-11,YMCA #3273,YMCA,Health/Wellness,-167.2,RBC Visa,RBC_Visa_2026_05.pdf,0
-398,1,2026-05-17,MAILCHIMP #2298,Mailchimp,Marketing,-302.24,RBC Visa,RBC_Visa_2026_05.pdf,0
-399,1,2026-05-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-6.19,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-400,3,2026-05-07,DEPOSIT,Square Payout,Client Revenue,10507.56,RBC Chequing,RBC_Chequing_2026_05.pdf,0
-401,3,2026-05-15,WEWORK #4893,WeWork,Rent/Lease,-40.01,RBC Visa,RBC_Visa_2026_05.pdf,0
-402,3,2026-05-03,CANVA #8489,Canva,Software/SaaS,-31.79,RBC Visa,RBC_Visa_2026_05.pdf,0
-403,3,2026-05-17,STAPLES #9443,Staples,Office Supplies,-77.66,RBC Visa,RBC_Visa_2026_05.pdf,0
-404,3,2026-05-28,MONTHLY ACCOUNT FEE,RBC,Bank Fees,-11.75,RBC Chequing,RBC_Chequing_2026_05.pdf,0
+txn_id,date,entity,account,description_raw,merchant,amount,direction,category,subcategory,fixed_variable,recurring,cadence,values_tag,essential,tax_relevant,notes,source_file
+2026-04-LIM-0003,2026-04-24,LIM,Liminal Visa (6167),SQ *TO LIVE FOR BAKERY,To Live For Bakery,-36.69,outflow,Meals & Entertainment,Cafe/Bakery,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0004,2026-04-25,LIM,Liminal Visa (6167),IC* INSTACART,Instacart,-256.17,outflow,Office Supplies,Groceries/Supplies,Variable,One-off,,Review,Want,Yes,Large - review business purpose,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0005,2026-04-25,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-205.3,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0006,2026-04-25,LIM,Liminal Visa (6167),PARKEDIN PRECISE PARKLINK,Parking,-17.0,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0007,2026-04-25,LIM,Liminal Visa (6167),EUREST-VANARTGALL,Vancouver Art Gallery (Eurest),-34.68,outflow,Meals & Entertainment,Cafe/Dining,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0008,2026-04-26,LIM,Liminal Visa (6167),TST-SOCIAL CORNER,Social Corner,-114.34,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0009,2026-04-26,LIM,Liminal Visa (6167),INDEED IEI26-01200369,Indeed,-528.43,outflow,Marketing,Recruiting/Job Ads,Variable,One-off,,Aligned,Need,Yes,Hiring spend,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0010,2026-04-26,LIM,Liminal Visa (6167),KINDLE UNLTD,Amazon Kindle,-12.59,outflow,Subscriptions,Kindle Unlimited,Fixed,Recurring,Monthly,Review,Want,No,Personal? review,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0011,2026-04-26,LIM,Liminal Visa (6167),CHV43117 KILLARNEY CHE,Chevron,-11.29,outflow,Travel,Fuel,Variable,One-off,,Aligned,Need,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0001,2026-04-27,LIM,Liminal Visa (6167),OVERLIMIT FEE,RBC,-29.0,outflow,Bank Fees,Overlimit Fee,Variable,One-off,,Misaligned,Want,No,Avoidable fee - over credit limit,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0012,2026-04-29,LIM,Liminal Visa (6167),INTUIT *QBOOKS ONLINE,Intuit QuickBooks,-72.8,outflow,Software,Accounting (QuickBooks),Fixed,Recurring,Monthly,Aligned,Need,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0013,2026-04-29,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-12.29,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0014,2026-04-29,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-58.22,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-04-LIM-0002,2026-04-30,LIM,Liminal Visa (6167),PAYMENT - THANK YOU,Card Payment,2000.0,transfer,Transfer,Card Payment Received,Variable,One-off,,Review,n/a,No,CC payment - exclude from spend,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0020,2026-05-01,LIM,Liminal Visa (6167),GOOGLE *WORKSPACE_LIMI,Google Workspace,-77.06,outflow,Software,Google Workspace,Fixed,Recurring,Monthly,Aligned,Need,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0021,2026-05-01,LIM,Liminal Visa (6167),JANE APP NORTH VANCOUV,Jane App,-127.68,outflow,Software,Practice Mgmt (Jane),Fixed,Recurring,Monthly,Aligned,Need,Yes,Core clinic software,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0022,2026-05-01,LIM,Liminal Visa (6167),CACTUS CLUB YALETOWN,Cactus Club,-53.95,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0023,2026-05-01,LIM,Liminal Visa (6167),PHYSITRACK,Physitrack,-23.99,outflow,Software,Clinical (Physitrack),Fixed,Recurring,Monthly,Aligned,Need,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0017,2026-05-05,LIM,Liminal Visa (6167),PAYMENT - THANK YOU,Card Payment,500.0,transfer,Transfer,Card Payment Received,Variable,One-off,,Review,n/a,No,CC payment - exclude from spend,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0024,2026-05-06,LIM,Liminal Visa (6167),SQ *BEAUCOUP BAKERY,Beaucoup Bakery,-12.76,outflow,Meals & Entertainment,Cafe/Bakery,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0025,2026-05-07,LIM,Liminal Visa (6167),MULTISERVICES VANCOUVE,Multiservices,-257.15,outflow,Professional Services,Services,Variable,One-off,,Review,Need,Yes,Review nature,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0026,2026-05-08,LIM,Liminal Visa (6167),TST-FREEHOUSE - SING S,Freehouse,-54.7,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0027,2026-05-10,LIM,Liminal Visa (6167),SP LSKD US,LSKD,-66.94,outflow,Apparel,Athletic Apparel,Variable,One-off,,Review,Want,No,Personal? review,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0028,2026-05-10,LIM,Liminal Visa (6167),WINNERS 452,Winners,-70.54,outflow,Office Supplies,Retail,Variable,One-off,,Review,Want,No,Personal? review,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0029,2026-05-11,LIM,Liminal Visa (6167),SP SHOKZ CANADA,Shokz,-226.07,outflow,Equipment,Electronics (Headphones),Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0018,2026-05-13,LIM,Liminal Visa (6167),PAYMENT - THANK YOU,Card Payment,500.0,transfer,Transfer,Card Payment Received,Variable,One-off,,Review,n/a,No,CC payment - exclude from spend,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0030,2026-05-15,LIM,Liminal Visa (6167),AMZN MKTP CA (refund),Amazon,29.11,inflow,Office Supplies,Amazon Refund,Variable,One-off,,Aligned,n/a,Yes,Refund/credit,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0031,2026-05-15,LIM,Liminal Visa (6167),SQ *TO LIVE FOR BAKERY,To Live For Bakery,-18.8,outflow,Meals & Entertainment,Cafe/Bakery,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0032,2026-05-17,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-22.05,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0033,2026-05-18,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-71.64,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0034,2026-05-18,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-55.99,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0035,2026-05-18,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-24.51,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0036,2026-05-18,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-77.57,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0037,2026-05-18,LIM,Liminal Visa (6167),AMAZON.CA,Amazon,-33.62,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0038,2026-05-18,LIM,Liminal Visa (6167),AMAZON.CA,Amazon,-11.79,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0039,2026-05-18,LIM,Liminal Visa (6167),AMZN MKTP CA,Amazon,-77.57,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0001,2026-05-19,LIM,Liminal Chequing (03729),Insurance CANADA LIFE,Canada Life,136.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,Benefits insurer payment,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0002,2026-05-19,LIM,Liminal Chequing (03729),Health/Dental Claim PAC BLUE CROSS,Pacific Blue Cross,538.3,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0003,2026-05-19,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J JANEPAYMENTS,Jane Payments,1033.03,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,Practice mgmt income,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0004,2026-05-20,LIM,Liminal Chequing (03729),Misc Payment SUN LIFE SUNLIFE MED ASO,Sun Life,139.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0005,2026-05-21,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,198.2,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0006,2026-05-22,LIM,Liminal Chequing (03729),Misc Payment SUN LIFE SUNLIFE MED ASO,Sun Life,111.2,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0007,2026-05-22,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,460.68,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0040,2026-05-22,LIM,Liminal Visa (6167),NO PROBLEM NETWORKS,No Problem Networks,-130.2,outflow,Software,IT/Networking,Fixed,Recurring,Monthly,Aligned,Need,Yes,,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0041,2026-05-22,LIM,Liminal Visa (6167),SPOTIFY,Spotify,-39.18,outflow,Subscriptions,Music (Spotify),Fixed,Recurring,Monthly,Review,Want,No,Studio ambiance? review,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0008,2026-05-25,LIM,Liminal Chequing (03729),Health/Dental Claim PAC BLUE CROSS,Pacific Blue Cross,227.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0009,2026-05-25,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J JANEPAYMENTS,Jane Payments,1151.45,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0019,2026-05-25,LIM,Liminal Visa (6167),PURCHASE INTEREST 19.99%,RBC Interest,-176.18,outflow,Interest,Credit Card Interest,Variable,Recurring,Monthly,Misaligned,Want,No,Interest - carrying balance,Liminal_Visa_Apr-May2026.pdf
+2026-05-LIM-0010,2026-05-26,LIM,Liminal Chequing (03729),Insurance CANADA LIFE,Canada Life,255.2,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0011,2026-05-26,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,469.36,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0012,2026-05-27,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,586.27,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0013,2026-05-28,LIM,Liminal Chequing (03729),Insurance GSCI:,GSCI,112.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0014,2026-05-28,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,333.3,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0015,2026-05-28,LIM,Liminal Chequing (03729),Online Banking transfer - 0251,Internal Transfer,-1000.0,outflow,Transfer,Internal Transfer Out,Variable,One-off,,Review,n/a,No,Transfer out - exclude from net,Liminal_Bank_May-Jun2026.pdf
+2026-05-LIM-0016,2026-05-29,LIM,Liminal Chequing (03729),Mobile cheque deposit - 2694,Cheque Deposit,157.5,inflow,Business Income,Client Receipts (Other),Variable,One-off,,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0001,2026-06-01,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J JANEPAYMENTS,Jane Payments,38.2,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0002,2026-06-01,LIM,Liminal Chequing (03729),Health/Dental Claim PAC BLUE CROSS,Pacific Blue Cross,381.6,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0021,2026-06-01,LIM,Liminal Chequing (03729),Misc Payment PAY-FILE FEES,RBC Payroll Fees,-2.0,outflow,Bank Fees,Payroll Service Fee,Fixed,Recurring,Monthly,Aligned,Need,Yes,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0022,2026-06-01,LIM,Liminal Chequing (03729),Business PAD BDC,BDC,-2252.41,outflow,Debt Service,BDC Loan Payment,Fixed,Recurring,Monthly,Aligned,Need,Yes,Business loan principal+int,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0023,2026-06-01,LIM,Liminal Chequing (03729),Misc Payment South Granville,South Granville (Landlord),-4637.76,outflow,Rent/Lease,Studio Rent,Fixed,Recurring,Monthly,Aligned,Need,Yes,Clinic premises rent,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0024,2026-06-01,LIM,Liminal Chequing (03729),Monthly fee,RBC,-6.0,outflow,Bank Fees,Account Fee,Fixed,Recurring,Monthly,Aligned,Need,Yes,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0003,2026-06-02,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,669.84,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0025,2026-06-02,LIM,Liminal Chequing (03729),e-Transfer sent Personal joint account,Internal Transfer,-500.0,outflow,Transfer,Owner Draw/Transfer,Variable,One-off,,Review,n/a,No,To personal - owner draw,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0026,2026-06-02,LIM,Liminal Chequing (03729),Online Banking transfer - 4329,Internal Transfer,-2000.0,outflow,Transfer,Internal Transfer Out,Variable,One-off,,Review,n/a,No,Transfer out - exclude from net,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0027,2026-06-03,LIM,Liminal Chequing (03729),e-Transfer sent julia kwan,Julia Kwan,-45.0,outflow,Contractors,Contractor Payment,Variable,One-off,,Aligned,Need,Yes,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0004,2026-06-04,LIM,Liminal Chequing (03729),Misc Payment SUN LIFE SUNLIFE MED ASO,Sun Life,111.2,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0005,2026-06-04,LIM,Liminal Chequing (03729),Insurance SUNLIFE MED INS,Sun Life,139.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0006,2026-06-04,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,307.61,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0007,2026-06-05,LIM,Liminal Chequing (03729),Misc Payment SUN LIFE SUNLIFE MED ASO,Sun Life,139.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0008,2026-06-05,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,391.7,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0009,2026-06-08,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J JANEPAYMENTS,Jane Payments,48.75,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0010,2026-06-08,LIM,Liminal Chequing (03729),Health/Dental Claim PAC BLUE CROSS,Pacific Blue Cross,408.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0011,2026-06-09,LIM,Liminal Chequing (03729),Misc Payment SUN LIFE SUNLIFE MED ASO,Sun Life,141.75,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0028,2026-06-09,LIM,Liminal Chequing (03729),Hydro Bill Pmt B.C. HYDRO-PAP,BC Hydro,-52.27,outflow,Utilities,Electricity,Fixed,Recurring,Monthly,Aligned,Need,Yes,Studio hydro,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0012,2026-06-10,LIM,Liminal Chequing (03729),Misc Payment SUN LIFE SUNLIFE MED ASO,Sun Life,114.56,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0013,2026-06-10,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,565.37,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0014,2026-06-11,LIM,Liminal Chequing (03729),Insurance GSCI:,GSCI,140.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0015,2026-06-11,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,485.39,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0016,2026-06-12,LIM,Liminal Chequing (03729),Misc Payment SUN LIFE SUNLIFE MED ASO,Sun Life,115.6,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0029,2026-06-12,LIM,Liminal Chequing (03729),e-Transfer sent Personal joint account,Internal Transfer,-800.0,outflow,Transfer,Owner Draw/Transfer,Variable,One-off,,Review,n/a,No,To personal - owner draw,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0017,2026-06-15,LIM,Liminal Chequing (03729),Health/Dental Claim PAC BLUE CROSS,Pacific Blue Cross,108.8,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0018,2026-06-15,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J JANEPAYMENTS,Jane Payments,712.57,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0019,2026-06-16,LIM,Liminal Chequing (03729),Insurance CANADA LIFE,Canada Life,114.0,inflow,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-06-LIM-0020,2026-06-16,LIM,Liminal Chequing (03729),Misc Payment Jane Payments-J,Jane Payments,88.72,inflow,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,,Liminal_Bank_May-Jun2026.pdf
+2026-04-MV-0001,2026-04-28,MV,Vela Wealth Chequing (061),Expense Payment Vela VENDR<DEFTPYMT>,Vela Revenue,60376.15,inflow,Business Income,Vela Revenue/Deposit,Variable,Recurring,Monthly,Aligned,Need,No,Large deposit - commissions/revenue,VelaWealth_Chequing_Apr-May2026.pdf
+2026-04-MV-0002,2026-04-29,MV,Vela Wealth Chequing (061),e-Transfer sent Ann Evans,Ann Evans,-375.0,outflow,Contractors,Contractor Payment,Variable,One-off,,Aligned,Need,Yes,,VelaWealth_Chequing_Apr-May2026.pdf
+2026-04-MV-0003,2026-04-29,MV,Vela Wealth Chequing (061),Online Banking payment - 8248 VISA ROYAL BNK,Card Payment,-20000.0,transfer,Transfer,CC Payment Sent,Variable,One-off,,Review,n/a,No,Paying down Visa - exclude,VelaWealth_Chequing_Apr-May2026.pdf
+2026-04-MV-0004,2026-04-29,MV,Vela Wealth Chequing (061),Online Banking payment - 9872 VISA ROYAL BNK,Card Payment,-20000.0,transfer,Transfer,CC Payment Sent,Variable,One-off,,Review,n/a,No,Paying down Visa - exclude,VelaWealth_Chequing_Apr-May2026.pdf
+2026-04-MV-0005,2026-04-29,MV,Vela Wealth Chequing (061),Direct Deposits (PDS) PAY EMP-VENDOR,Payroll,-5000.0,outflow,Payroll,Employee/Vendor Pay,Fixed,Recurring,Bi-weekly,Aligned,Need,Yes,,VelaWealth_Chequing_Apr-May2026.pdf
+2026-04-MV-0006,2026-04-29,MV,Vela Wealth Chequing (061),Online transfer sent - 4653 Kevin Parton,Owner Draw,-2000.0,outflow,Transfer,Owner Draw,Variable,Recurring,Monthly,Review,n/a,No,Draw to Kevin personal,VelaWealth_Chequing_Apr-May2026.pdf
+2026-05-MV-0069,2026-05-01,MV,Vela Wealth Chequing (061),Pay Employee-Vendor RBC001@00.85,Payroll Fee,-0.85,outflow,Bank Fees,Payroll Fee,Fixed,Recurring,Monthly,Aligned,Need,Yes,,VelaWealth_Chequing_Apr-May2026.pdf
+2026-05-MV-0070,2026-05-01,MV,Vela Wealth Chequing (061),Monthly fee,RBC,-6.0,outflow,Bank Fees,Account Fee,Fixed,Recurring,Monthly,Aligned,Need,Yes,,VelaWealth_Chequing_Apr-May2026.pdf
+2026-05-MV-0012,2026-05-08,MV,Mindful/Vela Visa (1427),PANAGO #8 COLLINGWOOD,Panago,-72.22,outflow,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0013,2026-05-08,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-1.65,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0014,2026-05-09,MV,Mindful/Vela Visa (1427),BURGOO MAIN STREET,Burgoo,-81.6,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0015,2026-05-09,MV,Mindful/Vela Visa (1427),SQ *JJ BEAN COFFEE,JJ Bean,-22.84,outflow,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0016,2026-05-09,MV,Mindful/Vela Visa (1427),GIUSTI,Giusti,-716.46,outflow,Professional Services,Services,Variable,One-off,,Review,Want,Yes,Large - identify,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0017,2026-05-09,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-1.65,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0018,2026-05-09,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-0.9,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0019,2026-05-09,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-0.9,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0020,2026-05-11,MV,Mindful/Vela Visa (1427),GET AFTER IT CLUB,Get After It Club,-50.0,outflow,Health & Fitness,Fitness,Variable,Recurring,Monthly,Aligned,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0021,2026-05-11,MV,Mindful/Vela Visa (1427),VANCOUVER SCHOOL BOARD,Vancouver School Board,-100.0,outflow,Family/Kids,School,Variable,One-off,,Aligned,Need,No,Kids - personal? review entity,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0022,2026-05-11,MV,Mindful/Vela Visa (1427),WHITE ROCK REC&CULTR,White Rock Rec,-540.2,outflow,Family/Kids,Rec/Programs,Variable,One-off,,Aligned,Want,No,Kids programs - review entity,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0023,2026-05-12,MV,Mindful/Vela Visa (1427),SQ *OIDE COFFEE,Oide Coffee,-7.82,outflow,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0024,2026-05-12,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-5.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0025,2026-05-13,MV,Mindful/Vela Visa (1427),IN *S&A MOBILE DETAILING,S&A Mobile Detailing,-252.0,outflow,Auto,Detailing,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0026,2026-05-13,MV,Mindful/Vela Visa (1427),LOVABLE LOVABLE.DEV,Lovable,-7.87,outflow,Software,Dev Tool (Lovable),Fixed,Recurring,Monthly,Aligned,Want,Yes,USD 5.60,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0027,2026-05-14,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-2.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0028,2026-05-14,MV,Mindful/Vela Visa (1427),INS. COUNCIL OF BC,Insurance Council of BC,-375.0,outflow,Professional Services,Licensing/Dues,Fixed,Recurring,Annual,Aligned,Need,Yes,Pro licensing,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0029,2026-05-14,MV,Mindful/Vela Visa (1427),FAT MAO NOODLES,Fat Mao Noodles,-70.62,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0030,2026-05-14,MV,Mindful/Vela Visa (1427),"TYPEFORM, S.L.",Typeform,-61.43,outflow,Software,Forms (Typeform),Fixed,Recurring,Monthly,Aligned,Need,Yes,USD 43.68,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0031,2026-05-15,MV,Mindful/Vela Visa (1427),TIM HORTONS #2771,Tim Hortons,-19.05,outflow,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0032,2026-05-15,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-1.65,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0033,2026-05-15,MV,Mindful/Vela Visa (1427),SHELL C01107,Shell,-133.37,outflow,Travel,Fuel,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0034,2026-05-15,MV,Mindful/Vela Visa (1427),PAYMENT - THANK YOU,Card Payment,1000.0,transfer,Transfer,Card Payment Received,Variable,One-off,,Review,n/a,No,CC payment - exclude,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0071,2026-05-15,MV,Vela Wealth Chequing (061),Direct Deposits (PDS) PAY EMP-VENDOR,Payroll,-5000.0,outflow,Payroll,Employee/Vendor Pay,Fixed,Recurring,Bi-weekly,Aligned,Need,Yes,,VelaWealth_Chequing_Apr-May2026.pdf
+2026-05-MV-0035,2026-05-17,MV,Mindful/Vela Visa (1427),EXPEDIA,Expedia,-512.89,outflow,Travel,Travel Booking,Variable,One-off,,Review,Want,No,Review business vs personal,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0036,2026-05-17,MV,Mindful/Vela Visa (1427),INDIGO PARK-RESERVATION,Indigo Park,-6.0,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0037,2026-05-19,MV,Mindful/Vela Visa (1427),TALITYWELLNESS,Tality Wellness,-136.5,outflow,Health & Fitness,Wellness,Variable,One-off,,Aligned,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0038,2026-05-19,MV,Mindful/Vela Visa (1427),IMPARK00010952U,Impark,-27.05,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0072,2026-05-19,MV,Vela Wealth Chequing (061),Online Banking payment - 1408 VISA ROYAL BNK,Card Payment,-1000.0,transfer,Transfer,CC Payment Sent,Variable,One-off,,Review,n/a,No,Paying down Visa - exclude,VelaWealth_Chequing_Apr-May2026.pdf
+2026-05-MV-0001,2026-05-20,MV,Mindful Chequing (859),e-Transfer received ERINTOLFO,Erin Tolfo,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,Coaching client,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0002,2026-05-20,MV,Mindful Chequing (859),LOAN PAYMENT,Loan,-250.0,outflow,Debt Service,Loan Payment,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0039,2026-05-20,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-3.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0003,2026-05-21,MV,Mindful Chequing (859),e-Transfer received CODY HUBER,Cody Huber,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0004,2026-05-21,MV,Mindful Chequing (859),e-Transfer received ALYSSA BRISBOIS,Alyssa Brisbois,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0005,2026-05-21,MV,Mindful Chequing (859),e-Transfer received Byron jackson,Byron Jackson,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0006,2026-05-21,MV,Mindful Chequing (859),e-Transfer received MONICA JILLKRAKE,Monica Jillkrake,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0007,2026-05-21,MV,Mindful Chequing (859),e-Transfer received VICTORIA FUNG,Victoria Fung,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0008,2026-05-21,MV,Mindful Chequing (859),Loan interest NO.86115848 001,Loan Interest,-60.98,outflow,Interest,Loan Interest,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0009,2026-05-21,MV,Mindful Chequing (859),LOAN PAYMENT,Loan,-1000.0,outflow,Debt Service,Loan Payment,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0040,2026-05-21,MV,Mindful/Vela Visa (1427),SHAW TOWER - CATHEDRAL PL,Shaw Tower Parking,-25.5,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0073,2026-05-21,MV,Vela Wealth Chequing (061),e-Transfer sent Tyrell Mara,Tyrell Mara,-1260.0,outflow,Contractors,Contractor Payment,Variable,One-off,,Aligned,Need,Yes,,VelaWealth_Chequing_Apr-May2026.pdf
+2026-05-MV-0041,2026-05-23,MV,Mindful/Vela Visa (1427),SHELL C01024,Shell,-121.57,outflow,Travel,Fuel,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0042,2026-05-23,MV,Mindful/Vela Visa (1427),PLAYGROUND SESSIONS,Playground Sessions,-28.27,outflow,Subscriptions,Piano Lessons App,Fixed,Recurring,Monthly,Review,Want,No,Personal - review entity. USD 19.99,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0043,2026-05-23,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-1.65,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0044,2026-05-24,MV,Mindful/Vela Visa (1427),UBER CANADA/UBERTRIP,Uber,-26.54,outflow,Travel,Rideshare,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0045,2026-05-24,MV,Mindful/Vela Visa (1427),CACTUS CLUB KELOWNA,Cactus Club,-53.28,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0046,2026-05-25,MV,Mindful/Vela Visa (1427),PAYBYPHONE KELOWNA,PayByPhone,-1.0,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0047,2026-05-25,MV,Mindful/Vela Visa (1427),OPENAI *CHATGPT SUBSCR,OpenAI,-31.74,outflow,Software,AI (ChatGPT),Fixed,Recurring,Monthly,Aligned,Need,Yes,USD 22.40,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0048,2026-05-25,MV,Mindful/Vela Visa (1427),WWW.DAZN.COM,DAZN,-67.19,outflow,Subscriptions,Streaming (DAZN),Fixed,Recurring,Monthly,Misaligned,Want,No,Personal sports streaming,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0049,2026-05-25,MV,Mindful/Vela Visa (1427),PAYPAL *GEMSOFMAZ,Gems of Maz,-200.0,outflow,Professional Services,Services,Variable,One-off,,Review,Want,No,Identify,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0050,2026-05-25,MV,Mindful/Vela Visa (1427),TELUS PRE-AUTH PAYMENT,Telus,-201.6,outflow,Utilities,Phone/Internet,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0074,2026-05-25,MV,Vela Wealth Chequing (061),Bill Payment BELL MOBILITY,Bell Mobility,-375.75,outflow,Utilities,Phone,Fixed,Recurring,Monthly,Aligned,Need,Yes,,VelaWealth_Chequing_Apr-May2026.pdf
+2026-05-MV-0051,2026-05-26,MV,Mindful/Vela Visa (1427),PAYBYPHONE KELOWNA,PayByPhone,-3.0,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0052,2026-05-26,MV,Mindful/Vela Visa (1427),IN *S&A MOBILE DETAILING,S&A Mobile Detailing,-252.0,outflow,Auto,Detailing,Variable,One-off,,Review,Want,No,2nd detailing this month,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0053,2026-05-27,MV,Mindful/Vela Visa (1427),PAYBYPHONE KELOWNA,PayByPhone,-1.5,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0054,2026-05-27,MV,Mindful/Vela Visa (1427),A&W - INNOVATION DRIVE,A&W,-17.3,outflow,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0055,2026-05-27,MV,Mindful/Vela Visa (1427),CANCO PETROLEUM #113,Canco,-102.85,outflow,Travel,Fuel,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0056,2026-05-28,MV,Mindful/Vela Visa (1427),ADOBE INC,Adobe,-29.11,outflow,Software,Creative (Adobe),Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0010,2026-05-29,MV,Mindful Chequing (859),e-Transfer received DAMIAN S LUKE,Damian Luke,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0011,2026-05-29,MV,Mindful Chequing (859),LOAN PAYMENT,Loan,-250.0,outflow,Debt Service,Loan Payment,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-05-MV-0057,2026-05-29,MV,Mindful/Vela Visa (1427),PANAGO #8 COLLINGWOOD,Panago,-70.37,outflow,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0058,2026-05-29,MV,Mindful/Vela Visa (1427),SPORTS ILLUSTRATED CLU,Sports Illustrated Club,-93.58,outflow,Health & Fitness,Fitness,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0059,2026-05-29,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-13.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0060,2026-05-29,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-3.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0061,2026-05-29,MV,Mindful/Vela Visa (1427),CLAUDE.AI SUBSCRIPTION,Anthropic,-156.8,outflow,Software,AI (Claude),Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0062,2026-05-29,MV,Mindful/Vela Visa (1427),SQ *BOKETTO DESSERT CAFE,Boketto Dessert Cafe,-21.83,outflow,Meals & Entertainment,Cafe,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0063,2026-05-29,MV,Mindful/Vela Visa (1427),SQ *LOCAL RIVER DISTRICT,Local River District,-115.85,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0064,2026-05-30,MV,Mindful/Vela Visa (1427),ZIPBY MISSISSAUGA,ZipBy,-9.95,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0065,2026-05-31,MV,Mindful/Vela Visa (1427),LIME*RIDE BPXB,Lime,-9.49,outflow,Travel,Micromobility,Variable,One-off,,Aligned,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0066,2026-05-31,MV,Mindful/Vela Visa (1427),TST-YALETOWN BREWING C,Yaletown Brewing,-90.99,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0067,2026-05-31,MV,Mindful/Vela Visa (1427),CHV43122 BOUNDARY CHEV,Chevron,-120.54,outflow,Travel,Fuel,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-MV-0068,2026-05-31,MV,Mindful/Vela Visa (1427),GROUSE MOUNTAIN,Grouse Mountain,-70.35,outflow,Meals & Entertainment,Recreation,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0001,2026-06-01,MV,Mindful Chequing (859),e-Transfer received Russell and Amber,Russell and Amber,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-06-MV-0002,2026-06-01,MV,Mindful Chequing (859),LOAN PAYMENT,Loan,-250.0,outflow,Debt Service,Loan Payment,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-06-MV-0003,2026-06-01,MV,Mindful Chequing (859),Monthly fee,RBC,-6.0,outflow,Bank Fees,Account Fee,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-06-MV-0011,2026-06-01,MV,Mindful/Vela Visa (1427),WORKFLO BOOKS IN,Workflo Books,-315.0,outflow,Professional Services,Bookkeeping,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0012,2026-06-01,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-3.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0013,2026-06-01,MV,Mindful/Vela Visa (1427),MELALEUCA OF EUROPE,Melaleuca,-117.72,outflow,Office Supplies,Retail,Variable,One-off,,Review,Want,No,Identify,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0004,2026-06-02,MV,Mindful Chequing (859),Online Banking transfer - 7166,Internal Transfer,2000.0,inflow,Transfer,Internal Transfer In,Variable,One-off,,Review,n/a,No,Transfer in - exclude,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-06-MV-0005,2026-06-02,MV,Mindful Chequing (859),Online Banking transfer - 1212,Internal Transfer,-2000.0,outflow,Transfer,Internal Transfer Out,Variable,One-off,,Review,n/a,No,Transfer out - exclude,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-06-MV-0009,2026-06-02,MV,Mindful/Vela Visa (1427),PAYMENT - THANK YOU,Card Payment,2000.0,transfer,Transfer,Card Payment Received,Variable,One-off,,Review,n/a,No,CC payment - exclude,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0014,2026-06-02,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-4.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0015,2026-06-02,MV,Mindful/Vela Visa (1427),ZIPBY MISSISSAUGA,ZipBy,-27.7,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0016,2026-06-02,MV,Mindful/Vela Visa (1427),SQ *BNI CREEKSIDE,BNI Creekside,-140.0,outflow,Professional Services,Networking (BNI),Fixed,Recurring,Monthly,Aligned,Need,Yes,Referral networking,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0017,2026-06-02,MV,Mindful/Vela Visa (1427),LIME*RIDE BPXB,Lime,-8.39,outflow,Travel,Micromobility,Variable,One-off,,Aligned,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0018,2026-06-03,MV,Mindful/Vela Visa (1427),INTUIT *QBOOKS ONLINE,Intuit QuickBooks,-33.6,outflow,Software,Accounting (QuickBooks),Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0019,2026-06-03,MV,Mindful/Vela Visa (1427),NBX*OTF RIVER DISTRICT,Orangetheory,-14.7,outflow,Health & Fitness,Fitness (OTF),Variable,One-off,,Aligned,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0020,2026-06-03,MV,Mindful/Vela Visa (1427),NBX*OTF RIVER DISTRICT,Orangetheory,-156.45,outflow,Health & Fitness,Fitness (OTF),Fixed,Recurring,Monthly,Aligned,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0021,2026-06-03,MV,Mindful/Vela Visa (1427),AMAZON CHANNELS,Amazon,-38.84,outflow,Subscriptions,Streaming,Fixed,Recurring,Monthly,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0022,2026-06-03,MV,Mindful/Vela Visa (1427),AMAZON CHANNELS,Amazon,-19.97,outflow,Subscriptions,Streaming,Fixed,Recurring,Monthly,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0006,2026-06-04,MV,Mindful Chequing (859),Activity fee,RBC,-25.0,outflow,Bank Fees,Activity Fee,Variable,Recurring,Monthly,Review,Need,Yes,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-06-MV-0023,2026-06-04,MV,Mindful/Vela Visa (1427),THE VAULT MEMBERSHIP,The Vault,-250.0,outflow,Professional Services,Membership,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0024,2026-06-04,MV,Mindful/Vela Visa (1427),SHAW TOWER - CATHEDRAL PL,Shaw Tower Parking,-18.75,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0025,2026-06-04,MV,Mindful/Vela Visa (1427),MCDONALD'S #8286,McDonald's,-23.5,outflow,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0007,2026-06-05,MV,Mindful Chequing (859),e-Transfer received THE VAULT COLLECTIVE INC.,The Vault Collective,250.0,inflow,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-06-MV-0008,2026-06-05,MV,Mindful Chequing (859),LOAN PAYMENT,Loan,-250.0,outflow,Debt Service,Loan Payment,Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulEntrepreneur_Chequing_May-Jun2026.pdf
+2026-06-MV-0026,2026-06-05,MV,Mindful/Vela Visa (1427),OPUS CLIP,Opus Clip,-41.73,outflow,Software,Video AI (Opus),Fixed,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0027,2026-06-05,MV,Mindful/Vela Visa (1427),GROUSE MOUNTAIN,Grouse Mountain,-10.0,outflow,Meals & Entertainment,Recreation,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0028,2026-06-05,MV,Mindful/Vela Visa (1427),PANAGO #8 COLLINGWOOD,Panago,-70.37,outflow,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0029,2026-06-06,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-1.65,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0030,2026-06-06,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-7.03,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0031,2026-06-06,MV,Mindful/Vela Visa (1427),CITY OF VAN PAYBYPHONE,PayByPhone,-7.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0032,2026-06-07,MV,Mindful/Vela Visa (1427),LLS CANADA,LLS Canada,-249.02,outflow,Office Supplies,Retail,Variable,One-off,,Review,Want,No,Identify,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0033,2026-06-07,MV,Mindful/Vela Visa (1427),SQ *EARLS YALETOWN,Earls,-38.95,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0010,2026-06-08,MV,Mindful/Vela Visa (1427),PURCHASE INTEREST 19.99%,RBC Interest,-335.6,outflow,Interest,Credit Card Interest,Variable,Recurring,Monthly,Misaligned,Want,No,Interest - carrying balance,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0034,2026-06-08,MV,Mindful/Vela Visa (1427),AMZN MKTP CA,Amazon,-44.46,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,No,,MindfulVela_Visa_May-Jun2026.pdf
+2026-06-MV-0035,2026-06-08,MV,Mindful/Vela Visa (1427),AMAZON.CA,Amazon,-288.2,outflow,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,No,Large,MindfulVela_Visa_May-Jun2026.pdf
+2026-05-HH-0001,2026-05-07,HH,Household Visa (7113/6143),CITY OF VAN PAYBYPHONE,PayByPhone,-0.4,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0002,2026-05-07,HH,Household Visa (7113/6143),CITY OF VAN PAYBYPHONE,PayByPhone,-4.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0003,2026-05-07,HH,Household Visa (7113/6143),CITY OF VAN PAYBYPHONE,PayByPhone,-0.9,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0004,2026-05-08,HH,Household Visa (7113/6143),SQ *EARNEST ICE CREAM,Earnest Ice Cream,-37.82,outflow,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0005,2026-05-08,HH,Household Visa (7113/6143),CITY OF VAN PAYBYPHONE,PayByPhone,-0.48,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0006,2026-05-09,HH,Household Visa (7113/6143),STYLASH BROW BAR INC,Stylash Brow Bar,-99.96,outflow,Personal Care,Beauty,Variable,Recurring,Monthly,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0007,2026-05-10,HH,Household Visa (7113/6143),T&T SUPERMARKET #025,T&T Supermarket,-87.64,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0008,2026-05-10,HH,Household Visa (7113/6143),T&T SUPERMARKET #025,T&T Supermarket,-28.93,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0009,2026-05-10,HH,Household Visa (7113/6143),IMPARK00012221U,Impark,-10.39,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0051,2026-05-10,HH,Household Visa (7113/6143),MILLER'S YIG #1697,Miller's Your Independent Grocer,-284.5,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0010,2026-05-11,HH,Household Visa (7113/6143),LEAPFROG *CAD,LeapFrog,-44.79,outflow,Family/Kids,Kids Tech/Toys,Variable,One-off,,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0011,2026-05-11,HH,Household Visa (7113/6143),AMZN MKTP CA,Amazon,-167.99,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0012,2026-05-12,HH,Household Visa (7113/6143),IC* COSTCO BY INSTACAR,Costco/Instacart,-21.86,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0013,2026-05-12,HH,Household Visa (7113/6143),IC* COSTCO BY INSTACAR,Costco/Instacart,-298.29,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0052,2026-05-12,HH,Household Visa (7113/6143),LAURELLE'S FINE FOODS,Laurelle's Fine Foods,-27.75,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0014,2026-05-13,HH,Household Visa (7113/6143),AMZN MKTP CA,Amazon,-15.74,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0015,2026-05-14,HH,Household Visa (7113/6143),CITY OF VAN PAYBYPHONE,PayByPhone,-3.48,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0016,2026-05-15,HH,Household Visa (7113/6143),BCCH FOUNDATIONBB,BC Children's Hospital,-50.0,outflow,Giving,Charitable Donation,Variable,One-off,,Aligned,Want,No,Charity,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0017,2026-05-15,HH,Household Visa (7113/6143),IMPARK00010757U,Impark,-4.4,outflow,Travel,Parking,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0018,2026-05-15,HH,Household Visa (7113/6143),PANAGO #8 COLLINGWOOD,Panago,-61.65,outflow,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0019,2026-05-16,HH,Household Visa (7113/6143),SQ *TAKANORI CHIWATA,Takanori Chiwata,-23.0,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0020,2026-05-16,HH,Household Visa (7113/6143),FRYING PAN,Frying Pan,-12.1,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0053,2026-05-16,HH,Household Visa (7113/6143),SQ *PUR SOAP,Pur Soap,-10.0,outflow,Shopping,Household Goods,Variable,One-off,,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0054,2026-05-16,HH,Household Visa (7113/6143),SQ *APEX ELITE VOLLEYBALL,Apex Elite Volleyball,-20.0,outflow,Family/Kids,Sports Programs,Variable,One-off,,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0055,2026-05-16,HH,Household Visa (7113/6143),SQ *TWINS DONUTS,Twins Donuts,-12.08,outflow,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0056,2026-05-16,HH,Household Visa (7113/6143),SHAMELESS BUNS,Shameless Buns,-53.03,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0057,2026-05-16,HH,Household Visa (7113/6143),REAL CDN SUPERSTORE #1,Real Canadian Superstore,-230.2,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0021,2026-05-17,HH,Household Visa (7113/6143),AMZN MKTP CA,Amazon,-19.03,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0058,2026-05-17,HH,Household Visa (7113/6143),HONEY DOUGHNUTS AND GO,Honey Doughnuts,-52.0,outflow,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0022,2026-05-18,HH,Household Visa (7113/6143),SAVE ON FOODS #903,Save On Foods,-85.25,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0059,2026-05-18,HH,Household Visa (7113/6143),UBERDIRECTCA_PASS,Uber One,-10.49,outflow,Subscriptions,Uber One,Fixed,Recurring,Monthly,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0060,2026-05-18,HH,Household Visa (7113/6143),AMAZON.CA,Amazon,-84.5,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0023,2026-05-19,HH,Household Visa (7113/6143),VANCOUVER SCHOOL BOARD,Vancouver School Board,-50.0,outflow,Family/Kids,School,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0024,2026-05-19,HH,Household Visa (7113/6143),88 SUPERMARKET KILLARNEY,88 Supermarket,-24.57,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0061,2026-05-19,HH,Household Visa (7113/6143),AMAZON.CA,Amazon,-8.38,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0072,2026-05-19,HH,Household Chequing (5017314),e-Transfer Autodeposit Nathan Nowak,Nathan Nowak,50.0,inflow,Other Income,Reimbursement/Misc,Variable,One-off,,Aligned,n/a,No,,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0073,2026-05-19,HH,Household Chequing (5017314),Misc Payment FCC,FCC,-420.0,outflow,Insurance,Insurance (FCC),Fixed,Recurring,Monthly,Aligned,Need,No,Identify FCC - likely insurance,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0074,2026-05-19,HH,Household Chequing (5017314),Misc Payment FCC,FCC,-500.0,outflow,Insurance,Insurance (FCC),Fixed,Recurring,Monthly,Aligned,Need,No,Identify FCC,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0025,2026-05-20,HH,Household Visa (7113/6143),TST-CHAU VEGGIE EXPRES,Chau Veggie Express,-9.45,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0026,2026-05-20,HH,Household Visa (7113/6143),TST-A BREAD AFFAIR,A Bread Affair,-10.25,outflow,Meals & Entertainment,Bakery,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0027,2026-05-20,HH,Household Visa (7113/6143),SPRIG GRANVILLE ISLANDS,Sprig,-11.03,outflow,Meals & Entertainment,Cafe,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0075,2026-05-20,HH,Household Chequing (5017314),Canada Child Benefit CANADA,Canada Child Benefit,458.06,inflow,Government Benefit,CCB,Fixed,Recurring,Monthly,Aligned,Need,No,Gov benefit,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0076,2026-05-20,HH,Household Chequing (5017314),Hydro Bill Pmt B.C. HYDRO-PAP,BC Hydro,-140.93,outflow,Utilities,Electricity,Fixed,Recurring,Monthly,Aligned,Need,No,Home hydro,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0077,2026-05-20,HH,Household Chequing (5017314),e-Transfer sent Rainbows nest child care Ltd,Rainbows Nest Child Care,-780.0,outflow,Family/Kids,Childcare,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0078,2026-05-20,HH,Household Chequing (5017314),Overdraft interest,RBC,-0.32,outflow,Interest,Overdraft Interest,Variable,One-off,,Misaligned,Want,No,Overdraft,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0028,2026-05-21,HH,Household Visa (7113/6143),CITY OF VAN PAYBYPHONE,PayByPhone,-3.15,outflow,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0029,2026-05-21,HH,Household Visa (7113/6143),TOETOSOUL RELAX LOUNGE,Toetosoul Relax Lounge,-15.01,outflow,Personal Care,Spa/Relaxation,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0062,2026-05-22,HH,Household Visa (7113/6143),DAIRY QUEEN #26984,Dairy Queen,-31.97,outflow,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0030,2026-05-23,HH,Household Visa (7113/6143),TST-A BREAD AFFAIR,A Bread Affair,-7.0,outflow,Meals & Entertainment,Bakery,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0031,2026-05-23,HH,Household Visa (7113/6143),TST-A BREAD AFFAIR,A Bread Affair,-10.25,outflow,Meals & Entertainment,Bakery,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0032,2026-05-23,HH,Household Visa (7113/6143),PRIMEVIDEO.C,Amazon Prime Video,-5.59,outflow,Subscriptions,Streaming (Prime),Fixed,Recurring,Monthly,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0033,2026-05-23,HH,Household Visa (7113/6143),AQUABUS FERRY LTD.,Aquabus,-5.0,outflow,Travel,Transit,Variable,One-off,,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0034,2026-05-23,HH,Household Visa (7113/6143),FRASER VALLEY JUICE & SA,Fraser Valley Juice,-10.76,outflow,Meals & Entertainment,Cafe,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0035,2026-05-23,HH,Household Visa (7113/6143),SQ *JJ BEAN COFFEE,JJ Bean,-6.9,outflow,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0036,2026-05-23,HH,Household Visa (7113/6143),WESTOAK RESTAURANT,Westoak,-21.71,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0037,2026-05-23,HH,Household Visa (7113/6143),NIGHTINGALE VANCOUVER,Nightingale,-135.1,outflow,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0063,2026-05-23,HH,Household Visa (7113/6143),CHAMPLAIN CLEANERS,Champlain Cleaners,-98.54,outflow,Personal Care,Dry Cleaning,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0064,2026-05-23,HH,Household Visa (7113/6143),MILLER'S YIG #1697,Miller's Your Independent Grocer,-163.14,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0038,2026-05-24,HH,Household Visa (7113/6143),SQ *CELEBRITIES,Celebrities,-36.65,outflow,Meals & Entertainment,Nightlife,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0039,2026-05-24,HH,Household Visa (7113/6143),VANCOUVER TAXI,Vancouver Taxi,-28.25,outflow,Travel,Taxi,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0040,2026-05-24,HH,Household Visa (7113/6143),CHV 43025 SUNNYSIDE CH,Chevron,-99.33,outflow,Travel,Fuel,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0041,2026-05-24,HH,Household Visa (7113/6143),SQ *CELEBRITIES,Celebrities,-43.99,outflow,Meals & Entertainment,Nightlife,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0079,2026-05-25,HH,Household Chequing (5017314),Loan interest,Loan Interest,-179.99,outflow,Interest,Loan Interest,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0042,2026-05-26,HH,Household Visa (7113/6143),STYLASH BROW BAR INC,Stylash Brow Bar,-98.18,outflow,Personal Care,Beauty,Variable,Recurring,Monthly,Aligned,Want,No,2nd this period,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0080,2026-05-26,HH,Household Chequing (5017314),Insurance CANADALIFE,Canada Life,-135.18,outflow,Insurance,Life/Health Insurance,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0065,2026-05-27,HH,Household Visa (7113/6143),OTTER CO-OP WEST KELOWNA,Otter Co-op,-16.03,outflow,Travel,Fuel,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0066,2026-05-27,HH,Household Visa (7113/6143),SUNWOOD COUNSELLING,Sunwood Counselling,-232.5,outflow,Health & Fitness,Counselling/Therapy,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0081,2026-05-27,HH,Household Chequing (5017314),Life Insurance CANLIFE-ING,Canada Life,-63.63,outflow,Insurance,Life Insurance,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0082,2026-05-27,HH,Household Chequing (5017314),e-Transfer sent waverly PAC,Waverly PAC,-38.0,outflow,Family/Kids,School PAC,Variable,One-off,,Aligned,Want,No,,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0083,2026-05-28,HH,Household Chequing (5017314),Insurance CANADALIFE,Canada Life,-61.07,outflow,Insurance,Life/Health Insurance,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0043,2026-05-29,HH,Household Visa (7113/6143),AMZN MKTP CA,Amazon,-22.39,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0044,2026-05-29,HH,Household Visa (7113/6143),EVENTBRITE/EARLYFUTURE,Eventbrite,-28.4,outflow,Entertainment,Events,Variable,One-off,,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0067,2026-05-29,HH,Household Visa (7113/6143),BLUE PARROT COFFEE,Blue Parrot Coffee,-9.13,outflow,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0068,2026-05-29,HH,Household Visa (7113/6143),SQ *NEATE DONUTS,Neate Donuts,-10.5,outflow,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0084,2026-05-29,HH,Household Chequing (5017314),e-Transfer sent kate rice,Kate Rice,-100.0,outflow,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify,Household_Chequing_May-Jun2026.pdf
+2026-05-HH-0045,2026-05-30,HH,Household Visa (7113/6143),EVENTBRITE (refund),Eventbrite,28.4,inflow,Entertainment,Events Refund,Variable,One-off,,Aligned,n/a,No,Refund,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0046,2026-05-30,HH,Household Visa (7113/6143),88 SUPERMARKET KILLARNEY,88 Supermarket,-16.78,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0047,2026-05-30,HH,Household Visa (7113/6143),VANCOUVER SCHOOL BOARD,Vancouver School Board,-5.0,outflow,Family/Kids,School,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0048,2026-05-31,HH,Household Visa (7113/6143),GROUSE MOUNTAIN,Grouse Mountain,-5.24,outflow,Entertainment,Recreation,Variable,One-off,,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0049,2026-05-31,HH,Household Visa (7113/6143),LIME*RIDE WGQM,Lime,-7.08,outflow,Travel,Micromobility,Variable,One-off,,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0050,2026-05-31,HH,Household Visa (7113/6143),UBER CANADA/UBERTRIP,Uber,-20.1,outflow,Travel,Rideshare,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0069,2026-05-31,HH,Household Visa (7113/6143),GROUSE MOUNTAIN,Grouse Mountain,-195.9,outflow,Entertainment,Recreation,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0070,2026-05-31,HH,Household Visa (7113/6143),GROUSE MOUNTAIN,Grouse Mountain,-13.63,outflow,Entertainment,Recreation,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-05-HH-0071,2026-05-31,HH,Household Visa (7113/6143),GROUSE MOUNTAIN,Grouse Mountain,-17.64,outflow,Entertainment,Recreation,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0001,2026-06-01,HH,Household Visa (7113/6143),AMZN MKTP CA,Amazon,-27.98,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0002,2026-06-01,HH,Household Visa (7113/6143),88 SUPERMARKET KILLARNEY,88 Supermarket,-47.8,outflow,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0003,2026-06-01,HH,Household Visa (7113/6143),SKIPPER OTTO,Skipper Otto,-100.0,outflow,Groceries,Groceries (CSF),Variable,Recurring,Monthly,Aligned,Need,No,Community fishery share,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0004,2026-06-01,HH,Household Visa (7113/6143),SMASH VOLLEYBALL,Smash Volleyball,-252.0,outflow,Family/Kids,Sports Programs,Variable,One-off,,Aligned,Want,No,Kids sport,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0023,2026-06-01,HH,Household Chequing (5017314),ATM withdrawal - VM755279,ATM Cash,-100.0,outflow,Cash,ATM Withdrawal,Variable,One-off,,Review,Want,No,Untracked cash,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0024,2026-06-01,HH,Household Chequing (5017314),Investment SPECIAL DEPOSIT,Investment,-25.0,outflow,Savings/Investment,Investment Contribution,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0025,2026-06-01,HH,Household Chequing (5017314),Life Insurance CANLIFE-ING,Canada Life,-21.31,outflow,Insurance,Life Insurance,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0026,2026-06-01,HH,Household Chequing (5017314),Insurance RBCINS-LIFE,RBC Insurance,-169.59,outflow,Insurance,Life Insurance,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0027,2026-06-01,HH,Household Chequing (5017314),Account Payable Pmt ANH,ANH,-200.0,outflow,Other,Account Payable,Variable,One-off,,Review,Need,No,Identify ANH,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0028,2026-06-01,HH,Household Chequing (5017314),Cheque - # 99,Cheque,-3270.0,outflow,Housing,Mortgage/Rent (Cheque),Fixed,Recurring,Monthly,Aligned,Need,No,Large cheque - likely rent/mortgage,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0029,2026-06-01,HH,Household Chequing (5017314),e-Transfer sent Megumi,Megumi,-150.0,outflow,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0030,2026-06-01,HH,Household Chequing (5017314),e-Transfer sent George Moschop,George Moschop,-240.0,outflow,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0031,2026-06-01,HH,Household Chequing (5017314),Loan interest,Loan Interest,-201.86,outflow,Interest,Loan Interest,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0005,2026-06-02,HH,Household Visa (7113/6143),APPLE.COM/BILL,Apple,-14.55,outflow,Subscriptions,Apple Services,Fixed,Recurring,Monthly,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0006,2026-06-02,HH,Household Visa (7113/6143),AMAZON.CA,Amazon,-16.8,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0007,2026-06-02,HH,Household Visa (7113/6143),AMAZON.CA,Amazon,-41.28,outflow,Shopping,Amazon Purchase,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0008,2026-06-02,HH,Household Visa (7113/6143),SQ *VANCOUVER YOUTH CHOIR,Vancouver Youth Choir,-65.0,outflow,Family/Kids,Music Programs,Variable,One-off,,Aligned,Want,No,Kids choir,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0009,2026-06-02,HH,Household Visa (7113/6143),LIME*RIDE WGQM,Lime,-9.88,outflow,Travel,Micromobility,Variable,One-off,,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0032,2026-06-02,HH,Household Chequing (5017314),e-Transfer Autodeposit,Autodeposit,500.0,inflow,Other Income,Reimbursement/Misc,Variable,One-off,,Aligned,n/a,No,,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0033,2026-06-02,HH,Household Chequing (5017314),Payroll Deposit 1441960 B.C. LT,Vela Payroll,4500.0,inflow,Salary Income,Payroll (from Vela),Fixed,Recurring,Monthly,Aligned,Need,No,Salary from corp,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0034,2026-06-02,HH,Household Chequing (5017314),Insurance CANADALIFE,Canada Life,-225.83,outflow,Insurance,Life/Health Insurance,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0035,2026-06-02,HH,Household Chequing (5017314),Overdraft handling fee,RBC,-5.0,outflow,Bank Fees,Overdraft Fee,Variable,One-off,,Misaligned,Want,No,Avoidable,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0010,2026-06-03,HH,Household Visa (7113/6143),APPLE.COM/BILL,Apple,-87.35,outflow,Subscriptions,Apple Services,Variable,One-off,,Review,Want,No,Large Apple - identify,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0020,2026-06-04,HH,Household Visa (7113/6143),DAIRY QUEEN #26984,Dairy Queen,-15.82,outflow,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0011,2026-06-05,HH,Household Visa (7113/6143),VANCOUVER WELLNESS CLI,Vancouver Wellness Clinic,-33.56,outflow,Health & Fitness,Wellness/Medical,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0012,2026-06-05,HH,Household Visa (7113/6143),VANCOUVER WELLNESS CLI,Vancouver Wellness Clinic,-175.0,outflow,Health & Fitness,Wellness/Medical,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0013,2026-06-05,HH,Household Visa (7113/6143),PETRO-CANADA 92583,Petro-Canada,-107.06,outflow,Travel,Fuel,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0014,2026-06-06,HH,Household Visa (7113/6143),NETFLIX.COM,Netflix,-26.87,outflow,Subscriptions,Streaming (Netflix),Fixed,Recurring,Monthly,Aligned,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0015,2026-06-06,HH,Household Visa (7113/6143),SQ *ANGUS T (YALETOWN),Angus T,-5.78,outflow,Meals & Entertainment,Cafe,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0016,2026-06-06,HH,Household Visa (7113/6143),SP YVRCOOKIE.COM,YVR Cookie,-25.0,outflow,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0017,2026-06-06,HH,Household Visa (7113/6143),UBER CANADA/UBERTRIP,Uber,-14.11,outflow,Travel,Rideshare,Variable,One-off,,Aligned,Need,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0018,2026-06-07,HH,Household Visa (7113/6143),APPLE.COM/BILL,Apple,-5.24,outflow,Subscriptions,Apple Services,Fixed,Recurring,Monthly,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0021,2026-06-07,HH,Household Visa (7113/6143),INDIGO 762,Indigo,-93.93,outflow,Shopping,Books/Retail,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0022,2026-06-07,HH,Household Visa (7113/6143),BUBBLEWAFFLE CAFE,Bubblewaffle Cafe,-36.18,outflow,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0019,2026-06-08,HH,Household Visa (7113/6143),PURCHASE INTEREST 20.99%,RBC Interest,-43.47,outflow,Interest,Credit Card Interest,Variable,Recurring,Monthly,Misaligned,Want,No,Interest - carrying balance,Household_Visa_May-Jun2026.pdf
+2026-06-HH-0036,2026-06-08,HH,Household Chequing (5017314),Loan interest,Loan Interest,-179.99,outflow,Interest,Loan Interest,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0037,2026-06-08,HH,Household Chequing (5017314),e-Transfer sent jenna bayuk,Jenna Bayuk,-272.51,outflow,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0038,2026-06-09,HH,Household Chequing (5017314),e-Transfer sent rob monterio,Rob Monterio,-60.0,outflow,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0039,2026-06-12,HH,Household Chequing (5017314),e-Transfer Autodeposit,Autodeposit,800.0,inflow,Other Income,Reimbursement/Misc,Variable,One-off,,Aligned,n/a,No,,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0040,2026-06-12,HH,Household Chequing (5017314),e-Transfer sent better Luong,Luong,-387.5,outflow,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify,Household_Chequing_May-Jun2026.pdf
+2026-06-HH-0041,2026-06-15,HH,Household Chequing (5017314),Monthly fee,RBC,-12.95,outflow,Bank Fees,Account Fee,Fixed,Recurring,Monthly,Aligned,Need,No,,Household_Chequing_May-Jun2026.pdf

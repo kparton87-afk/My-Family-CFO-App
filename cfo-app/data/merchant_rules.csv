@@ -1,52 +1,164 @@
-id,pattern,merchant,category,entity_hint
-1,LOBLAWS,Loblaws,Groceries,Household
-2,SOBEYS,Sobeys,Groceries,Household
-3,COSTCO WHOLESALE,Costco,Groceries,Household
-4,WHOLE FOODS,Whole Foods,Groceries,Household
-5,FARM BOY,Farm Boy,Groceries,Household
-6,STARBUCKS,Starbucks,Coffee,Household
-7,TIM HORTONS,Tim Hortons,Coffee,Household
-8,UBER EATS,Uber Eats,Dining,Household
-9,DOORDASH,DoorDash,Dining,Household
-10,THE KEG,The Keg,Dining,Household
-11,PETRO-CANADA,Petro-Canada,Fuel,Household
-12,SHELL,Shell,Fuel,Household
-13,ESSO,Esso,Fuel,Household
-14,PRESTO,Presto Transit,Transport,Household
-15,UBER TRIP,Uber,Transport,Household
-16,ENBRIDGE,Enbridge Gas,Utilities,Household
-17,HYDRO,Hydro One,Utilities,Household
-18,ROGERS,Rogers,Phone/Internet,Household
-19,BELL CANADA,Bell,Phone/Internet,Household
-20,TELUS,Telus,Phone/Internet,Household
-21,NETFLIX,Netflix,Subscriptions,Household
-22,SPOTIFY,Spotify,Subscriptions,Household
-23,DISNEY PLUS,Disney+,Subscriptions,Household
-24,AMAZON,Amazon,Shopping,Household
-25,SHOPPERS DRUG,Shoppers Drug Mart,Health/Wellness,Household
-26,CANADIAN TIRE,Canadian Tire,Home Maintenance,Household
-27,HOME DEPOT,Home Depot,Home Maintenance,Household
-28,RBC MORTGAGE,RBC Mortgage,Mortgage,Household
-29,INTACT INSURANCE,Intact Insurance,Insurance,Household
-30,SUN LIFE,Sun Life,Insurance,Household
-31,YMCA,YMCA,Health/Wellness,Household
-32,INDIGO,Indigo,Education,Household
-33,DAYCARE,Bright Path Daycare,Childcare,Household
-34,STRIPE,Stripe Payout,Client Revenue,
-35,SQUARE INC,Square Payout,Client Revenue,
-36,E-TRANSFER,Client e-Transfer,Client Revenue,
-37,ADOBE,Adobe,Software/SaaS,Mindful Entrepreneur
-38,GOOGLE WORKSPACE,Google Workspace,Software/SaaS,
-39,NOTION LABS,Notion,Software/SaaS,Mindful Entrepreneur
-40,ZOOM.US,Zoom,Software/SaaS,
-41,CANVA,Canva,Software/SaaS,Mindful Entrepreneur
-42,MAILCHIMP,Mailchimp,Marketing,Mindful Entrepreneur
-43,META PLATFORMS,Meta Ads,Marketing,Mindful Entrepreneur
-44,GOOGLE ADS,Google Ads,Marketing,Mindful Entrepreneur
-45,STAPLES,Staples,Office Supplies,
-46,WEWORK,WeWork,Rent/Lease,Vela Wealth
-47,LCBO,LCBO,Entertainment,Household
-48,CRA,Canada Revenue Agency,Taxes,
-49,WAVE PAYROLL,Wave Payroll,Payroll,
-50,RBC MONTHLY FEE,RBC,Bank Fees,
-51,INTEREST CHARGE,RBC,Bank Fees,
+merchant,default_entity,category,subcategory,fixed_variable,recurring,cadence,values_tag,essential,tax_relevant,notes
+88 Supermarket,HH,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,
+A Bread Affair,HH,Meals & Entertainment,Bakery,Variable,One-off,,Review,Want,No,
+A&W,MV,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,
+ANH,HH,Other,Account Payable,Variable,One-off,,Review,Need,No,Identify ANH
+Adobe,MV,Software,Creative (Adobe),Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Alyssa Brisbois,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,
+Amazon,LIM,Office Supplies,Amazon Purchase,Variable,One-off,,Review,Want,Yes,
+Amazon Kindle,LIM,Subscriptions,Kindle Unlimited,Fixed,Recurring,Monthly,Review,Want,No,Personal? review
+Amazon Prime Video,HH,Subscriptions,Streaming (Prime),Fixed,Recurring,Monthly,Review,Want,No,
+Angus T,HH,Meals & Entertainment,Cafe,Variable,One-off,,Review,Want,No,
+Ann Evans,MV,Contractors,Contractor Payment,Variable,One-off,,Aligned,Need,Yes,
+Anthropic,MV,Software,AI (Claude),Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Apex Elite Volleyball,HH,Family/Kids,Sports Programs,Variable,One-off,,Aligned,Want,No,
+Apple,HH,Subscriptions,Apple Services,Fixed,Recurring,Monthly,Review,Want,No,
+Aquabus,HH,Travel,Transit,Variable,One-off,,Aligned,Want,No,
+BC Children's Hospital,HH,Giving,Charitable Donation,Variable,One-off,,Aligned,Want,No,Charity
+BC Hydro,LIM,Utilities,Electricity,Fixed,Recurring,Monthly,Aligned,Need,Yes,Studio hydro
+BDC,LIM,Debt Service,BDC Loan Payment,Fixed,Recurring,Monthly,Aligned,Need,Yes,Business loan principal+int
+BNI Creekside,MV,Professional Services,Networking (BNI),Fixed,Recurring,Monthly,Aligned,Need,Yes,Referral networking
+Beaucoup Bakery,LIM,Meals & Entertainment,Cafe/Bakery,Variable,One-off,,Review,Want,Yes,
+Bell Mobility,MV,Utilities,Phone,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Blue Parrot Coffee,HH,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,
+Boketto Dessert Cafe,MV,Meals & Entertainment,Cafe,Variable,One-off,,Review,Want,No,
+Bubblewaffle Cafe,HH,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,
+Burgoo,MV,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+Byron Jackson,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,
+Cactus Club,LIM,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,Yes,
+Canada Child Benefit,HH,Government Benefit,CCB,Fixed,Recurring,Monthly,Aligned,Need,No,Gov benefit
+Canada Life,LIM,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,Benefits insurer payment
+Canco,MV,Travel,Fuel,Variable,One-off,,Aligned,Need,Yes,
+Celebrities,HH,Meals & Entertainment,Nightlife,Variable,One-off,,Review,Want,No,
+Champlain Cleaners,HH,Personal Care,Dry Cleaning,Variable,One-off,,Aligned,Need,No,
+Chau Veggie Express,HH,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+Cheque Deposit,LIM,Business Income,Client Receipts (Other),Variable,One-off,,Aligned,Need,No,
+Chevron,LIM,Travel,Fuel,Variable,One-off,,Aligned,Need,Yes,
+Cody Huber,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,
+Costco/Instacart,HH,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,
+DAZN,MV,Subscriptions,Streaming (DAZN),Fixed,Recurring,Monthly,Misaligned,Want,No,Personal sports streaming
+Dairy Queen,HH,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,
+Damian Luke,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,
+Earls,MV,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+Earnest Ice Cream,HH,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,
+Erin Tolfo,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,Coaching client
+Eventbrite,HH,Entertainment,Events,Variable,One-off,,Aligned,Want,No,
+Expedia,MV,Travel,Travel Booking,Variable,One-off,,Review,Want,No,Review business vs personal
+FCC,HH,Insurance,Insurance (FCC),Fixed,Recurring,Monthly,Aligned,Need,No,Identify FCC - likely insurance
+Fat Mao Noodles,MV,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+Fraser Valley Juice,HH,Meals & Entertainment,Cafe,Variable,One-off,,Review,Want,No,
+Freehouse,LIM,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,Yes,
+Frying Pan,HH,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+GSCI,LIM,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,
+Gems of Maz,MV,Professional Services,Services,Variable,One-off,,Review,Want,No,Identify
+George Moschop,HH,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify
+Get After It Club,MV,Health & Fitness,Fitness,Variable,Recurring,Monthly,Aligned,Want,No,
+Giusti,MV,Professional Services,Services,Variable,One-off,,Review,Want,Yes,Large - identify
+Google Workspace,LIM,Software,Google Workspace,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Grouse Mountain,MV,Meals & Entertainment,Recreation,Variable,One-off,,Review,Want,No,
+Honey Doughnuts,HH,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,
+Impark,MV,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,
+Indeed,LIM,Marketing,Recruiting/Job Ads,Variable,One-off,,Aligned,Need,Yes,Hiring spend
+Indigo,HH,Shopping,Books/Retail,Variable,One-off,,Review,Want,No,
+Indigo Park,MV,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,
+Instacart,LIM,Office Supplies,Groceries/Supplies,Variable,One-off,,Review,Want,Yes,Large - review business purpose
+Insurance Council of BC,MV,Professional Services,Licensing/Dues,Fixed,Recurring,Annual,Aligned,Need,Yes,Pro licensing
+Intuit QuickBooks,LIM,Software,Accounting (QuickBooks),Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Investment,HH,Savings/Investment,Investment Contribution,Fixed,Recurring,Monthly,Aligned,Need,No,
+JJ Bean,MV,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,
+Jane App,LIM,Software,Practice Mgmt (Jane),Fixed,Recurring,Monthly,Aligned,Need,Yes,Core clinic software
+Jane Payments,LIM,Business Income,Client Receipts (Jane),Variable,Recurring,Monthly,Aligned,Need,No,Practice mgmt income
+Jenna Bayuk,HH,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify
+Julia Kwan,LIM,Contractors,Contractor Payment,Variable,One-off,,Aligned,Need,Yes,
+Kate Rice,HH,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify
+LLS Canada,MV,Office Supplies,Retail,Variable,One-off,,Review,Want,No,Identify
+LSKD,LIM,Apparel,Athletic Apparel,Variable,One-off,,Review,Want,No,Personal? review
+Laurelle's Fine Foods,HH,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,
+LeapFrog,HH,Family/Kids,Kids Tech/Toys,Variable,One-off,,Aligned,Want,No,
+Lime,MV,Travel,Micromobility,Variable,One-off,,Aligned,Want,No,
+Loan,MV,Debt Service,Loan Payment,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Loan Interest,MV,Interest,Loan Interest,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Local River District,MV,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+Lovable,MV,Software,Dev Tool (Lovable),Fixed,Recurring,Monthly,Aligned,Want,Yes,USD 5.60
+Luong,HH,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify
+McDonald's,MV,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,
+Megumi,HH,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify
+Melaleuca,MV,Office Supplies,Retail,Variable,One-off,,Review,Want,No,Identify
+Miller's Your Independent Grocer,HH,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,
+Monica Jillkrake,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,
+Multiservices,LIM,Professional Services,Services,Variable,One-off,,Review,Need,Yes,Review nature
+Nathan Nowak,HH,Other Income,Reimbursement/Misc,Variable,One-off,,Aligned,n/a,No,
+Neate Donuts,HH,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,
+Netflix,HH,Subscriptions,Streaming (Netflix),Fixed,Recurring,Monthly,Aligned,Want,No,
+Nightingale,HH,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+No Problem Networks,LIM,Software,IT/Networking,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Oide Coffee,MV,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,
+OpenAI,MV,Software,AI (ChatGPT),Fixed,Recurring,Monthly,Aligned,Need,Yes,USD 22.40
+Opus Clip,MV,Software,Video AI (Opus),Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Orangetheory,MV,Health & Fitness,Fitness (OTF),Variable,One-off,,Aligned,Want,No,
+Otter Co-op,HH,Travel,Fuel,Variable,One-off,,Aligned,Need,No,
+Owner Draw,MV,Transfer,Owner Draw,Variable,Recurring,Monthly,Review,n/a,No,Draw to Kevin personal
+Pacific Blue Cross,LIM,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,
+Panago,MV,Meals & Entertainment,Takeout,Variable,One-off,,Review,Want,No,
+Parking,LIM,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,
+PayByPhone,MV,Travel,Parking,Variable,Recurring,Monthly,Aligned,Need,Yes,
+Payroll,MV,Payroll,Employee/Vendor Pay,Fixed,Recurring,Bi-weekly,Aligned,Need,Yes,
+Payroll Fee,MV,Bank Fees,Payroll Fee,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Petro-Canada,HH,Travel,Fuel,Variable,One-off,,Aligned,Need,No,
+Physitrack,LIM,Software,Clinical (Physitrack),Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Playground Sessions,MV,Subscriptions,Piano Lessons App,Fixed,Recurring,Monthly,Review,Want,No,Personal - review entity. USD 19.99
+Pur Soap,HH,Shopping,Household Goods,Variable,One-off,,Aligned,Want,No,
+RBC,LIM,Bank Fees,Overlimit Fee,Variable,One-off,,Misaligned,Want,No,Avoidable fee - over credit limit
+RBC Insurance,HH,Insurance,Life Insurance,Fixed,Recurring,Monthly,Aligned,Need,No,
+RBC Interest,LIM,Interest,Credit Card Interest,Variable,Recurring,Monthly,Misaligned,Want,No,Interest - carrying balance
+RBC Payroll Fees,LIM,Bank Fees,Payroll Service Fee,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+Rainbows Nest Child Care,HH,Family/Kids,Childcare,Fixed,Recurring,Monthly,Aligned,Need,No,
+Real Canadian Superstore,HH,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,
+Rob Monterio,HH,Other,Personal Transfer,Variable,One-off,,Review,Want,No,Identify
+Russell and Amber,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,
+S&A Mobile Detailing,MV,Auto,Detailing,Variable,One-off,,Review,Want,No,
+Save On Foods,HH,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,
+Shameless Buns,HH,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+Shaw Tower Parking,MV,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,
+Shell,MV,Travel,Fuel,Variable,One-off,,Aligned,Need,Yes,
+Shokz,LIM,Equipment,Electronics (Headphones),Variable,One-off,,Review,Want,Yes,
+Skipper Otto,HH,Groceries,Groceries (CSF),Variable,Recurring,Monthly,Aligned,Need,No,Community fishery share
+Smash Volleyball,HH,Family/Kids,Sports Programs,Variable,One-off,,Aligned,Want,No,Kids sport
+Social Corner,LIM,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,Yes,
+South Granville (Landlord),LIM,Rent/Lease,Studio Rent,Fixed,Recurring,Monthly,Aligned,Need,Yes,Clinic premises rent
+Sports Illustrated Club,MV,Health & Fitness,Fitness,Variable,One-off,,Review,Want,No,
+Spotify,LIM,Subscriptions,Music (Spotify),Fixed,Recurring,Monthly,Review,Want,No,Studio ambiance? review
+Sprig,HH,Meals & Entertainment,Cafe,Variable,One-off,,Review,Want,No,
+Stylash Brow Bar,HH,Personal Care,Beauty,Variable,Recurring,Monthly,Aligned,Want,No,
+Sun Life,LIM,Business Income,Insurance/Benefits Receipt,Variable,Recurring,Monthly,Aligned,Need,No,
+Sunwood Counselling,HH,Health & Fitness,Counselling/Therapy,Fixed,Recurring,Monthly,Aligned,Need,No,
+T&T Supermarket,HH,Groceries,Groceries,Variable,One-off,,Aligned,Need,No,
+Takanori Chiwata,HH,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+Tality Wellness,MV,Health & Fitness,Wellness,Variable,One-off,,Aligned,Want,No,
+Telus,MV,Utilities,Phone/Internet,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+The Vault,MV,Professional Services,Membership,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+The Vault Collective,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,
+Tim Hortons,MV,Meals & Entertainment,Coffee,Variable,One-off,,Review,Want,No,
+To Live For Bakery,LIM,Meals & Entertainment,Cafe/Bakery,Variable,One-off,,Review,Want,Yes,
+Toetosoul Relax Lounge,HH,Personal Care,Spa/Relaxation,Variable,One-off,,Review,Want,No,
+Twins Donuts,HH,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,
+Typeform,MV,Software,Forms (Typeform),Fixed,Recurring,Monthly,Aligned,Need,Yes,USD 43.68
+Tyrell Mara,MV,Contractors,Contractor Payment,Variable,One-off,,Aligned,Need,Yes,
+Uber,MV,Travel,Rideshare,Variable,One-off,,Aligned,Need,Yes,
+Uber One,HH,Subscriptions,Uber One,Fixed,Recurring,Monthly,Review,Want,No,
+Vancouver Art Gallery (Eurest),LIM,Meals & Entertainment,Cafe/Dining,Variable,One-off,,Review,Want,Yes,
+Vancouver School Board,MV,Family/Kids,School,Variable,One-off,,Aligned,Need,No,Kids - personal? review entity
+Vancouver Taxi,HH,Travel,Taxi,Variable,One-off,,Aligned,Need,No,
+Vancouver Wellness Clinic,HH,Health & Fitness,Wellness/Medical,Variable,One-off,,Aligned,Need,No,
+Vancouver Youth Choir,HH,Family/Kids,Music Programs,Variable,One-off,,Aligned,Want,No,Kids choir
+Vela Payroll,HH,Salary Income,Payroll (from Vela),Fixed,Recurring,Monthly,Aligned,Need,No,Salary from corp
+Vela Revenue,MV,Business Income,Vela Revenue/Deposit,Variable,Recurring,Monthly,Aligned,Need,No,Large deposit - commissions/revenue
+Victoria Fung,MV,Business Income,Client Receipts (Coaching),Variable,Recurring,Monthly,Aligned,Need,No,
+Waverly PAC,HH,Family/Kids,School PAC,Variable,One-off,,Aligned,Want,No,
+Westoak,HH,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+White Rock Rec,MV,Family/Kids,Rec/Programs,Variable,One-off,,Aligned,Want,No,Kids programs - review entity
+Winners,LIM,Office Supplies,Retail,Variable,One-off,,Review,Want,No,Personal? review
+Workflo Books,MV,Professional Services,Bookkeeping,Fixed,Recurring,Monthly,Aligned,Need,Yes,
+YVR Cookie,HH,Meals & Entertainment,Treats,Variable,One-off,,Review,Want,No,
+Yaletown Brewing,MV,Meals & Entertainment,Restaurant,Variable,One-off,,Review,Want,No,
+ZipBy,MV,Travel,Parking,Variable,One-off,,Aligned,Need,Yes,

@@ -2,34 +2,32 @@ import { useEffect, useState } from 'react'
 import { api } from './api.js'
 import NetWorth from './components/NetWorth.jsx'
 import EntityCards from './components/EntityCards.jsx'
+import Alignment from './components/Alignment.jsx'
 import Categories from './components/Categories.jsx'
 import Transactions from './components/Transactions.jsx'
 import AskBox from './components/AskBox.jsx'
 
 export default function App() {
-  const [entities, setEntities] = useState([])
-  const [entity, setEntity] = useState('all')   // shared book filter
-  const [category, setCategory] = useState(null) // shared category filter
+  const [entity, setEntity] = useState('all')     // shared book filter (entity_code | 'all')
+  const [category, setCategory] = useState(null)   // shared category filter
+  const [valuesTag, setValuesTag] = useState(null) // shared values-alignment filter
   const [down, setDown] = useState(false)
 
   useEffect(() => {
-    api.entities().then(setEntities).catch(() => setDown(true))
+    api.entities().catch(() => setDown(true))
   }, [])
+
+  const pickBook = (v) => { setEntity(v); setCategory(null); setValuesTag(null) }
 
   return (
     <div className="app">
       <header className="top">
         <div>
           <h1>Family CFO</h1>
-          <div className="sub">Income · expenses · net worth across four books</div>
+          <div className="sub">Income · expenses · net worth · values alignment across the books</div>
         </div>
         <div className="sub">{new Date().toLocaleDateString('en-CA', { dateStyle: 'long' })}</div>
       </header>
-
-      <div className="banner">
-        Demo data — seeded by <code>data/generate_seed.py</code>. Replace the CSVs in
-        <code> data/</code> (or run the ingestion pipeline on real RBC statements) to load real numbers.
-      </div>
 
       {down && (
         <div className="error">
@@ -38,15 +36,19 @@ export default function App() {
         </div>
       )}
 
-      <NetWorth entities={entities} entity={entity} setEntity={(v) => { setEntity(v); setCategory(null) }} />
+      <NetWorth />
 
-      <EntityCards selected={entity} onSelect={(v) => { setEntity(v); setCategory(null) }} />
+      <EntityCards selected={entity} onSelect={pickBook} />
+
+      <Alignment entity={entity} activeTag={valuesTag}
+                 onPickTag={(t) => { setValuesTag(t); setCategory(null) }} />
 
       <div className="section">
-        <h2>Spending & Transactions</h2>
+        <h2>Spending & Transactions{entity !== 'all' ? ' · filtered to selected book' : ''}</h2>
         <div className="grid-2">
-          <Categories entity={entity} activeCat={category} onPickCat={setCategory} />
-          <Transactions entity={entity} category={category} onClearCat={() => setCategory(null)} />
+          <Categories entity={entity} activeCat={category} onPickCat={(c) => { setCategory(c); setValuesTag(null) }} />
+          <Transactions entity={entity} category={category} valuesTag={valuesTag}
+                        onClearCat={() => setCategory(null)} onClearTag={() => setValuesTag(null)} />
         </div>
       </div>
 

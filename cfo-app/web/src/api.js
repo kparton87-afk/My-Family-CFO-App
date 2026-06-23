@@ -14,8 +14,9 @@ async function get(path, params = {}) {
 export const api = {
   entities: () => get('/api/entities'),
   summary: () => get('/api/summary'),
-  networth: (entity) => get('/api/networth', { entity }),
+  networth: (view) => get('/api/networth', { view }),
   categories: (entity) => get('/api/categories', { entity }),
+  alignment: (entity) => get('/api/alignment', { entity }),
   transactions: (params) => get('/api/transactions', params),
   ask: async (question) => {
     const res = await fetch(BASE + '/api/ask', {
@@ -38,7 +39,15 @@ export const money = (n) =>
 
 export const moneyShort = (n) => {
   const a = Math.abs(Number(n || 0))
-  if (a >= 1_000_000) return `$${(n / 1_000_000).toFixed(2)}M`
-  if (a >= 1_000) return `$${(n / 1_000).toFixed(0)}k`
+  if (a >= 1_000_000) return `${n < 0 ? '-' : ''}$${(a / 1_000_000).toFixed(2)}M`
+  if (a >= 1_000) return `${n < 0 ? '-' : ''}$${(a / 1_000).toFixed(0)}k`
   return money(n)
+}
+
+// Color for a values-alignment tag.
+export const TAG_COLOR = {
+  Aligned: '#4caf7d',
+  Review: '#d9a93a',
+  Misaligned: '#e06b6b',
+  Untagged: '#6b7785',
 }

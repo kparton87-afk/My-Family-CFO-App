@@ -1,5 +1,4 @@
-id,name,kind,description
-1,Liminal Health & Wellness,business,"Wellness practice — clients, space, supplies"
-2,Mindful Entrepreneur,business,Coaching / courses / content business
-3,Vela Wealth,business,Advisory & investment services
-4,Household,household,Personal family finances
+entity_code,display_name,kind
+LIM,Liminal Health & Wellness,corporate
+MV,Mindful Entrepreneur / Vela,corporate
+HH,Household,household

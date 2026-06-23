@@ -1,44 +1,52 @@
 # Dashboard spec
 
-The dashboard is a single page with four sections plus an AI query box. All data
-comes from the API (`web/.env` → `VITE_API_BASE`).
+A single page. All data comes from the API (`web/.env` → `VITE_API_BASE`).
+A selected book (LIM / MV / HH / All) and a selected values tag/category cross-
+filter the lower sections.
 
 ## 1. Net worth over time (top, full width)
 
-- Line/area chart of total net worth (assets − liabilities) by snapshot date.
-- A book filter (All / Liminal / Mindful / Vela / Household) re-scopes the line.
+- Area chart of family net worth (assets − liabilities) by snapshot date.
+- Toggle: **Total / Personal / Corporate** (from `item_kind`).
 - Show the latest value and the change vs. the first snapshot (absolute + %).
-- Endpoint: `GET /api/networth?entity=<id|all>`
+- Expandable "latest holdings" list (assets and liabilities by owner).
+- Endpoint: `GET /api/networth?view=all|personal|corporate`
 
-## 2. Entity summary (cards)
+## 2. Books (cards)
 
-- One card per book showing: income, expenses, net, and current net worth.
-- Net is colored green/red. Cards link-filter the transactions table.
+- One card per book: income, expenses, net, and a values-alignment mini-bar.
+- Clicking a card filters sections 3–5 to that book.
 - Endpoint: `GET /api/summary`
 
-## 3. Spending by category
+## 3. Values alignment
 
-- Horizontal bar (or donut) of expense totals by category for the selected book
-  and date range.
-- Endpoint: `GET /api/categories?entity=<id|all>`
+- Two donuts — **Aligned / Review / Misaligned** and **Need vs Want** — plus a
+  ranked list of the biggest Review/Misaligned items (the behaviour-change list).
+- Clicking the alignment donut cross-filters the transactions table.
+- Endpoint: `GET /api/alignment?entity=<code|all>`
 
-## 4. Transactions
+## 4. Spending by category
 
-- Filterable, sortable table: date, book, description, merchant, category,
-  amount. Filter by book, category, text search, and flagged-only.
-- Flagged rows (unreconciled / unreadable source) are visually marked.
-- Endpoint: `GET /api/transactions?entity=&category=&q=&flagged=`
+- Horizontal bars of expense totals by category for the selected book.
+- Clicking a bar filters the transactions table.
+- Endpoint: `GET /api/categories?entity=<code|all>`
 
-## 5. Ask box (AI)
+## 5. Transactions
 
-- A free-text box: "How much did Household spend on groceries in Q1?"
-- Posts to `POST /api/ask` with `{question}`; renders the answer and, when
-  present, the supporting figure/table.
-- Uses the Claude API when `ANTHROPIC_API_KEY` is set; otherwise falls back to a
-  deterministic rule-based answerer over the same aggregates.
+- Filterable, sortable table: date, book, merchant, category, values tag, amount.
+- Filters: book, category, values tag, text search, needs-review.
+- Rows flagged for review are visually marked.
+- Endpoint: `GET /api/transactions?entity=&category=&values_tag=&q=&flagged=`
+
+## 6. Ask box (AI)
+
+- Free-text → `POST /api/ask`. Understands net worth, per-book figures, category
+  spend, values alignment, and Need/Want.
+- Uses Claude when `ANTHROPIC_API_KEY` is set; deterministic rule-based fallback
+  otherwise (works offline).
 
 ## Visual
 
-- Clean, calm, "CFO briefing" feel. Neutral background, one accent color.
-- Currency formatted as `$1,234.56`, CAD.
-- Responsive down to tablet width.
+- Calm "CFO briefing" feel, neutral dark background, teal accent.
+- Alignment colors: Aligned = green, Review = amber, Misaligned = red.
+- Currency `$1,234.56` CAD. Responsive down to tablet width.

@@ -30,16 +30,25 @@ the penny before committing.** Never invent a transaction; flag and stop instead
 
 ## Categorization
 
-1. Normalize the description (uppercase, strip card-network noise, store numbers).
-2. Match against `merchant_rules` (substring/regex). First match wins; it sets
-   `merchant` + `category` and may hint the book via `entity_hint`.
-3. No rule match → `category = 'Uncategorized'`, `flagged = 1`.
+1. Normalize the description (uppercase, strip card-network noise like `SQ *`,
+   `TST-`, `IC*`, trailing reference numbers).
+2. Match against `merchant_rules` by **cleaned merchant name** (longest match in
+   the description wins). A match sets `merchant`, `category`, `subcategory`,
+   `fixed_variable`, `recurring`, `cadence`, `values_tag`, `essential`,
+   `tax_relevant`, and `notes`.
+3. No match → `category = 'Uncategorized'`, `values_tag = 'Review'`, `flagged = 1`.
+   A `values_tag = 'Review'` match is also flagged for a human look.
+
+> Raw bank strings are messy (`INTUIT *QBOOKS ONLINE` vs rule `Intuit QuickBooks`).
+> The matcher is substring-based and deliberately conservative — when in doubt it
+> flags for review rather than guessing. Tune the normalization/aliases against
+> your real statements.
 
 ## Book (entity) assignment
 
-- One statement maps to one default book (the account it belongs to — configured
-  per import). A matched rule's `entity_hint` can override per transaction
-  (e.g. a personal charge on a business card).
+- One statement maps to one default book by `entity_code` (`LIM`/`MV`/`HH`),
+  passed at import time (`--book`). A matched rule's `default_entity` documents
+  the expected book; reclassify per transaction when a card is shared.
 
 ## Edge cases (validated against the seed statements)
 

@@ -1,5 +1,5 @@
--- Family CFO — SQLite schema (4 tables + 2 views)
--- Money stored as REAL dollars, rounded to 2dp. Dates ISO YYYY-MM-DD.
+-- Family CFO — SQLite schema (4 tables + 3 views)
+-- Matches the real exported CSVs in data/. Money in REAL dollars, dates ISO.
 
 PRAGMA foreign_keys = ON;
 
@@ -10,78 +10,109 @@ DROP TABLE IF EXISTS networth;
 DROP TABLE IF EXISTS merchant_rules;
 DROP TABLE IF EXISTS entities;
 
+-- The books. entity_code is the join key used everywhere (LIM, MV, HH).
 CREATE TABLE entities (
-    id          INTEGER PRIMARY KEY,
-    name        TEXT NOT NULL UNIQUE,
-    kind        TEXT NOT NULL CHECK (kind IN ('business', 'household')),
-    description TEXT,
-    currency    TEXT NOT NULL DEFAULT 'CAD'
+    entity_code  TEXT PRIMARY KEY,
+    display_name TEXT NOT NULL,
+    kind         TEXT NOT NULL CHECK (kind IN ('corporate', 'household'))
 );
 
 CREATE TABLE transactions (
-    id          INTEGER PRIMARY KEY,
-    entity_id   INTEGER NOT NULL REFERENCES entities(id),
-    txn_date    TEXT NOT NULL,                 -- YYYY-MM-DD
-    description TEXT NOT NULL,
-    merchant    TEXT,
-    category    TEXT NOT NULL DEFAULT 'Uncategorized',
-    amount      REAL NOT NULL,                 -- signed: + income, - expense
-    account     TEXT,                          -- e.g. 'RBC Chequing', 'RBC Visa'
-    source      TEXT,                          -- statement file it came from
-    flagged     INTEGER NOT NULL DEFAULT 0     -- 1 = needs review / unreconciled
+    txn_id          TEXT PRIMARY KEY,
+    txn_date        TEXT NOT NULL,                 -- YYYY-MM-DD
+    entity          TEXT NOT NULL REFERENCES entities(entity_code),
+    account         TEXT,
+    description_raw TEXT,
+    merchant        TEXT,
+    amount          REAL NOT NULL,                 -- signed: + inflow, - outflow
+    direction       TEXT NOT NULL CHECK (direction IN ('inflow', 'outflow', 'transfer')),
+    category        TEXT NOT NULL DEFAULT 'Other',
+    subcategory     TEXT,
+    fixed_variable  TEXT,                          -- Fixed / Variable
+    recurring       TEXT,                          -- Recurring / One-off
+    cadence         TEXT,                          -- Monthly / Bi-weekly / Annual / ''
+    values_tag      TEXT,                          -- Aligned / Review / Misaligned
+    essential       TEXT,                          -- Need / Want / n/a
+    tax_relevant    TEXT,                          -- Yes / No
+    notes           TEXT,
+    source_file     TEXT,
+    flagged         INTEGER NOT NULL DEFAULT 0     -- 1 = needs review (set on import)
 );
 
-CREATE INDEX idx_txn_entity ON transactions(entity_id);
+CREATE INDEX idx_txn_entity ON transactions(entity);
 CREATE INDEX idx_txn_date   ON transactions(txn_date);
 CREATE INDEX idx_txn_cat    ON transactions(category);
+CREATE INDEX idx_txn_values ON transactions(values_tag);
 
+-- Auto-categorization rules, keyed by merchant.
 CREATE TABLE merchant_rules (
-    id          INTEGER PRIMARY KEY,
-    pattern     TEXT NOT NULL,                 -- substring/regex matched on description
-    merchant    TEXT NOT NULL,                 -- normalized merchant name
-    category    TEXT NOT NULL,
-    entity_hint TEXT                           -- optional book name hint
+    id             INTEGER PRIMARY KEY,
+    merchant       TEXT NOT NULL,
+    default_entity TEXT,
+    category       TEXT,
+    subcategory    TEXT,
+    fixed_variable TEXT,
+    recurring      TEXT,
+    cadence        TEXT,
+    values_tag     TEXT,
+    essential      TEXT,
+    tax_relevant   TEXT,
+    notes          TEXT
 );
 
+-- Net-worth snapshots: one row per item per snapshot date.
 CREATE TABLE networth (
-    id           INTEGER PRIMARY KEY,
-    entity_id    INTEGER NOT NULL REFERENCES entities(id),
-    snapshot_date TEXT NOT NULL,               -- YYYY-MM-DD (month end)
-    account_name TEXT NOT NULL,
-    account_type TEXT NOT NULL CHECK (account_type IN ('asset', 'liability')),
-    balance      REAL NOT NULL                 -- always stored positive
+    id            INTEGER PRIMARY KEY,
+    snapshot_date TEXT NOT NULL,                   -- YYYY-MM-DD
+    line_type     TEXT NOT NULL CHECK (line_type IN ('asset', 'liability')),
+    owner         TEXT,                            -- Kevin / Amy / Kevin & Amy
+    item          TEXT NOT NULL,
+    item_kind     TEXT,                            -- Corporate / Personal
+    value         REAL NOT NULL                    -- stored positive
 );
 
-CREATE INDEX idx_nw_entity ON networth(entity_id);
-CREATE INDEX idx_nw_date   ON networth(snapshot_date);
+CREATE INDEX idx_nw_date ON networth(snapshot_date);
 
 -- ── Views ───────────────────────────────────────────────────────────────────
 
--- Income / expense / net per book.
+-- Income / expenses / net per book (transfers excluded from both sides).
 DROP VIEW IF EXISTS v_entity_summary;
 CREATE VIEW v_entity_summary AS
 SELECT
-    e.id                                              AS entity_id,
-    e.name                                            AS entity_name,
-    e.kind                                            AS kind,
-    ROUND(COALESCE(SUM(CASE WHEN t.amount > 0 THEN t.amount END), 0), 2) AS income,
-    ROUND(COALESCE(SUM(CASE WHEN t.amount < 0 THEN -t.amount END), 0), 2) AS expenses,
-    ROUND(COALESCE(SUM(t.amount), 0), 2)              AS net,
-    COUNT(t.id)                                       AS txn_count
+    e.entity_code                                                             AS entity_code,
+    e.display_name                                                            AS entity_name,
+    e.kind                                                                    AS kind,
+    ROUND(COALESCE(SUM(CASE WHEN t.direction='inflow'  THEN t.amount END),0),2)  AS income,
+    ROUND(COALESCE(SUM(CASE WHEN t.direction='outflow' THEN -t.amount END),0),2) AS expenses,
+    ROUND(COALESCE(SUM(CASE WHEN t.direction IN ('inflow','outflow') THEN t.amount END),0),2) AS net,
+    COUNT(t.txn_id)                                                           AS txn_count
 FROM entities e
-LEFT JOIN transactions t ON t.entity_id = e.id
-GROUP BY e.id, e.name, e.kind;
+LEFT JOIN transactions t ON t.entity = e.entity_code
+GROUP BY e.entity_code, e.display_name, e.kind;
 
--- Net worth (assets − liabilities) per book per snapshot date.
+-- Family net worth over time, split by Corporate / Personal.
 DROP VIEW IF EXISTS v_networth_timeline;
 CREATE VIEW v_networth_timeline AS
 SELECT
-    n.entity_id                                       AS entity_id,
-    e.name                                            AS entity_name,
-    n.snapshot_date                                   AS snapshot_date,
-    ROUND(SUM(CASE WHEN n.account_type = 'asset'     THEN n.balance ELSE 0 END), 2) AS assets,
-    ROUND(SUM(CASE WHEN n.account_type = 'liability' THEN n.balance ELSE 0 END), 2) AS liabilities,
-    ROUND(SUM(CASE WHEN n.account_type = 'asset' THEN n.balance ELSE -n.balance END), 2) AS net_worth
-FROM networth n
-JOIN entities e ON e.id = n.entity_id
-GROUP BY n.entity_id, e.name, n.snapshot_date;
+    snapshot_date,
+    ROUND(SUM(CASE WHEN line_type='asset'     THEN value ELSE 0 END), 2)  AS assets,
+    ROUND(SUM(CASE WHEN line_type='liability' THEN value ELSE 0 END), 2)  AS liabilities,
+    ROUND(SUM(CASE WHEN line_type='asset' THEN value ELSE -value END), 2) AS net_worth,
+    ROUND(SUM(CASE WHEN item_kind='Personal'  AND line_type='asset' THEN value
+                   WHEN item_kind='Personal'  AND line_type='liability' THEN -value ELSE 0 END), 2) AS personal_nw,
+    ROUND(SUM(CASE WHEN item_kind='Corporate' AND line_type='asset' THEN value
+                   WHEN item_kind='Corporate' AND line_type='liability' THEN -value ELSE 0 END), 2) AS corporate_nw
+FROM networth
+GROUP BY snapshot_date;
+
+-- Spending split by values alignment (Aligned / Review / Misaligned), outflows only.
+DROP VIEW IF EXISTS v_values_alignment;
+CREATE VIEW v_values_alignment AS
+SELECT
+    entity,
+    COALESCE(NULLIF(values_tag,''), 'Untagged') AS values_tag,
+    ROUND(SUM(-amount), 2) AS total,
+    COUNT(*)               AS count
+FROM transactions
+WHERE direction = 'outflow'
+GROUP BY entity, COALESCE(NULLIF(values_tag,''), 'Untagged');

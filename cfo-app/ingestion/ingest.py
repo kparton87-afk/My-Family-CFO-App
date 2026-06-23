@@ -7,12 +7,14 @@ balances) insert into the DB. Unreadable or unbalanced statements are flagged an
 NOT loaded — we never invent transactions.
 
 Usage:
-    python ingestion/ingest.py STATEMENT.pdf --book "Household" --type bank
-    python ingestion/ingest.py STATEMENT.pdf --book "Vela Wealth" --type visa --dry-run
+    python ingestion/ingest.py STATEMENT.pdf --book LIM --type bank
+    python ingestion/ingest.py STATEMENT.pdf --book HH  --type visa --dry-run
 
 Requires: pdfplumber (see requirements.txt). The PDF text-extraction regexes here
 are the documented starting point — tune them against your real statements one
-type at a time, always reconciling before committing.
+type at a time, always reconciling before committing. Categorization matches the
+cleaned merchant names in merchant_rules; raw bank descriptions that don't map are
+left Uncategorized + flagged for review (never guessed).
 """
 from __future__ import annotations
 
@@ -34,11 +36,23 @@ MONTHS = {m: i for i, m in enumerate(
 @dataclass
 class Txn:
     txn_date: str
-    description: str
-    amount: float            # signed: + in, - out
+    description_raw: str
+    amount: float                       # signed: + inflow, - outflow
     merchant: str | None = None
     category: str = "Uncategorized"
-    flagged: int = 0
+    subcategory: str | None = None
+    fixed_variable: str | None = None
+    recurring: str | None = None
+    cadence: str | None = None
+    values_tag: str | None = None
+    essential: str | None = None
+    tax_relevant: str | None = None
+    notes: str | None = None
+    flagged: int = 1
+
+    @property
+    def direction(self) -> str:
+        return "inflow" if self.amount > 0 else "outflow"
 
 
 @dataclass
@@ -76,12 +90,11 @@ def statement_year(text: str) -> int:
 
 
 def to_iso(month_name: str, day: str, year: int) -> str:
-    mon = MONTHS.get(month_name.strip().lower()[:9].rstrip("."), None)
+    key = month_name.strip().lower()
+    mon = MONTHS.get(key)
     if mon is None:
-        mon = MONTHS.get(month_name.strip().lower()[:3] + "", None)
-        # fall back: try 3-letter
         for full, idx in MONTHS.items():
-            if full.startswith(month_name.strip().lower()[:3]):
+            if full.startswith(key[:3]):
                 mon = idx
                 break
     return f"{year:04d}-{(mon or 1):02d}-{int(day):02d}"
@@ -110,8 +123,6 @@ def parse_bank(text: str) -> tuple[list[Txn], float | None, float | None]:
         if not m:
             continue
         dep, wd = m.group("dep"), m.group("wd")
-        # Heuristic: if only one amount before balance, decide by description later;
-        # here we trust column capture. Deposits positive, withdrawals negative.
         amount = None
         if dep and not wd:
             amount = money(dep)
@@ -157,24 +168,45 @@ def parse_visa(text: str) -> tuple[list[Txn], dict]:
     return txns, summary
 
 
-# ── Categorization ────────────────────────────────────────────────────────────
+# ── Categorization (match cleaned merchant names from merchant_rules) ─────────
 
-def load_rules(conn) -> list[tuple]:
-    return conn.execute(
-        "SELECT pattern, merchant, category, entity_hint FROM merchant_rules").fetchall()
+def load_rules(conn) -> list[dict]:
+    cur = conn.execute(
+        """SELECT merchant, default_entity, category, subcategory, fixed_variable,
+                  recurring, cadence, values_tag, essential, tax_relevant, notes
+           FROM merchant_rules""")
+    cols = [c[0] for c in cur.description]
+    return [dict(zip(cols, r)) for r in cur.fetchall()]
 
 
-def categorize(txn: Txn, rules) -> Txn:
-    desc_u = txn.description.upper()
-    for pattern, merchant, category, _hint in rules:
-        try:
-            hit = re.search(pattern.upper(), desc_u)
-        except re.error:
-            hit = pattern.upper() in desc_u
-        if hit:
-            txn.merchant, txn.category, txn.flagged = merchant, category, 0
-            return txn
-    txn.category, txn.flagged = "Uncategorized", 1
+def _norm(s: str) -> str:
+    return re.sub(r"[^A-Z0-9 ]", " ", s.upper())
+
+
+def categorize(txn: Txn, rules: list[dict]) -> Txn:
+    desc = _norm(txn.description_raw)
+    # Prefer the longest merchant name that appears in the description.
+    best = None
+    for r in rules:
+        name = _norm(r["merchant"])
+        if name and name in desc:
+            if best is None or len(name) > len(_norm(best["merchant"])):
+                best = r
+    if best:
+        txn.merchant = best["merchant"]
+        txn.category = best["category"] or "Other"
+        txn.subcategory = best["subcategory"]
+        txn.fixed_variable = best["fixed_variable"]
+        txn.recurring = best["recurring"]
+        txn.cadence = best["cadence"]
+        txn.values_tag = best["values_tag"]
+        txn.essential = best["essential"]
+        txn.tax_relevant = best["tax_relevant"]
+        txn.notes = best["notes"]
+        # 'Review' tagged or no clear values tag => still wants a human look.
+        txn.flagged = 1 if (best["values_tag"] == "Review") else 0
+    else:
+        txn.category, txn.values_tag, txn.flagged = "Uncategorized", "Review", 1
     return txn
 
 
@@ -187,11 +219,12 @@ def reconcile_bank(stmt: ParsedStatement) -> bool:
     if stmt.opening is None or stmt.closing is None:
         stmt.notes.append("Missing opening/closing balance — cannot reconcile.")
         return False
-    derived = round(stmt.opening + sum(t.amount for t in stmt.txns), 2)
+    net = sum(t.amount for t in stmt.txns)
+    derived = round(stmt.opening + net, 2)
     ok = abs(derived - stmt.closing) <= TOL
     stmt.notes.append(
-        f"opening {stmt.opening:.2f} + net {sum(t.amount for t in stmt.txns):.2f} "
-        f"= {derived:.2f} vs closing {stmt.closing:.2f} → {'OK' if ok else 'MISMATCH'}")
+        f"opening {stmt.opening:.2f} + net {net:.2f} = {derived:.2f} "
+        f"vs closing {stmt.closing:.2f} → {'OK' if ok else 'MISMATCH'}")
     return ok
 
 
@@ -200,13 +233,12 @@ def reconcile_visa(stmt: ParsedStatement, summary: dict) -> bool:
     if any(s[k] is None for k in ("previous", "new")):
         stmt.notes.append("Missing previous/new balance — cannot reconcile.")
         return False
-    parts = [s.get("purchases") or 0, s.get("cash") or 0,
-             s.get("interest") or 0, s.get("fees") or 0]
-    derived = round(s["previous"] - (s.get("payments") or 0) + sum(parts), 2)
+    charges = sum(s.get(k) or 0 for k in ("purchases", "cash", "interest", "fees"))
+    derived = round(s["previous"] - (s.get("payments") or 0) + charges, 2)
     ok = abs(derived - s["new"]) <= TOL
     stmt.notes.append(
         f"previous {s['previous']:.2f} − payments {(s.get('payments') or 0):.2f} "
-        f"+ charges {sum(parts):.2f} = {derived:.2f} vs new {s['new']:.2f} "
+        f"+ charges {charges:.2f} = {derived:.2f} vs new {s['new']:.2f} "
         f"→ {'OK' if ok else 'MISMATCH'}")
     return ok
 
@@ -219,15 +251,18 @@ def ingest(pdf: Path, book: str, kind: str, dry_run: bool = False) -> ParsedStat
     conn = sqlite3.connect(DB_PATH)
     rules = load_rules(conn)
 
-    ent = conn.execute("SELECT id FROM entities WHERE name = ?", (book,)).fetchone()
+    ent = conn.execute(
+        "SELECT entity_code FROM entities WHERE entity_code = ? OR display_name = ?",
+        (book, book)).fetchone()
     if not ent:
-        sys.exit(f"Unknown book: {book!r}. See entities.csv.")
-    entity_id = ent[0]
+        sys.exit(f"Unknown book: {book!r}. Use an entity_code (LIM/MV/HH) or display name.")
+    entity_code = ent[0]
 
     text = read_pdf_text(pdf)
     if not text.strip():
         stmt = ParsedStatement(book, "?", pdf.name)
         stmt.notes.append("No extractable text (scanned/OCR?). FLAGGED — not loaded.")
+        print("  ✗", stmt.notes[-1])
         return stmt
 
     account = "RBC Chequing" if kind == "bank" else "RBC Visa"
@@ -247,11 +282,10 @@ def ingest(pdf: Path, book: str, kind: str, dry_run: bool = False) -> ParsedStat
     for t in stmt.txns:
         categorize(t, rules)
 
-    print(f"\nParsed {len(stmt.txns)} transactions from {pdf.name} → book '{book}'")
+    print(f"\nParsed {len(stmt.txns)} transactions from {pdf.name} → book '{entity_code}'")
     for n in stmt.notes:
         print(f"  · {n}")
-    flagged = sum(t.flagged for t in stmt.txns)
-    print(f"  · {flagged} uncategorized/flagged")
+    print(f"  · {sum(t.flagged for t in stmt.txns)} uncategorized/review (flagged)")
 
     if not stmt.reconciled:
         print("  ✗ DID NOT RECONCILE — statement flagged, nothing loaded.")
@@ -262,15 +296,23 @@ def ingest(pdf: Path, book: str, kind: str, dry_run: bool = False) -> ParsedStat
         conn.close()
         return stmt
 
-    # Insert
-    next_id = (conn.execute("SELECT COALESCE(MAX(id),0) FROM transactions").fetchone()[0])
-    for i, t in enumerate(stmt.txns, start=1):
+    # Generate stable txn_ids: YYYY-MM-<ENTITY>-NNNN within the statement month.
+    prefix_counts: dict[str, int] = {}
+    for t in stmt.txns:
+        ym = t.txn_date[:7]
+        prefix = f"{ym}-{entity_code}"
+        prefix_counts[prefix] = prefix_counts.get(prefix, 0) + 1
+        txn_id = f"{prefix}-{prefix_counts[prefix]:04d}"
         conn.execute(
             """INSERT INTO transactions
-               (id, entity_id, txn_date, description, merchant, category, amount, account, source, flagged)
-               VALUES (?,?,?,?,?,?,?,?,?,?)""",
-            (next_id + i, entity_id, t.txn_date, t.description, t.merchant,
-             t.category, t.amount, account, pdf.name, t.flagged))
+               (txn_id, txn_date, entity, account, description_raw, merchant, amount,
+                direction, category, subcategory, fixed_variable, recurring, cadence,
+                values_tag, essential, tax_relevant, notes, source_file, flagged)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+            (txn_id, t.txn_date, entity_code, account, t.description_raw, t.merchant,
+             t.amount, t.direction, t.category, t.subcategory, t.fixed_variable,
+             t.recurring, t.cadence, t.values_tag, t.essential, t.tax_relevant,
+             t.notes, pdf.name, t.flagged))
     conn.commit()
     conn.close()
     print(f"  ✓ reconciled and loaded {len(stmt.txns)} transactions.")
@@ -280,7 +322,7 @@ def ingest(pdf: Path, book: str, kind: str, dry_run: bool = False) -> ParsedStat
 def main():
     ap = argparse.ArgumentParser(description="Ingest an RBC PDF statement.")
     ap.add_argument("pdf", type=Path)
-    ap.add_argument("--book", required=True, help="entity/book name, e.g. 'Household'")
+    ap.add_argument("--book", required=True, help="entity_code (LIM/MV/HH) or display name")
     ap.add_argument("--type", dest="kind", required=True, choices=["bank", "visa"])
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()

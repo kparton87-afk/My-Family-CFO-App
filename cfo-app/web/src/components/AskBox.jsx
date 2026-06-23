@@ -2,10 +2,10 @@ import { useState } from 'react'
 import { api } from '../api.js'
 
 const EXAMPLES = [
-  'What is our consolidated net worth?',
-  'How much did Household spend on groceries?',
+  'What is our family net worth and how has it changed?',
+  'Where is spending misaligned with our values?',
+  'How much is Need vs Want?',
   'What are the biggest spending categories?',
-  "Show Vela Wealth's income and expenses",
 ]
 
 export default function AskBox() {

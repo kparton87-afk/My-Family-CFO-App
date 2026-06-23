@@ -106,3 +106,35 @@ tr.flagged td { background: rgba(224,107,107,0.07); }
 .muted { color: var(--muted); }
 .loading { color: var(--muted); padding: 20px; }
 .error { color: var(--red); padding: 12px; }
+
+/* ── Net worth view toggle uses .ghost buttons (already styled) ── */
+
+/* Latest holdings disclosure */
+.holdings { margin-top: 14px; border-top: 1px solid var(--border); padding-top: 10px; }
+.holdings summary { cursor: pointer; color: var(--muted); font-size: 12px; }
+.holdings-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; margin-top: 10px; }
+@media (max-width: 720px) { .holdings-grid { grid-template-columns: 1fr; } }
+.hold { display: flex; justify-content: space-between; font-size: 12.5px; padding: 3px 0; border-bottom: 1px dotted var(--border); }
+.hold-item { color: var(--text); }
+
+/* Alignment bar inside cards */
+.align-bar { display: flex; height: 8px; border-radius: 5px; overflow: hidden; background: var(--panel-2); }
+.align-bar span { display: block; height: 100%; }
+
+/* Alignment section layout */
+.align-grid { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 24px; align-items: start; }
+@media (max-width: 900px) { .align-grid { grid-template-columns: 1fr; } }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; justify-content: center; }
+.leg { font-size: 12px; color: var(--muted); cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
+.leg i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+.flagged-list { border-left: 1px solid var(--border); padding-left: 20px; }
+@media (max-width: 900px) { .flagged-list { border-left: none; padding-left: 0; border-top: 1px solid var(--border); padding-top: 14px; } }
+.flagged-scroll { max-height: 210px; overflow: auto; }
+.flag-row { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px dotted var(--border); font-size: 12.5px; }
+.flag-row .fl-merchant { flex: 1; min-width: 0; }
+.flag-row .neg { white-space: nowrap; }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+/* Values tag pill in the table */
+.tag { font-size: 10.5px; border: 1px solid; border-radius: 10px; padding: 1px 7px; white-space: nowrap; }
