@@ -17,9 +17,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = Path(os.environ.get("CFO_DB", ROOT / "db" / "cfo.db"))
+DB_PATH = Path(os.environ.get("CFO_DB", ROOT / "data" / "cfo.db"))
 
-app = FastAPI(title="Family CFO API", version="2.0")
+app = FastAPI(title="Family CFO API", version="2.1")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],  # local-first; tighten when hosted
@@ -52,6 +52,10 @@ def resolve_entity(conn, entity: Optional[str]) -> Optional[str]:
     return row["entity_code"]
 
 
+# "Needs review" is derived from the data, not a stored flag.
+REVIEW_EXPR = "(CASE WHEN t.values_tag = 'Review' OR t.category = 'Uncategorized' THEN 1 ELSE 0 END)"
+
+
 # ── Meta ──────────────────────────────────────────────────────────────────────
 
 @app.get("/api/health")
@@ -79,7 +83,6 @@ def summary():
     try:
         books = rows(conn.execute(
             "SELECT * FROM v_entity_summary ORDER BY entity_code"))
-        # alignment mix per book (outflows)
         align = {}
         for r in conn.execute(
             """SELECT entity, COALESCE(NULLIF(values_tag,''),'Untagged') tag,
@@ -90,10 +93,10 @@ def summary():
             b["alignment"] = align.get(b["entity_code"], {})
 
         nw = conn.execute(
-            """SELECT net_worth, assets, liabilities FROM v_networth_timeline
-               WHERE snapshot_date=(SELECT MAX(snapshot_date) FROM networth)""").fetchone()
+            """SELECT net_worth, assets, liabilities FROM v_networth
+               WHERE snapshot_date=(SELECT MAX(snapshot_date) FROM networth_snapshots)""").fetchone()
         rng = conn.execute(
-            "SELECT MIN(txn_date) a, MAX(txn_date) b FROM transactions").fetchone()
+            "SELECT MIN(date) a, MAX(date) b FROM transactions").fetchone()
         totals = {
             "income": round(sum(b["income"] for b in books), 2),
             "expenses": round(sum(b["expenses"] for b in books), 2),
@@ -117,7 +120,7 @@ def networth(view: str = Query("all")):
         series = rows(conn.execute(
             """SELECT snapshot_date, assets, liabilities, net_worth,
                       personal_nw, corporate_nw
-               FROM v_networth_timeline ORDER BY snapshot_date"""))
+               FROM v_networth ORDER BY snapshot_date"""))
         key = {"personal": "personal_nw", "corporate": "corporate_nw"}.get(view, "net_worth")
         for s in series:
             s["value"] = s[key]
@@ -126,10 +129,9 @@ def networth(view: str = Query("all")):
             first, last = series[0]["value"], series[-1]["value"]
             change = {"first": first, "latest": last, "abs": round(last - first, 2),
                       "pct": round((last - first) / first * 100, 2) if first else None}
-        # latest holdings breakdown
-        latest = conn.execute("SELECT MAX(snapshot_date) m FROM networth").fetchone()["m"]
+        latest = conn.execute("SELECT MAX(snapshot_date) m FROM networth_snapshots").fetchone()["m"]
         holdings = rows(conn.execute(
-            """SELECT line_type, owner, item, item_kind, value FROM networth
+            """SELECT line_type, owner, item, item_kind, value FROM networth_snapshots
                WHERE snapshot_date=? ORDER BY line_type DESC, value DESC""", (latest,)))
         return {"series": series, "change": change, "view": view,
                 "latest_date": latest, "holdings": holdings}
@@ -176,9 +178,8 @@ def alignment(entity: Optional[str] = Query(None)):
             f"""SELECT COALESCE(NULLIF(essential,''),'n/a') AS essential,
                        ROUND(SUM(-amount),2) total, COUNT(*) count
                 {base} GROUP BY essential ORDER BY total DESC""", params))
-        # the misaligned / review items themselves (actionable list)
         flagged = rows(conn.execute(
-            f"""SELECT txn_id, txn_date, entity, merchant, category, subcategory,
+            f"""SELECT txn_id, date AS txn_date, entity, merchant, category, subcategory,
                        ROUND(-amount,2) amount, values_tag, notes
                 {base} AND values_tag IN ('Misaligned','Review')
                 ORDER BY -amount DESC LIMIT 25""", params))
@@ -215,18 +216,18 @@ def transactions(entity: Optional[str] = Query(None),
             where.append("(t.description_raw LIKE ? OR t.merchant LIKE ?)")
             params += [f"%{q}%", f"%{q}%"]
         if flagged is not None:
-            where.append("t.flagged = ?"); params.append(1 if flagged else 0)
+            where.append(f"{REVIEW_EXPR} = ?"); params.append(1 if flagged else 0)
         clause = ("WHERE " + " AND ".join(where)) if where else ""
         total = conn.execute(
             f"SELECT COUNT(*) FROM transactions t {clause}", params).fetchone()[0]
         data = rows(conn.execute(
-            f"""SELECT t.txn_id, t.txn_date, e.display_name AS entity_name, t.entity,
+            f"""SELECT t.txn_id, t.date AS txn_date, e.display_name AS entity_name, t.entity,
                        t.account, t.description_raw, t.merchant, t.category, t.subcategory,
                        t.amount, t.direction, t.values_tag, t.essential, t.recurring,
-                       t.tax_relevant, t.notes, t.flagged, t.source_file
+                       t.tax_relevant, t.notes, t.source_file, {REVIEW_EXPR} AS flagged
                 FROM transactions t JOIN entities e ON e.entity_code = t.entity
                 {clause}
-                ORDER BY t.txn_date DESC, t.txn_id DESC
+                ORDER BY t.date DESC, t.txn_id DESC
                 LIMIT ? OFFSET ?""", params + [limit, offset]))
         return {"total": total, "limit": limit, "offset": offset, "transactions": data}
     finally:
@@ -242,10 +243,10 @@ class AskRequest(BaseModel):
 def collect_context(conn) -> dict:
     return {
         "period": dict(conn.execute(
-            "SELECT MIN(txn_date) start, MAX(txn_date) end FROM transactions").fetchone()),
+            "SELECT MIN(date) start, MAX(date) end FROM transactions").fetchone()),
         "books": rows(conn.execute("SELECT * FROM v_entity_summary ORDER BY entity_code")),
         "net_worth_timeline": rows(conn.execute(
-            "SELECT snapshot_date, assets, liabilities, net_worth FROM v_networth_timeline ORDER BY snapshot_date")),
+            "SELECT snapshot_date, assets, liabilities, net_worth FROM v_networth ORDER BY snapshot_date")),
         "values_alignment": rows(conn.execute(
             """SELECT COALESCE(NULLIF(values_tag,''),'Untagged') values_tag,
                       ROUND(SUM(-amount),2) total, COUNT(*) count FROM transactions

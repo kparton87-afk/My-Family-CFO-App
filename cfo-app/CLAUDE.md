@@ -28,7 +28,7 @@ The current `data/` holds **real exported data** — 324 transactions
 RBC PDF statements
       │  ingestion/ingest.py  (parse + categorize + reconcile)
       ▼
-SQLite (db/cfo.db)  ←  db/schema.sql  +  data/*.csv seed
+SQLite (data/cfo.db)  ←  db/schema.sql  +  data/*.csv seed
       │  ingestion/api.py  (FastAPI)
       ▼
 web/  (Vite + React dashboard)
@@ -48,11 +48,11 @@ contained change.
   Misaligned), **`essential`** (Need / Want), and `tax_relevant`.
 - `merchant_rules` — cleaned merchant → default book + category + all the tags
   above. Auto-applied during ingestion.
-- `networth` — periodic balance snapshots per item (`line_type` asset/liability,
+- `networth_snapshots` — periodic balance snapshots per item (`line_type` asset/liability,
   `owner`, `item`, `item_kind` Corporate/Personal, `value`). Family-level, not
   per-book.
 - Views: `v_entity_summary` (income/expense/net per book),
-  `v_networth_timeline` (assets − liabilities over time, split Personal/Corporate),
+  `v_networth` (assets − liabilities over time, split Personal/Corporate),
   `v_values_alignment` (spend by alignment tag).
 
 ## Why values alignment matters
@@ -73,7 +73,7 @@ behaviour-change list.
 ## Commands
 
 ```bash
-python db/init_db.py                              # build db/cfo.db from schema + CSVs
+python db/init_db.py                              # build data/cfo.db from schema + CSVs
 uvicorn ingestion.api:app --reload --port 8000    # API  → http://localhost:8000
 cd web && npm install && npm run dev              # dashboard → http://localhost:5173
 ```

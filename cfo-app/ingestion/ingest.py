@@ -26,7 +26,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = ROOT / "db" / "cfo.db"
+DB_PATH = ROOT / "data" / "cfo.db"
 
 MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july",
@@ -304,15 +304,15 @@ def ingest(pdf: Path, book: str, kind: str, dry_run: bool = False) -> ParsedStat
         prefix_counts[prefix] = prefix_counts.get(prefix, 0) + 1
         txn_id = f"{prefix}-{prefix_counts[prefix]:04d}"
         conn.execute(
-            """INSERT INTO transactions
-               (txn_id, txn_date, entity, account, description_raw, merchant, amount,
+            """INSERT OR REPLACE INTO transactions
+               (txn_id, date, entity, account, description_raw, merchant, amount,
                 direction, category, subcategory, fixed_variable, recurring, cadence,
-                values_tag, essential, tax_relevant, notes, source_file, flagged)
-               VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                values_tag, essential, tax_relevant, notes, source_file)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
             (txn_id, t.txn_date, entity_code, account, t.description_raw, t.merchant,
              t.amount, t.direction, t.category, t.subcategory, t.fixed_variable,
              t.recurring, t.cadence, t.values_tag, t.essential, t.tax_relevant,
-             t.notes, pdf.name, t.flagged))
+             t.notes, pdf.name))
     conn.commit()
     conn.close()
     print(f"  ✓ reconciled and loaded {len(stmt.txns)} transactions.")

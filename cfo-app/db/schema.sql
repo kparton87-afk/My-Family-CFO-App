@@ -1,12 +1,14 @@
 -- Family CFO — SQLite schema (4 tables + 3 views)
--- Matches the real exported CSVs in data/. Money in REAL dollars, dates ISO.
+-- The seed CSVs in data/ are the source of truth; db/init_db.py loads them with
+-- INSERT OR REPLACE. Column names match the CSV headers exactly.
+-- Money in REAL dollars; dates ISO YYYY-MM-DD.
 
 PRAGMA foreign_keys = ON;
 
 -- ── Tables ──────────────────────────────────────────────────────────────────
 
 DROP TABLE IF EXISTS transactions;
-DROP TABLE IF EXISTS networth;
+DROP TABLE IF EXISTS networth_snapshots;
 DROP TABLE IF EXISTS merchant_rules;
 DROP TABLE IF EXISTS entities;
 
@@ -17,14 +19,16 @@ CREATE TABLE entities (
     kind         TEXT NOT NULL CHECK (kind IN ('corporate', 'household'))
 );
 
+-- One row per posted transaction. amount is signed (+ inflow, - outflow);
+-- direction is inflow | outflow | transfer (transfers excluded from spend/net).
 CREATE TABLE transactions (
     txn_id          TEXT PRIMARY KEY,
-    txn_date        TEXT NOT NULL,                 -- YYYY-MM-DD
+    date            TEXT NOT NULL,                 -- YYYY-MM-DD
     entity          TEXT NOT NULL REFERENCES entities(entity_code),
     account         TEXT,
     description_raw TEXT,
     merchant        TEXT,
-    amount          REAL NOT NULL,                 -- signed: + inflow, - outflow
+    amount          REAL NOT NULL,
     direction       TEXT NOT NULL CHECK (direction IN ('inflow', 'outflow', 'transfer')),
     category        TEXT NOT NULL DEFAULT 'Other',
     subcategory     TEXT,
@@ -35,19 +39,17 @@ CREATE TABLE transactions (
     essential       TEXT,                          -- Need / Want / n/a
     tax_relevant    TEXT,                          -- Yes / No
     notes           TEXT,
-    source_file     TEXT,
-    flagged         INTEGER NOT NULL DEFAULT 0     -- 1 = needs review (set on import)
+    source_file     TEXT
 );
 
 CREATE INDEX idx_txn_entity ON transactions(entity);
-CREATE INDEX idx_txn_date   ON transactions(txn_date);
+CREATE INDEX idx_txn_date   ON transactions(date);
 CREATE INDEX idx_txn_cat    ON transactions(category);
 CREATE INDEX idx_txn_values ON transactions(values_tag);
 
--- Auto-categorization rules, keyed by merchant.
+-- Auto-categorization rules, keyed by cleaned merchant name.
 CREATE TABLE merchant_rules (
-    id             INTEGER PRIMARY KEY,
-    merchant       TEXT NOT NULL,
+    merchant       TEXT PRIMARY KEY,
     default_entity TEXT,
     category       TEXT,
     subcategory    TEXT,
@@ -60,18 +62,18 @@ CREATE TABLE merchant_rules (
     notes          TEXT
 );
 
--- Net-worth snapshots: one row per item per snapshot date.
-CREATE TABLE networth (
-    id            INTEGER PRIMARY KEY,
+-- Net-worth snapshots: one row per item per snapshot date (family-level).
+CREATE TABLE networth_snapshots (
     snapshot_date TEXT NOT NULL,                   -- YYYY-MM-DD
     line_type     TEXT NOT NULL CHECK (line_type IN ('asset', 'liability')),
     owner         TEXT,                            -- Kevin / Amy / Kevin & Amy
     item          TEXT NOT NULL,
     item_kind     TEXT,                            -- Corporate / Personal
-    value         REAL NOT NULL                    -- stored positive
+    value         REAL NOT NULL,                   -- stored positive
+    PRIMARY KEY (snapshot_date, owner, item)
 );
 
-CREATE INDEX idx_nw_date ON networth(snapshot_date);
+CREATE INDEX idx_nw_date ON networth_snapshots(snapshot_date);
 
 -- ── Views ───────────────────────────────────────────────────────────────────
 
@@ -90,9 +92,9 @@ FROM entities e
 LEFT JOIN transactions t ON t.entity = e.entity_code
 GROUP BY e.entity_code, e.display_name, e.kind;
 
--- Family net worth over time, split by Corporate / Personal.
-DROP VIEW IF EXISTS v_networth_timeline;
-CREATE VIEW v_networth_timeline AS
+-- Family net worth over time, with a Personal / Corporate split.
+DROP VIEW IF EXISTS v_networth;
+CREATE VIEW v_networth AS
 SELECT
     snapshot_date,
     ROUND(SUM(CASE WHEN line_type='asset'     THEN value ELSE 0 END), 2)  AS assets,
@@ -102,7 +104,7 @@ SELECT
                    WHEN item_kind='Personal'  AND line_type='liability' THEN -value ELSE 0 END), 2) AS personal_nw,
     ROUND(SUM(CASE WHEN item_kind='Corporate' AND line_type='asset' THEN value
                    WHEN item_kind='Corporate' AND line_type='liability' THEN -value ELSE 0 END), 2) AS corporate_nw
-FROM networth
+FROM networth_snapshots
 GROUP BY snapshot_date;
 
 -- Spending split by values alignment (Aligned / Review / Misaligned), outflows only.

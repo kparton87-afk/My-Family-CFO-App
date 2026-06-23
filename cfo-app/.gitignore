@@ -4,7 +4,8 @@ __pycache__/
 .venv/
 venv/
 
-# Database (rebuild from db/init_db.py)
+# Database (rebuild from db/init_db.py) — the CSVs in data/ are the source of truth
+data/*.db
 db/*.db
 
 # Node / web

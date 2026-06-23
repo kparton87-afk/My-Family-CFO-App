@@ -16,7 +16,7 @@ It answers not just *what* you spent, but whether it was **Aligned**, needs
 ## Stack
 
 ```
-RBC PDFs ─► ingestion/ingest.py ─► SQLite (db/cfo.db) ─► ingestion/api.py (FastAPI) ─► web/ (React + Vite)
+RBC PDFs ─► ingestion/ingest.py ─► SQLite (data/cfo.db) ─► ingestion/api.py (FastAPI) ─► web/ (React + Vite)
 ```
 
 The web app only ever talks to the API — never the DB — so moving to hosted
